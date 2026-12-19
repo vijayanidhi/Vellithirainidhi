@@ -1,0 +1,568 @@
+{
+  "adult": false,
+  "backdrop_path": "/tNxV1NDJXi7CnvGFEDCUZALTdZ8.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 28,
+      "name": "Action"
+    },
+    {
+      "id": 10749,
+      "name": "Romance"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "homepage": "",
+  "id": 69648,
+  "imdb_id": "tt2325539",
+  "origin_country": [
+    "IN"
+  ],
+  "original_language": "ta",
+  "original_title": "பகவதி",
+  "overview": "Bagavathi, a tea vendor, has big dreams for his younger brother, Guna. However, when Guna's girlfriend's father kills him, Bagavathi must fight to protect Guna's unborn child.",
+  "popularity": 0.822,
+  "poster_path": "/2YQPo7auhlviwYHxkgresGCVgSm.jpg",
+  "production_companies": [
+    {
+      "id": 7140,
+      "logo_path": null,
+      "name": "Lakshmi Movie Makers",
+      "origin_country": "IN"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "IN",
+      "name": "India"
+    }
+  ],
+  "release_date": "2002-11-04",
+  "revenue": 0,
+  "runtime": 160,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Tamil",
+      "iso_639_1": "ta",
+      "name": "தமிழ்"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Bagavathi",
+  "video": false,
+  "vote_average": 5.5,
+  "vote_count": 18,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91547,
+        "known_for_department": "Acting",
+        "name": "Vijay",
+        "original_name": "விஜய்",
+        "popularity": 3.2271,
+        "profile_path": "/zbQ1sDRVRHkroWwvrnqYKMerl66.jpg",
+        "cast_id": 4,
+        "character": "Bagavathi",
+        "credit_id": "52fe47d3c3a368484e0db903",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91549,
+        "known_for_department": "Acting",
+        "name": "Vadivelu",
+        "original_name": "Vadivelu",
+        "popularity": 1.9367,
+        "profile_path": "/sgrnhPeUBocXnFVdCx0NJ5QCOFb.jpg",
+        "cast_id": 6,
+        "character": "Vadivelu / Vibration",
+        "credit_id": "52fe47d3c3a368484e0db907",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 85684,
+        "known_for_department": "Acting",
+        "name": "Ashish Vidhyarthi",
+        "original_name": "Ashish Vidhyarthi",
+        "popularity": 0.9053,
+        "profile_path": "/iBUUpfHZIfpC5afHrHwcyGTHKQF.jpg",
+        "cast_id": 18,
+        "character": "Easwarapandiyan MP",
+        "credit_id": "6089674d54a0980078f2b31a",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 86225,
+        "known_for_department": "Acting",
+        "name": "Reema Sen",
+        "original_name": "Reema Sen",
+        "popularity": 0.7077,
+        "profile_path": "/f5Xe92gA1BXa4BddAxnysRZwnjf.jpg",
+        "cast_id": 12,
+        "character": "Anjali",
+        "credit_id": "52fe47d3c3a368484e0db925",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 580621,
+        "known_for_department": "Acting",
+        "name": "Jai Sampath",
+        "original_name": "Jai Sampath",
+        "popularity": 0.6216,
+        "profile_path": "/9zB22N81Dun1lmxb0xJ7QKmLi9y.jpg",
+        "cast_id": 8,
+        "character": "Guna",
+        "credit_id": "52fe47d3c3a368484e0db90f",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 587748,
+        "known_for_department": "Acting",
+        "name": "Monica",
+        "original_name": "Monica",
+        "popularity": 0.9424,
+        "profile_path": "/xrB5QiSHaEALJLPlWJFNz8vOTkM.jpg",
+        "cast_id": 13,
+        "character": "Priya",
+        "credit_id": "52fe47d3c3a368484e0db929",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1033426,
+        "known_for_department": "Acting",
+        "name": "Yugendran",
+        "original_name": "Yugendran",
+        "popularity": 0.2924,
+        "profile_path": "/rp11uukH0gA8nEXN04QWU6UvEuR.jpg",
+        "cast_id": 19,
+        "character": "Anand",
+        "credit_id": "608967b1e19de9003f797eb9",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 584125,
+        "known_for_department": "Acting",
+        "name": "Ponnambalam",
+        "original_name": "Ponnambalam",
+        "popularity": 0.9679,
+        "profile_path": "/x4Y8MqXrxcxxEXME4CgifzbwiW6.jpg",
+        "cast_id": 7,
+        "character": "Vibuthi Ganesan",
+        "credit_id": "52fe47d3c3a368484e0db90b",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1326962,
+        "known_for_department": "Acting",
+        "name": "Ramji",
+        "original_name": "Ramji",
+        "popularity": 0.3409,
+        "profile_path": "/5u7S6PgHqE51Qpkv9YZsMgbjpF2.jpg",
+        "cast_id": 20,
+        "character": "Ashok",
+        "credit_id": "608967e554a098003f73eee8",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 520089,
+        "known_for_department": "Acting",
+        "name": "Thalaivasal Vijay",
+        "original_name": "Thalaivasal Vijay",
+        "popularity": 0.6963,
+        "profile_path": "/2mlbBSwHF2nzlPpVnjXpTKLaoxQ.jpg",
+        "cast_id": 21,
+        "character": "Ganga",
+        "credit_id": "60896806e19de9003f797f11",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 544978,
+        "known_for_department": "Directing",
+        "name": "K. Viswanath",
+        "original_name": "K. Viswanath",
+        "popularity": 0.5345,
+        "profile_path": "/xV2uf0Vrl8vODySAAwRjp58nbpY.jpg",
+        "cast_id": 22,
+        "character": "Chief Minister",
+        "credit_id": "608968232a210c0029e5fa2c",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 584227,
+        "known_for_department": "Acting",
+        "name": "Seema",
+        "original_name": "Seema",
+        "popularity": 0.6867,
+        "profile_path": "/5VeEKZkIn7C7l7TwUMCYOSaPsym.jpg",
+        "cast_id": 23,
+        "character": "District Judge",
+        "credit_id": "60896855cabfe4003fed994c",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 582186,
+        "known_for_department": "Acting",
+        "name": "Sathyapriya",
+        "original_name": "சத்தியப்பிரியா",
+        "popularity": 0.8544,
+        "profile_path": "/m94jUUyuLafekaxBa6w3h6WVUSP.jpg",
+        "cast_id": 24,
+        "character": "Priya's mother",
+        "credit_id": "60896861944a570040b29e5a",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 580626,
+        "known_for_department": "Acting",
+        "name": "Ilavarasu",
+        "original_name": "Ilavarasu",
+        "popularity": 0.9168,
+        "profile_path": "/gWCREhajMvlOE49g79zyvwdpf5E.jpg",
+        "cast_id": 25,
+        "character": "Singamuthu MP",
+        "credit_id": "6089686fda10f0004249fcba",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1063190,
+        "known_for_department": "Acting",
+        "name": "Singamuthu",
+        "original_name": "Singamuthu",
+        "popularity": 0.4376,
+        "profile_path": "/yJuVHoyidzYIrvGWCnS9f78Mv0X.jpg",
+        "cast_id": 26,
+        "character": "Nattamai",
+        "credit_id": "6089687a0c2710006e21171f",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1423930,
+        "known_for_department": "Acting",
+        "name": "Tiruppachi Benjamin",
+        "original_name": "Benjamin",
+        "popularity": 0.1281,
+        "profile_path": "/lEB2EwiRZE6W1Y4hG6g5CWFNywF.jpg",
+        "cast_id": 17,
+        "character": "Perumal",
+        "credit_id": "6089673184448e007933ea23",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3024761,
+        "known_for_department": "Acting",
+        "name": "Citizen Mani",
+        "original_name": "Citizen Mani",
+        "popularity": 0.1621,
+        "profile_path": null,
+        "cast_id": 27,
+        "character": "Cyclist",
+        "credit_id": "6089688f9a8a8a0028932b96",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1327079,
+        "known_for_department": "Acting",
+        "name": "Bayilvan Ranganathan",
+        "original_name": "Bayilvan Ranganathan",
+        "popularity": 0.556,
+        "profile_path": "/ppdG9xnNM0J5xUHJ09DQkHN4AKw.jpg",
+        "cast_id": 28,
+        "character": "Traffic Police",
+        "credit_id": "62a98830d5569718c6b68e29",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2993690,
+        "known_for_department": "Acting",
+        "name": "Robo Chandru",
+        "original_name": "Robo Chandru",
+        "popularity": 0.0496,
+        "profile_path": "/51p4V6cDddEGn83XpRXQannUQWa.jpg",
+        "cast_id": 29,
+        "character": "",
+        "credit_id": "62a9883b875d1a5279e99a8c",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 518542,
+        "known_for_department": "Production",
+        "name": "V. Swaminathan",
+        "original_name": "V. Swaminathan",
+        "popularity": 0.085,
+        "profile_path": null,
+        "cast_id": 30,
+        "character": "Self",
+        "credit_id": "62a9885b35d1bc4f94e93f11",
+        "order": 19
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3576769,
+        "known_for_department": "Acting",
+        "name": "Vasanthi Guru",
+        "original_name": "Vasanthi Guru",
+        "popularity": 0.353,
+        "profile_path": "/t0H6I4j1nU3moXN3qfMe2Q2zwio.jpg",
+        "cast_id": 31,
+        "character": "Dancer",
+        "credit_id": "62a98872907f261274141237",
+        "order": 20
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 584471,
+        "known_for_department": "Directing",
+        "name": "A. Venkatesh",
+        "original_name": "A. Venkatesh",
+        "popularity": 0.8069,
+        "profile_path": "/la7CFlGa7UA7kaZ0Iu7fYJk9gDb.jpg",
+        "credit_id": "52fe47d3c3a368484e0db91b",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 504509,
+        "known_for_department": "Camera",
+        "name": "R. Ratnavelu",
+        "original_name": "R. Ratnavelu",
+        "popularity": 0.1615,
+        "profile_path": "/TqS0XM5iTbHwULFFB4OcpEbTdE.jpg",
+        "credit_id": "62a988a005b54973b00ed13e",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 545004,
+        "known_for_department": "Editing",
+        "name": "V. T. Vijayan",
+        "original_name": "V. T. Vijayan",
+        "popularity": 0.281,
+        "profile_path": "/9n5fOafjQ6YMhEswVmvGVRa0KwE.jpg",
+        "credit_id": "62a988af5a5ed02d472dc5e3",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1124588,
+        "known_for_department": "Writing",
+        "name": "Pattukottai Prabhakar",
+        "original_name": "Pattukottai Prabhakar",
+        "popularity": 0.1843,
+        "profile_path": null,
+        "credit_id": "62a988d1eb14fa09de0dbe67",
+        "department": "Writing",
+        "job": "Dialogue"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 141075,
+        "known_for_department": "Sound",
+        "name": "Deva",
+        "original_name": "Deva",
+        "popularity": 0.6565,
+        "profile_path": "/nmqZFoKHq52PpAgkd1wdjO11ne.jpg",
+        "credit_id": "62a988f93d4d96341ee4ab6b",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 580909,
+        "known_for_department": "Production",
+        "name": "K. Muralidharan",
+        "original_name": "K. Muralidharan",
+        "popularity": 0.0687,
+        "profile_path": null,
+        "credit_id": "62a9899f907f261275ade588",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 518541,
+        "known_for_department": "Production",
+        "name": "G. Venugopal",
+        "original_name": "G. Venugopal",
+        "popularity": 0.0902,
+        "profile_path": null,
+        "credit_id": "62a989ad6c84920050907fe0",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 518542,
+        "known_for_department": "Production",
+        "name": "V. Swaminathan",
+        "original_name": "V. Swaminathan",
+        "popularity": 0.085,
+        "profile_path": null,
+        "credit_id": "5a73c5e2c3a3685a1b014e66",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 584471,
+        "known_for_department": "Directing",
+        "name": "A. Venkatesh",
+        "original_name": "A. Venkatesh",
+        "popularity": 0.8069,
+        "profile_path": "/la7CFlGa7UA7kaZ0Iu7fYJk9gDb.jpg",
+        "credit_id": "5a73c5f20e0a266430016c90",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1729413,
+        "known_for_department": "Writing",
+        "name": "Na. Muthukumar",
+        "original_name": "நா. முத்துக்குமார்",
+        "popularity": 0.8891,
+        "profile_path": "/4jvZoNdFkce2UjbnqGm1idjBWx2.jpg",
+        "credit_id": "60288d7dd861af0041571fa2",
+        "department": "Writing",
+        "job": "Lyricist"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt2325539",
+    "wikidata_id": "Q4841482",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "IN",
+        "title": "Bhaghavathi The Heman",
+        "type": "Hindi Dubbed"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "Bagavathi, a tea vendor, has big dreams for his younger brother, Guna. However, when Guna's girlfriend's father kills him, Bagavathi must fight to protect Guna's unborn child.",
+          "runtime": 160,
+          "tagline": "",
+          "title": "Bagavathi"
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 157,
+          "tagline": "",
+          "title": "为生命而战"
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "為生命而戰"
+        }
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "IN",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2002-11-04T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  }
+}

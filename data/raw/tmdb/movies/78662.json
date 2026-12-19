@@ -1,0 +1,272 @@
+{
+  "adult": false,
+  "backdrop_path": "/g0guX1WTJAPIvzznggokulbiU8A.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 28,
+      "name": "Action"
+    },
+    {
+      "id": 10749,
+      "name": "Romance"
+    }
+  ],
+  "homepage": "",
+  "id": 78662,
+  "imdb_id": "tt6827080",
+  "origin_country": [
+    "IN"
+  ],
+  "original_language": "ta",
+  "original_title": "செல்வா",
+  "overview": "Selva befriends Kamini, daughter of a minister, who has just moved into his colony. When a terrorist group kidnaps her, Selva rescues her, but ends up paying a price for it.",
+  "popularity": 0.5986,
+  "poster_path": "/iwmrVmQtdyJFu6y9M3o4L6Vq5es.jpg",
+  "production_companies": [],
+  "production_countries": [],
+  "release_date": "1996-12-01",
+  "revenue": 0,
+  "runtime": 0,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Tamil",
+      "iso_639_1": "ta",
+      "name": "தமிழ்"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Selva",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91547,
+        "known_for_department": "Acting",
+        "name": "Vijay",
+        "original_name": "விஜய்",
+        "popularity": 3.2271,
+        "profile_path": "/zbQ1sDRVRHkroWwvrnqYKMerl66.jpg",
+        "cast_id": 3,
+        "character": "Selva",
+        "credit_id": "52fe49acc3a368484e138127",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 452595,
+        "known_for_department": "Acting",
+        "name": "Swathi",
+        "original_name": "Swathi",
+        "popularity": 0.4709,
+        "profile_path": "/gJMbTD4oIm9xhgILC2FjLDo4Abm.jpg",
+        "cast_id": 4,
+        "character": "Sumathi",
+        "credit_id": "52fe49acc3a368484e13812b",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1252556,
+        "known_for_department": "Acting",
+        "name": "Riva Bubber",
+        "original_name": "Riva Bubber",
+        "popularity": 0.3762,
+        "profile_path": "/93fI1WDGWXRLcYzqbYvewRwEfGU.jpg",
+        "cast_id": 14,
+        "character": "Kamini",
+        "credit_id": "6abdfd690b91fafc278f97ff",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237697,
+        "known_for_department": "Acting",
+        "name": "Raghuvaran",
+        "original_name": "ரகுவரன்",
+        "popularity": 1.3623,
+        "profile_path": "/z6IJ61kEaU6cjBHVX2eqxL2nnMx.jpg",
+        "cast_id": 5,
+        "character": "Varatharajan",
+        "credit_id": "52fe49acc3a368484e13812f",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 584136,
+        "known_for_department": "Acting",
+        "name": "Rajan P Dev",
+        "original_name": "Rajan P Dev",
+        "popularity": 0.6022,
+        "profile_path": "/AnxJVFT3LnEOMzNhnR90zzASWVW.jpg",
+        "cast_id": 15,
+        "character": "Vaappa",
+        "credit_id": "6abdfd8263858877fe8a1d20",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 140468,
+        "known_for_department": "Acting",
+        "name": "Senthil",
+        "original_name": "Senthil",
+        "popularity": 1.1209,
+        "profile_path": "/4p0yBgR0tmfVi8evBBG5epJtVIs.jpg",
+        "cast_id": 7,
+        "character": "Magic Guruji",
+        "credit_id": "52fe49acc3a368484e138137",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237603,
+        "known_for_department": "Acting",
+        "name": "Manivannan",
+        "original_name": "Manivannan",
+        "popularity": 0.8066,
+        "profile_path": "/nJSRTgpgTpczHaD8bpSjGPOfQje.jpg",
+        "cast_id": 6,
+        "character": "",
+        "credit_id": "52fe49acc3a368484e138133",
+        "order": 6
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 584471,
+        "known_for_department": "Directing",
+        "name": "A. Venkatesh",
+        "original_name": "A. Venkatesh",
+        "popularity": 0.8069,
+        "profile_path": "/la7CFlGa7UA7kaZ0Iu7fYJk9gDb.jpg",
+        "credit_id": "52fe49acc3a368484e13813d",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1068855,
+        "known_for_department": "Camera",
+        "name": "S. Saravanan",
+        "original_name": "S. Saravanan",
+        "popularity": 0.1552,
+        "profile_path": "/yS5Q9vWhZTNVJBKvMhnriTRf2HG.jpg",
+        "credit_id": "5f93d77d5a991500598f59fc",
+        "department": "Crew",
+        "job": "Cinematography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 584471,
+        "known_for_department": "Directing",
+        "name": "A. Venkatesh",
+        "original_name": "A. Venkatesh",
+        "popularity": 0.8069,
+        "profile_path": "/la7CFlGa7UA7kaZ0Iu7fYJk9gDb.jpg",
+        "credit_id": "5f93d7b7e8131d004f4fa858",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 584126,
+        "known_for_department": "Sound",
+        "name": "Sirpy",
+        "original_name": "Sirpi",
+        "popularity": 0.3427,
+        "profile_path": "/fnEpYEazYaO8g6d0YFYTOvuBnz6.jpg",
+        "credit_id": "5f93d7d807291c0043f22edd",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 110702,
+        "known_for_department": "Editing",
+        "name": "B. Lenin",
+        "original_name": "B. Lenin",
+        "popularity": 0.2778,
+        "profile_path": "/1LZ1xQkE0KTwWc2u8lU6FeE3bjY.jpg",
+        "credit_id": "5f93d8043ff2df0050ae1328",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 545004,
+        "known_for_department": "Editing",
+        "name": "V. T. Vijayan",
+        "original_name": "V. T. Vijayan",
+        "popularity": 0.281,
+        "profile_path": "/9n5fOafjQ6YMhEswVmvGVRa0KwE.jpg",
+        "credit_id": "5f93d8191bf266005103f933",
+        "department": "Editing",
+        "job": "Editor"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt6827080",
+    "wikidata_id": "Q7448847",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "alternative_titles": {
+    "titles": []
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "Selva befriends Kamini, daughter of a minister, who has just moved into his colony. When a terrorist group kidnaps her, Selva rescues her, but ends up paying a price for it.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Selva"
+        }
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "IN",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-12-01T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  }
+}

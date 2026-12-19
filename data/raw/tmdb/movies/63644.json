@@ -1,0 +1,510 @@
+{
+  "adult": false,
+  "backdrop_path": "/mIlBJSY2AKCzW7nzbqsXfaX8Xlc.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 28,
+      "name": "Action"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "homepage": "",
+  "id": 63644,
+  "imdb_id": "tt0422689",
+  "origin_country": [
+    "IN"
+  ],
+  "original_language": "ta",
+  "original_title": "மதுர",
+  "overview": "A vegetable vendor takes care of an elderly woman and her two young daughters, but he has a dark past that wants to catch up with him.",
+  "popularity": 1.0486,
+  "poster_path": "/oCykBqQkGwFK90SldyT6ILdwLXN.jpg",
+  "production_companies": [
+    {
+      "id": 92866,
+      "logo_path": null,
+      "name": "Movie Magic",
+      "origin_country": ""
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "IN",
+      "name": "India"
+    }
+  ],
+  "release_date": "2004-08-29",
+  "revenue": 0,
+  "runtime": 160,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Tamil",
+      "iso_639_1": "ta",
+      "name": "தமிழ்"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Madurey",
+  "video": false,
+  "vote_average": 5.0,
+  "vote_count": 17,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91547,
+        "known_for_department": "Acting",
+        "name": "Vijay",
+        "original_name": "விஜய்",
+        "popularity": 3.2271,
+        "profile_path": "/zbQ1sDRVRHkroWwvrnqYKMerl66.jpg",
+        "cast_id": 1,
+        "character": "Maduravel",
+        "credit_id": "52fe46b4c3a368484e09f457",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 91632,
+        "known_for_department": "Acting",
+        "name": "Sonia Agarwal",
+        "original_name": "Sonia Agarwal",
+        "popularity": 0.778,
+        "profile_path": "/j6wPX2sMjoZzXPhxNYb2sS1xC6m.jpg",
+        "cast_id": 2,
+        "character": "Susheela",
+        "credit_id": "52fe46b4c3a368484e09f45b",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1107017,
+        "known_for_department": "Acting",
+        "name": "Rakshita",
+        "original_name": "Rakshita",
+        "popularity": 0.6591,
+        "profile_path": "/9XsjPZU3ln9jbFGcY1j4iQPkTIV.jpg",
+        "cast_id": 3,
+        "character": "Anitha",
+        "credit_id": "53455056c3a3682598001717",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91549,
+        "known_for_department": "Acting",
+        "name": "Vadivelu",
+        "original_name": "Vadivelu",
+        "popularity": 1.9367,
+        "profile_path": "/sgrnhPeUBocXnFVdCx0NJ5QCOFb.jpg",
+        "cast_id": 4,
+        "character": "Pandu",
+        "credit_id": "53455069c3a36825b300163d",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 150197,
+        "known_for_department": "Acting",
+        "name": "Pasupathy",
+        "original_name": "Pasupathy",
+        "popularity": 0.567,
+        "profile_path": "/luiNwyZPi2snUB7mA4MTyQ1tvU3.jpg",
+        "cast_id": 5,
+        "character": "KTR",
+        "credit_id": "53455088c3a36825b300163f",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 534184,
+        "known_for_department": "Acting",
+        "name": "Seetha",
+        "original_name": "Seetha",
+        "popularity": 0.6971,
+        "profile_path": "/gMIqg8c4gnP9mO40rCW7Sc0ei8D.jpg",
+        "cast_id": 6,
+        "character": "Susheela's Mother",
+        "credit_id": "5345508fc3a36825a800169a",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 511207,
+        "known_for_department": "Acting",
+        "name": "Tejashree",
+        "original_name": "Tejashree",
+        "popularity": 0.3995,
+        "profile_path": "/9zicrXm8I4JC6SVvBhSGhZ9ZCFS.jpg",
+        "cast_id": 7,
+        "character": "Maheshwari",
+        "credit_id": "534550a9c3a36825b3001643",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237603,
+        "known_for_department": "Acting",
+        "name": "Manivannan",
+        "original_name": "Manivannan",
+        "popularity": 0.8066,
+        "profile_path": "/nJSRTgpgTpczHaD8bpSjGPOfQje.jpg",
+        "cast_id": 8,
+        "character": "",
+        "credit_id": "534550c2c3a36825820016cc",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 131262,
+        "known_for_department": "Acting",
+        "name": "Nizhalgal Ravi",
+        "original_name": "Nizhalgal Ravi",
+        "popularity": 1.5809,
+        "profile_path": "/g62k2PPCRcet0PhagJxS3rFTpdK.jpg",
+        "cast_id": 9,
+        "character": "",
+        "credit_id": "534550ce0e0a267bc3001ba7",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 580626,
+        "known_for_department": "Acting",
+        "name": "Ilavarasu",
+        "original_name": "Ilavarasu",
+        "popularity": 0.9168,
+        "profile_path": "/gWCREhajMvlOE49g79zyvwdpf5E.jpg",
+        "cast_id": 10,
+        "character": "",
+        "credit_id": "534550da0e0a267bc6001bba",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 586536,
+        "known_for_department": "Acting",
+        "name": "A. V. Ramanan",
+        "original_name": "A. V. Ramanan",
+        "popularity": 0.1082,
+        "profile_path": "/1Nx3JIbL2afcfI6Fe85bk4CYnal.jpg",
+        "cast_id": 11,
+        "character": "",
+        "credit_id": "534550e10e0a267bc3001ba9",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1033426,
+        "known_for_department": "Acting",
+        "name": "Yugendran",
+        "original_name": "Yugendran",
+        "popularity": 0.2924,
+        "profile_path": "/rp11uukH0gA8nEXN04QWU6UvEuR.jpg",
+        "cast_id": 12,
+        "character": "",
+        "credit_id": "534551400e0a267bd1001b5b",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 580847,
+        "known_for_department": "Acting",
+        "name": "Manikka Vinayagam",
+        "original_name": "Manikka Vinayagam",
+        "popularity": 0.2211,
+        "profile_path": null,
+        "cast_id": 17,
+        "character": "Maduravel's Father",
+        "credit_id": "59f56e13925141428200995a",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 580842,
+        "known_for_department": "Acting",
+        "name": "Shanmugarajan",
+        "original_name": "Shanmugarajan",
+        "popularity": 0.68,
+        "profile_path": "/6UzjjWrsbxptIeUUaQiHbtBfN3K.jpg",
+        "cast_id": 18,
+        "character": "Police Officer",
+        "credit_id": "59f56e229251414257009b60",
+        "order": 13
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1068855,
+        "known_for_department": "Camera",
+        "name": "S. Saravanan",
+        "original_name": "S. Saravanan",
+        "popularity": 0.1552,
+        "profile_path": "/yS5Q9vWhZTNVJBKvMhnriTRf2HG.jpg",
+        "credit_id": "605cac7725cd85005551a49c",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2981293,
+        "known_for_department": "Writing",
+        "name": "Kabilan",
+        "original_name": "Kabilan",
+        "popularity": 0.3203,
+        "profile_path": "/8llHDpxKEaltSW7yrabcLj6xRxm.jpg",
+        "credit_id": "605caac27614210028a2636b",
+        "department": "Writing",
+        "job": "Lyricist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 583970,
+        "known_for_department": "Writing",
+        "name": "Ramana Madhesh",
+        "original_name": "Ramana Madhesh",
+        "popularity": 0.2007,
+        "profile_path": null,
+        "credit_id": "534551f80e0a267bc6001bc6",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 583970,
+        "known_for_department": "Writing",
+        "name": "Ramana Madhesh",
+        "original_name": "Ramana Madhesh",
+        "popularity": 0.2007,
+        "profile_path": null,
+        "credit_id": "534551ff0e0a267bc6001bc8",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1325428,
+        "known_for_department": "Crew",
+        "name": "Kanal Kannan",
+        "original_name": "Kanal Kannan",
+        "popularity": 0.7005,
+        "profile_path": "/6dqSHpDLaco0RX7MNwhuwxT5vkc.jpg",
+        "credit_id": "59f56f28c3a3682daa0090db",
+        "department": "Crew",
+        "job": "Stunt Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 110297,
+        "known_for_department": "Sound",
+        "name": "Vidyasagar",
+        "original_name": "Vidyasagar",
+        "popularity": 0.408,
+        "profile_path": "/f0mzntGkD90Brbg0db7w8WCPGIT.jpg",
+        "credit_id": "59f56ef9c3a3682daa0090af",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1439810,
+        "known_for_department": "Art",
+        "name": "Rajeevan",
+        "original_name": "Rajeevan",
+        "popularity": 0.2544,
+        "profile_path": "/iTU10xpIngOD9wLbz8DJdKyI80R.jpg",
+        "credit_id": "59f56f05c3a3682e0c0095cc",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 583970,
+        "known_for_department": "Writing",
+        "name": "Ramana Madhesh",
+        "original_name": "Ramana Madhesh",
+        "popularity": 0.2007,
+        "profile_path": null,
+        "credit_id": "59f56e99c3a3682df4008737",
+        "department": "Writing",
+        "job": "Story"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 583970,
+        "known_for_department": "Writing",
+        "name": "Ramana Madhesh",
+        "original_name": "Ramana Madhesh",
+        "popularity": 0.2007,
+        "profile_path": null,
+        "credit_id": "59f56e9092514142820099fc",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1460457,
+        "known_for_department": "Writing",
+        "name": "Bharathan",
+        "original_name": "Bharathan",
+        "popularity": 0.1625,
+        "profile_path": "/nU1nlfNsF4PRuIZUgUEQipbMBhK.jpg",
+        "credit_id": "59f56ecac3a3682e0c00959a",
+        "department": "Writing",
+        "job": "Dialogue"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 583970,
+        "known_for_department": "Writing",
+        "name": "Ramana Madhesh",
+        "original_name": "Ramana Madhesh",
+        "popularity": 0.2007,
+        "profile_path": null,
+        "credit_id": "59f56ea29251414282009a13",
+        "department": "Writing",
+        "job": "Dialogue"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 81090,
+        "known_for_department": "Editing",
+        "name": "Anthony",
+        "original_name": "Anthony",
+        "popularity": 0.2325,
+        "profile_path": "/zNKpopeEnQUqmHBdqqAYRfkcBhZ.jpg",
+        "credit_id": "59f56f1e92514142c90095f2",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1640322,
+        "known_for_department": "Crew",
+        "name": "Brinda Gopal",
+        "original_name": "Brinda",
+        "popularity": 0.2963,
+        "profile_path": "/fcC4NTNqQZaJtVuFHM9oRUDr97Y.jpg",
+        "credit_id": "5de8bd0a11386c0011570e11",
+        "department": "Crew",
+        "job": "Choreographer"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0422689",
+    "wikidata_id": "Q3429434",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "IN",
+        "title": "Madhurey",
+        "type": "alternative spelling"
+      },
+      {
+        "iso_3166_1": "IN",
+        "title": "Sarfarosh Dobaara",
+        "type": "Hindi Dubbed"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "A vegetable vendor takes care of an elderly woman and her two young daughters, but he has a dark past that wants to catch up with him.",
+          "runtime": 160,
+          "tagline": "",
+          "title": "Madurey"
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "马杜赖，这个城市生活在KTR的残暴统治下，人民生活不堪困苦，是谁站出来对抗恶势力，解救民众于水深火热？ 他是一个市井小民，也是一个伟大的英雄，还是一个视生死与功名如粪土的真男儿，为了民众的生活与恶势力斗智斗勇，为了让家人能够平安，他隐瞒了一切以至于母亲对他怒颜相向，甚至大义灭亲，待一切尘埃落定，等待我们的又是什么呢？ 故事精彩纷呈，情节跌宕起伏，绝对让你眼界大开……",
+          "runtime": 148,
+          "tagline": "",
+          "title": "马杜赖"
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "馬杜賴，這個城市生活在 KTR 的殘暴統治下，人民生活不堪困苦，是誰站出來對抗惡勢力，解救民眾於水深火熱？\r 他是一個市井小民，也是一個偉大的英雄，還是一個視生死與功名如糞土的真男兒，為了民眾的生活與惡勢力鬥智鬥勇，為了讓家人能夠平安，他隱瞞了一切以至於母親對他怒顏相向，甚至大義滅親，待一切塵埃落定，等待我們的又是什麼呢？\r 故事精彩紛呈，情節跌宕起伏，絕對讓你眼界大開……",
+          "runtime": 0,
+          "tagline": "",
+          "title": "馬杜賴"
+        }
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "IN",
+        "release_dates": [
+          {
+            "certification": "U",
+            "descriptors": [],
+            "iso_639_1": "ta",
+            "note": "",
+            "release_date": "2004-08-29T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  }
+}

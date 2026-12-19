@@ -1,0 +1,644 @@
+{
+  "adult": false,
+  "backdrop_path": "/7WvqS5L82rClyGx6bxWvJ7mKyoq.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 28,
+      "name": "Action"
+    }
+  ],
+  "homepage": "",
+  "id": 69651,
+  "imdb_id": "tt0330977",
+  "origin_country": [
+    "IN"
+  ],
+  "original_language": "ta",
+  "original_title": "தமிழன்",
+  "overview": "Surya is a lawyer with right values, who tries to redress things the legal way. He falls in love with Priya. His brother-in-law Shakthivel, also an upright lawyer, is killed in the process of upholding justice. Surya's sister also meets a pitiful end at the hands of criminals. But Surya refuses to give up. His mission is to make the layman understand his legal rights and how he does so forms the crux of the story.",
+  "popularity": 1.1065,
+  "poster_path": "/3Y6SCeHkCz1JBakEnDqG6xwbn0o.jpg",
+  "production_companies": [
+    {
+      "id": 16413,
+      "logo_path": null,
+      "name": "G. V. Films",
+      "origin_country": "IN"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "IN",
+      "name": "India"
+    }
+  ],
+  "release_date": "2002-04-12",
+  "revenue": 0,
+  "runtime": 150,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Tamil",
+      "iso_639_1": "ta",
+      "name": "தமிழ்"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Born to win.",
+  "title": "Thamizhan",
+  "video": false,
+  "vote_average": 5.8,
+  "vote_count": 13,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91547,
+        "known_for_department": "Acting",
+        "name": "Vijay",
+        "original_name": "விஜய்",
+        "popularity": 3.2271,
+        "profile_path": "/zbQ1sDRVRHkroWwvrnqYKMerl66.jpg",
+        "cast_id": 3,
+        "character": "Surya",
+        "credit_id": "52fe47d3c3a368484e0db957",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 77234,
+        "known_for_department": "Acting",
+        "name": "Priyanka Chopra Jonas",
+        "original_name": "Priyanka Chopra Jonas",
+        "popularity": 3.3758,
+        "profile_path": "/hh48u9scic0nITGtzi9b6rJeAtT.jpg",
+        "cast_id": 2,
+        "character": "Priya",
+        "credit_id": "52fe47d3c3a368484e0db953",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 130111,
+        "known_for_department": "Acting",
+        "name": "Nassar",
+        "original_name": "Nassar",
+        "popularity": 2.018,
+        "profile_path": "/p3I0tSQY3C5qZW3NzFfbpjKPNL6.jpg",
+        "cast_id": 1,
+        "character": "Shakthivel",
+        "credit_id": "52fe47d3c3a368484e0db94f",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 584324,
+        "known_for_department": "Acting",
+        "name": "Revathi",
+        "original_name": "Revathi",
+        "popularity": 0.9832,
+        "profile_path": "/sXS4erG255VJlP7XYAduNBNPyDL.jpg",
+        "cast_id": 5,
+        "character": "Surya's sister",
+        "credit_id": "52fe47d3c3a368484e0db95f",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 85523,
+        "known_for_department": "Acting",
+        "name": "Vivek",
+        "original_name": "Vivek",
+        "popularity": 1.9574,
+        "profile_path": "/bewezDUvFZ3I4vUsHUyTTZl9e2D.jpg",
+        "cast_id": 4,
+        "character": "Nandakumar",
+        "credit_id": "52fe47d3c3a368484e0db95b",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 85684,
+        "known_for_department": "Acting",
+        "name": "Ashish Vidhyarthi",
+        "original_name": "Ashish Vidhyarthi",
+        "popularity": 0.9053,
+        "profile_path": "/iBUUpfHZIfpC5afHrHwcyGTHKQF.jpg",
+        "cast_id": 17,
+        "character": "G.K",
+        "credit_id": "5b4f0b38c3a368304d00de98",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 131261,
+        "known_for_department": "Acting",
+        "name": "Delhi Ganesh",
+        "original_name": "Delhi Ganesh",
+        "popularity": 0.5746,
+        "profile_path": "/8oMzQRumoUs5a6iStcK1B3znY1D.jpg",
+        "cast_id": 18,
+        "character": "Lawyer Laxminarayanan",
+        "credit_id": "5b4f0b430e0a264b8d00bd54",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 238021,
+        "known_for_department": "Acting",
+        "name": "Vinu Chakravarthy",
+        "original_name": "Vinu Chakravarthy",
+        "popularity": 1.5348,
+        "profile_path": "/o83gIfpvnPe4wPTtUTwA7JImqQd.jpg",
+        "cast_id": 19,
+        "character": "MLA",
+        "credit_id": "5b4f0b51c3a368305e00c537",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 130114,
+        "known_for_department": "Acting",
+        "name": "M. S. Bhaskar",
+        "original_name": "M. S. Bhaskar",
+        "popularity": 1.1062,
+        "profile_path": "/jyamX33xAwz2ZWCgh29qkg9exb8.jpg",
+        "cast_id": 20,
+        "character": "Ganesan",
+        "credit_id": "5b4f0b5ec3a368305500c916",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 584239,
+        "known_for_department": "Acting",
+        "name": "Poornam Viswanathan",
+        "original_name": "Poornam Viswanathan",
+        "popularity": 0.3751,
+        "profile_path": "/6jEJtco2FSAGp2ecwtf1nlWXDNO.jpg",
+        "cast_id": 21,
+        "character": "Vishwanthan",
+        "credit_id": "5b4f0b63c3a368304b00b8ed",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1387230,
+        "known_for_department": "Acting",
+        "name": "Bhalajie",
+        "original_name": "Bhalajie",
+        "popularity": 0.3547,
+        "profile_path": "/tXNiiquOMYl6ZGWXHeJGlvBvQKx.jpg",
+        "cast_id": 29,
+        "character": "Sekhar",
+        "credit_id": "6024f8acdd25890040bf6a06",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 544983,
+        "known_for_department": "Acting",
+        "name": "Charu Haasan",
+        "original_name": "Charu Haasan",
+        "popularity": 0.3601,
+        "profile_path": "/8qF7C0xNWkmeQly6f3n3h8D3ubo.jpg",
+        "cast_id": 26,
+        "character": "Sivaraman",
+        "credit_id": "6024f846c5ada500407f2694",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 584745,
+        "known_for_department": "Acting",
+        "name": "Vasu Vikram",
+        "original_name": "Vasu Vikram",
+        "popularity": 0.4337,
+        "profile_path": "/yh6hO0A8Q0cGbr7zuZnNc2hsNvT.jpg",
+        "cast_id": 27,
+        "character": "Govindhan",
+        "credit_id": "6024f85b9d2b63003e681e2a",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1340538,
+        "known_for_department": "Acting",
+        "name": "Vincent Roy",
+        "original_name": "Vincent Roy",
+        "popularity": 0.2955,
+        "profile_path": "/lNMDRP2RlKlfOOGbzhF0w4wylev.jpg",
+        "cast_id": 23,
+        "character": "DCP Muthuvel",
+        "credit_id": "5b4f0b83c3a368305200d531",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 585342,
+        "known_for_department": "Acting",
+        "name": "Muthukalai",
+        "original_name": "Muthukalai",
+        "popularity": 0.42,
+        "profile_path": "/viUGSXh2YftvLF4nGq3KewsYmRA.jpg",
+        "cast_id": 25,
+        "character": "Auto driver",
+        "credit_id": "5b4f0b99c3a368304b00b936",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1509985,
+        "known_for_department": "Crew",
+        "name": "Sridhar",
+        "original_name": "Sridhar",
+        "popularity": 0.2214,
+        "profile_path": null,
+        "cast_id": 28,
+        "character": "Dancer",
+        "credit_id": "6024f8876a3448004012dd62",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1327079,
+        "known_for_department": "Acting",
+        "name": "Bayilvan Ranganathan",
+        "original_name": "Bayilvan Ranganathan",
+        "popularity": 0.556,
+        "profile_path": "/ppdG9xnNM0J5xUHJ09DQkHN4AKw.jpg",
+        "cast_id": 24,
+        "character": "",
+        "credit_id": "5b4f0b8a92514138e300ae73",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2081649,
+        "known_for_department": "Acting",
+        "name": "Besant Ravi",
+        "original_name": "Besant Ravi",
+        "popularity": 0.4479,
+        "profile_path": "/soypBN97yy0agkvkiRTVsHapepT.jpg",
+        "cast_id": 22,
+        "character": "",
+        "credit_id": "5b4f0b690e0a264b8600c077",
+        "order": 17
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 581668,
+        "known_for_department": "Art",
+        "name": "Veera Samar",
+        "original_name": "Veera Samar",
+        "popularity": 0.3232,
+        "profile_path": "/mLAR3Gz7ZCwMBADnOQQHlq8OoGH.jpg",
+        "credit_id": "63842872229ae215b45ef26e",
+        "department": "Art",
+        "job": "Assistant Art Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1204644,
+        "known_for_department": "Directing",
+        "name": "Ponram",
+        "original_name": "Ponram",
+        "popularity": 0.1682,
+        "profile_path": null,
+        "credit_id": "6384288cb3316b0084a8065f",
+        "department": "Directing",
+        "job": "Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1657721,
+        "known_for_department": "Writing",
+        "name": "Abdul Majith",
+        "original_name": "Abdul Majith",
+        "popularity": 0.0955,
+        "profile_path": null,
+        "credit_id": "5b4f0a30c3a368305a009fd3",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237631,
+        "known_for_department": "Directing",
+        "name": "S. A. Chandrasekhar",
+        "original_name": "S. A. Chandrasekhar",
+        "popularity": 1.1378,
+        "profile_path": "/eEdj8pVV4AVjTKpsv0FURc9txix.jpg",
+        "credit_id": "5b4f0a4c92514138c800b17c",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1341225,
+        "known_for_department": "Production",
+        "name": "G. Venkateswaran",
+        "original_name": "G. Venkateswaran",
+        "popularity": 0.1831,
+        "profile_path": "/bIu4SjQr2pfZuj0gOA4MSOSy5xu.jpg",
+        "credit_id": "5b4f0a5d92514138cb00b6be",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237662,
+        "known_for_department": "Sound",
+        "name": "D. Imman",
+        "original_name": "D. Imman",
+        "popularity": 0.3477,
+        "profile_path": "/dZF2DEx8LKRTUZVt0GCOBQ0JjZ8.jpg",
+        "credit_id": "5b4f0a700e0a264b8400c676",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 230004,
+        "known_for_department": "Camera",
+        "name": "N K Ekambaram",
+        "original_name": "N K Ekambaram",
+        "popularity": 0.1591,
+        "profile_path": null,
+        "credit_id": "5b4f0a80c3a368305e00c42d",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 961268,
+        "known_for_department": "Art",
+        "name": "Sabu Cyril",
+        "original_name": "Sabu Cyril",
+        "popularity": 0.3238,
+        "profile_path": "/4FzYjsNuVLPju10WDcVTlZf0EVn.jpg",
+        "credit_id": "5b4f0a8d92514138cf00afa6",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1325428,
+        "known_for_department": "Crew",
+        "name": "Kanal Kannan",
+        "original_name": "Kanal Kannan",
+        "popularity": 0.7005,
+        "profile_path": "/6dqSHpDLaco0RX7MNwhuwxT5vkc.jpg",
+        "credit_id": "5b4f0a9d0e0a264b8d00bc88",
+        "department": "Crew",
+        "job": "Stunt Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237968,
+        "known_for_department": "Crew",
+        "name": "Raju Sundaram",
+        "original_name": "Raju Sundaram",
+        "popularity": 0.6125,
+        "profile_path": "/zNnOzgKlosRdmO4bG8aDMAYEWWs.jpg",
+        "credit_id": "5b4f0aa50e0a264b7d00c304",
+        "department": "Crew",
+        "job": "Choreographer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1657721,
+        "known_for_department": "Writing",
+        "name": "Abdul Majith",
+        "original_name": "Abdul Majith",
+        "popularity": 0.0955,
+        "profile_path": null,
+        "credit_id": "5b4f0ac3c3a368305e00c479",
+        "department": "Writing",
+        "job": "Story"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1657721,
+        "known_for_department": "Writing",
+        "name": "Abdul Majith",
+        "original_name": "Abdul Majith",
+        "popularity": 0.0955,
+        "profile_path": null,
+        "credit_id": "5b4f0aca92514138c600ba1b",
+        "department": "Writing",
+        "job": "Dialogue"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 545004,
+        "known_for_department": "Editing",
+        "name": "V. T. Vijayan",
+        "original_name": "V. T. Vijayan",
+        "popularity": 0.281,
+        "profile_path": "/9n5fOafjQ6YMhEswVmvGVRa0KwE.jpg",
+        "credit_id": "5b4f0ad60e0a264b8000c366",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2081011,
+        "known_for_department": "Sound",
+        "name": "Tippu",
+        "original_name": "Tippu",
+        "popularity": 0.416,
+        "profile_path": "/6WYtvgbvTWNAMtVYdXGzRWHA2z3.jpg",
+        "credit_id": "6024f94c03f0b6003ce4949b",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237662,
+        "known_for_department": "Sound",
+        "name": "D. Imman",
+        "original_name": "D. Imman",
+        "popularity": 0.3477,
+        "profile_path": "/dZF2DEx8LKRTUZVt0GCOBQ0JjZ8.jpg",
+        "credit_id": "6024f96995c0af003f54f752",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 85581,
+        "known_for_department": "Sound",
+        "name": "Shankar Mahadevan",
+        "original_name": "Shankar Mahadevan",
+        "popularity": 0.5481,
+        "profile_path": "/dUzAQPFi8t1EOA3XVM5d0ftJCjN.jpg",
+        "credit_id": "6024f98eef9d7263bd5720cc",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91547,
+        "known_for_department": "Acting",
+        "name": "Vijay",
+        "original_name": "விஜய்",
+        "popularity": 3.2271,
+        "profile_path": "/zbQ1sDRVRHkroWwvrnqYKMerl66.jpg",
+        "credit_id": "6024f99ed6c30000406b8fc2",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 77234,
+        "known_for_department": "Acting",
+        "name": "Priyanka Chopra Jonas",
+        "original_name": "Priyanka Chopra Jonas",
+        "popularity": 3.3758,
+        "profile_path": "/hh48u9scic0nITGtzi9b6rJeAtT.jpg",
+        "credit_id": "6024f9b26a3448003d128f8d",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2067890,
+        "known_for_department": "Sound",
+        "name": "Karthik",
+        "original_name": "Karthik",
+        "popularity": 0.4956,
+        "profile_path": "/52p4kSTUZuw4KqV8pqu5Qr7IKnt.jpg",
+        "credit_id": "6024f9c8d6c30000416df7e8",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1422792,
+        "known_for_department": "Sound",
+        "name": "Anuradha Sriram",
+        "original_name": "Anuradha Sriram",
+        "popularity": 0.255,
+        "profile_path": "/eTzC68JPJuT2pXcVSq7ciSHtBpI.jpg",
+        "credit_id": "6024f9d903f0b6003de4f210",
+        "department": "Sound",
+        "job": "Playback Singer"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0330977",
+    "wikidata_id": "Q7709996",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "IN",
+        "title": "Tamizhan",
+        "type": "Tamil"
+      },
+      {
+        "iso_3166_1": "IN",
+        "title": "Tamilan",
+        "type": "Tamil"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "Surya is a lawyer with right values, who tries to redress things the legal way. He falls in love with Priya. His brother-in-law Shakthivel, also an upright lawyer, is killed in the process of upholding justice. Surya's sister also meets a pitiful end at the hands of criminals. But Surya refuses to give up. His mission is to make the layman understand his legal rights and how he does so forms the crux of the story.",
+          "runtime": 150,
+          "tagline": "Born to win.",
+          "title": "Thamizhan"
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "homepage": "",
+          "overview": "Веселая и беззаботная жизнь главного героя Сурая - молодого адвоката - неожиданно меняется, когда он встречает в городском океанариуме главную героиню Прийю. Она советует ему сменить образ жизни, чтобы его родная сестра могла им гордиться. Смерть сводного брата, а затем и родной сестры, павших от рук злодея мистера Г.К., координально меняют представление о мироустройстве Сурая. Махинации с недвижимостью злодея побуждают главного героя открыть частную практику для бедняков, посредством которой он рассказывает им их права. Это не проходит мимо глаз мистера Г.К., который сажает Сурая в тюрьму. Чтобы остановить народный гнев и проучить бандита, Сурай и Прийя разрабатывают свой план мести...",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Рожденные побеждать"
+        }
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "IN",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "ta",
+            "note": "",
+            "release_date": "2002-04-12T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  }
+}

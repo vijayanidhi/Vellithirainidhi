@@ -1,0 +1,679 @@
+{
+  "adult": false,
+  "backdrop_path": "/7xcNCBESNqNkHMKIvm1cY75TdpU.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 28,
+      "name": "Action"
+    },
+    {
+      "id": 35,
+      "name": "Comedy"
+    }
+  ],
+  "homepage": "",
+  "id": 24383,
+  "imdb_id": "tt1451763",
+  "origin_country": [
+    "IN"
+  ],
+  "original_language": "ta",
+  "original_title": "வில்லு",
+  "overview": "A son decides to avenge his father, an army officer, who was falsely framed and killed by three corrupt officers. Fatefully, he also ends up falling in love with the daughter of one of the killers.",
+  "popularity": 0.901,
+  "poster_path": "/rya0ivrIeTy6EzgJpoFrbNxyZam.jpg",
+  "production_companies": [
+    {
+      "id": 7143,
+      "logo_path": "/j4Ytwi1ZuCY6qxYvi11XZkewmys.png",
+      "name": "Ayngaran International",
+      "origin_country": "GB"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "IN",
+      "name": "India"
+    }
+  ],
+  "release_date": "2009-01-12",
+  "revenue": 0,
+  "runtime": 135,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Tamil",
+      "iso_639_1": "ta",
+      "name": "தமிழ்"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Villu",
+  "video": false,
+  "vote_average": 3.8,
+  "vote_count": 33,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91547,
+        "known_for_department": "Acting",
+        "name": "Vijay",
+        "original_name": "விஜய்",
+        "popularity": 3.2271,
+        "profile_path": "/zbQ1sDRVRHkroWwvrnqYKMerl66.jpg",
+        "cast_id": 2,
+        "character": "Pugazh and Major Saravanan",
+        "credit_id": "52fe4493c3a368484e02a947",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 91548,
+        "known_for_department": "Acting",
+        "name": "Nayanthara",
+        "original_name": "Nayanthara",
+        "popularity": 2.8733,
+        "profile_path": "/blZpbGHG3pEO9e1yiIxr0qENtWd.jpg",
+        "cast_id": 3,
+        "character": "Janavi",
+        "credit_id": "52fe4493c3a368484e02a94b",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91549,
+        "known_for_department": "Acting",
+        "name": "Vadivelu",
+        "original_name": "Vadivelu",
+        "popularity": 1.9367,
+        "profile_path": "/sgrnhPeUBocXnFVdCx0NJ5QCOFb.jpg",
+        "cast_id": 4,
+        "character": "Maadaswamy",
+        "credit_id": "52fe4493c3a368484e02a94f",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 89153,
+        "known_for_department": "Acting",
+        "name": "Prakash Raj",
+        "original_name": "Prakash Raj",
+        "popularity": 3.7607,
+        "profile_path": "/dJvFZOXmZdkYCOUcKTXQAhBcAoH.jpg",
+        "cast_id": 5,
+        "character": "J.D.",
+        "credit_id": "52fe4493c3a368484e02a953",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 141697,
+        "known_for_department": "Acting",
+        "name": "Ranjitha",
+        "original_name": "Ranjitha",
+        "popularity": 0.8604,
+        "profile_path": "/yo0SEaEXg9MBq95l9XObeEjg47Y.jpg",
+        "cast_id": 16,
+        "character": "Pugazh's Mother",
+        "credit_id": "5fdde0314a4bfc003d744401",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 587719,
+        "known_for_department": "Acting",
+        "name": "Manoj K Jayan",
+        "original_name": "Manoj K Jayan",
+        "popularity": 0.5124,
+        "profile_path": "/jTKRE7c208lvZLNwrLtMleiV8DS.jpg",
+        "cast_id": 17,
+        "character": "Inspector Joseph",
+        "credit_id": "5fdde05a79b3d4003d297f9d",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1333516,
+        "known_for_department": "Acting",
+        "name": "Devaraj",
+        "original_name": "Devaraj",
+        "popularity": 0.2924,
+        "profile_path": "/nUvDzDVZ5q0Hnze8iQwOJe3QiS9.jpg",
+        "cast_id": 18,
+        "character": "Shaan",
+        "credit_id": "5fdde0740e4419003fe7ac1d",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 148363,
+        "known_for_department": "Acting",
+        "name": "Adithya Menon",
+        "original_name": "Adithya Menon",
+        "popularity": 0.5828,
+        "profile_path": "/5cmnhtj6npxjKQ8SwqopNfnHBYD.jpg",
+        "cast_id": 19,
+        "character": "Rakka",
+        "credit_id": "5fdde0bcd70594003c294773",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 581072,
+        "known_for_department": "Acting",
+        "name": "Anandaraj",
+        "original_name": "Anandaraj",
+        "popularity": 1.9738,
+        "profile_path": "/gZxzckfurzV0oQOME8b1ATNoMHD.jpg",
+        "cast_id": 20,
+        "character": "J. D.'s and Shaan's Henchman",
+        "credit_id": "5fdde0d6d70594003d28f830",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 229982,
+        "known_for_department": "Acting",
+        "name": "Sriman",
+        "original_name": "சிறீமன்",
+        "popularity": 1.1267,
+        "profile_path": "/81liscP15XwpOUmcEid32dcBWyT.jpg",
+        "cast_id": 21,
+        "character": "Max / Gandy",
+        "credit_id": "5fdde0f1eb093200424f839b",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 237970,
+        "known_for_department": "Acting",
+        "name": "Geetha",
+        "original_name": "Geetha",
+        "popularity": 0.7753,
+        "profile_path": "/lSLF837hWXPWAvMAmO157113r4j.jpg",
+        "cast_id": 22,
+        "character": "Shaan's Wife / Pugazh's Foster Mother",
+        "credit_id": "5fdde10db0ba7e003f9e7970",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 238022,
+        "known_for_department": "Acting",
+        "name": "Vaiyapuri",
+        "original_name": "Vaiyapuri",
+        "popularity": 0.8682,
+        "profile_path": "/dXWg4R0zuJEOuEIPZo0ibu355aA.jpg",
+        "cast_id": 23,
+        "character": "Pugazh's Friend",
+        "credit_id": "5fdde2c5d7107e003bc71883",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 544996,
+        "known_for_department": "Acting",
+        "name": "Raj Kapoor",
+        "original_name": "Raj Kapoor",
+        "popularity": 0.87,
+        "profile_path": "/Uf6j10nvqnDMPbXk3UwYVJWpcA.jpg",
+        "cast_id": 24,
+        "character": "Village Head",
+        "credit_id": "5fdde2f0be2d4900414d6b46",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1261149,
+        "known_for_department": "Acting",
+        "name": "Mithu Chakrabarty",
+        "original_name": "Mithu Chakrabarty",
+        "popularity": 0.4501,
+        "profile_path": "/khvM9MFuLAnsPPX81f3BDF5ZE8v.jpg",
+        "cast_id": 34,
+        "character": "Janavi's Mother",
+        "credit_id": "5fdde67cb0ba7e00419ec2ca",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 544873,
+        "known_for_department": "Acting",
+        "name": "Dhamu",
+        "original_name": "Dhamu",
+        "popularity": 0.5015,
+        "profile_path": "/rM6NCyB4oqZdcGrKbfIHyAjnSDJ.jpg",
+        "cast_id": 25,
+        "character": "VJ",
+        "credit_id": "5fdde411d70594003c294ee7",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 580880,
+        "known_for_department": "Acting",
+        "name": "Aarthi",
+        "original_name": "Aarthi",
+        "popularity": 0.4093,
+        "profile_path": "/wjtEeFzyjNnxGSYGBKUsSKbTMzH.jpg",
+        "cast_id": 26,
+        "character": "Janavi's Friend",
+        "credit_id": "5fdde4304a4bfc003f73f888",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 580891,
+        "known_for_department": "Acting",
+        "name": "Pandu",
+        "original_name": "Pandu",
+        "popularity": 0.7276,
+        "profile_path": "/rMp0TKuuKkQ49EcHIEsLP4vjozz.jpg",
+        "cast_id": 27,
+        "character": "Jyothi's Father",
+        "credit_id": "5fdde44b4a4bfc003d744998",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 580786,
+        "known_for_department": "Acting",
+        "name": "T. P. Gajendran",
+        "original_name": "T. P. Gajendran",
+        "popularity": 0.3245,
+        "profile_path": "/10h53qLsCAazRdm8Bei1i3ZjSPo.jpg",
+        "cast_id": 28,
+        "character": "Marriage Guest",
+        "credit_id": "5fdde465d70594003f291ad8",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 528638,
+        "known_for_department": "Acting",
+        "name": "Mumaith Khan",
+        "original_name": "Mumaith Khan",
+        "popularity": 0.6414,
+        "profile_path": "/sTXbjJxDsetdBVZrbUIB0hWhr8y.jpg",
+        "cast_id": 29,
+        "character": "(Special Appearance in the Song \"Daddy Mummy\")",
+        "credit_id": "5fdde482fd4a96003e2d7acb",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 82078,
+        "known_for_department": "Acting",
+        "name": "Khusbhu Sundar",
+        "original_name": "Khusbhu Sundar",
+        "popularity": 1.9425,
+        "profile_path": "/cu6ABz6a7iR1hLlCvBUzDSM2vag.jpg",
+        "cast_id": 30,
+        "character": "(Special Appearance in the Song \"Rama Rama\")",
+        "credit_id": "5fdde49efd4a9600402dd95e",
+        "order": 19
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 584749,
+        "known_for_department": "Acting",
+        "name": "Fefsi Vijayan",
+        "original_name": "Fefsi Vijayan",
+        "popularity": 0.4497,
+        "profile_path": "/eSsFGtDqORAOrLumXzEEwApNa54.jpg",
+        "cast_id": 31,
+        "character": "(Special Appearance in the Song \"Jalsa\")",
+        "credit_id": "5fdde4d03c887d0040ab6250",
+        "order": 20
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 238013,
+        "known_for_department": "Camera",
+        "name": "Ravi Varman",
+        "original_name": "Ravi Varman",
+        "popularity": 0.3663,
+        "profile_path": "/mIhH5PYAfWLkEzanZh7UdnDPHXc.jpg",
+        "cast_id": 32,
+        "character": "(Special Appearance in the Song \"Rama Rama\")",
+        "credit_id": "5fdde4f5bbe1dd00401bd526",
+        "order": 21
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 89154,
+        "known_for_department": "Acting",
+        "name": "Prabhu Deva",
+        "original_name": "Prabhu Deva",
+        "popularity": 1.1831,
+        "profile_path": "/lfVxoyweEPkIu6zFa44ajPuSJA1.jpg",
+        "cast_id": 33,
+        "character": "(Special Appearance in the Song \"Rama Rama\")",
+        "credit_id": "5fdde5154a4bfc003f73f97c",
+        "order": 22
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2981293,
+        "known_for_department": "Writing",
+        "name": "Kabilan",
+        "original_name": "Kabilan",
+        "popularity": 0.3203,
+        "profile_path": "/8llHDpxKEaltSW7yrabcLj6xRxm.jpg",
+        "credit_id": "605cdad77c6de300538be9a0",
+        "department": "Writing",
+        "job": "Lyricist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91551,
+        "known_for_department": "Acting",
+        "name": "C. Arun Pandian",
+        "original_name": "C. Arun Pandian",
+        "popularity": 0.3118,
+        "profile_path": "/rKIQWsynKIxHJRBZqEERNcZTNGF.jpg",
+        "credit_id": "52fe4493c3a368484e02a95f",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 89154,
+        "known_for_department": "Acting",
+        "name": "Prabhu Deva",
+        "original_name": "Prabhu Deva",
+        "popularity": 1.1831,
+        "profile_path": "/lfVxoyweEPkIu6zFa44ajPuSJA1.jpg",
+        "credit_id": "52fe4493c3a368484e02a943",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91550,
+        "known_for_department": "Production",
+        "name": "K. Karunamoorthy",
+        "original_name": "K. Karunamoorthy",
+        "popularity": 0.1357,
+        "profile_path": null,
+        "credit_id": "52fe4493c3a368484e02a959",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1301701,
+        "known_for_department": "Writing",
+        "name": "Pa. Vijay",
+        "original_name": "Pa. Vijay",
+        "popularity": 0.5314,
+        "profile_path": "/kNpC4qMfZrERPi8vvnIHK7cJM0f.jpg",
+        "credit_id": "6269bb9dc048a9009c48ca00",
+        "department": "Writing",
+        "job": "Lyricist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1065804,
+        "known_for_department": "Writing",
+        "name": "Snehan",
+        "original_name": "Snehan",
+        "popularity": 0.2076,
+        "profile_path": "/m3aENkXomH5gn1StUpUUl6Wk3Gx.jpg",
+        "credit_id": "6269bb929824c8004fa65540",
+        "department": "Writing",
+        "job": "Lyricist"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 467845,
+        "known_for_department": "Acting",
+        "name": "Rohini",
+        "original_name": "Rohini",
+        "popularity": 1.1574,
+        "profile_path": "/oeT5DXeqsTY17DtJLTGpQec91fr.jpg",
+        "credit_id": "6269bb87489d00009ebffcd5",
+        "department": "Writing",
+        "job": "Lyricist"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 85521,
+        "known_for_department": "Acting",
+        "name": "Mamta Mohandas",
+        "original_name": "Mamta Mohandas",
+        "popularity": 1.5033,
+        "profile_path": "/ce9B8AG0IN77F9GR3b8gj13CP1q.jpg",
+        "credit_id": "639ef1749bcd0f27d6fc6945",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2091090,
+        "known_for_department": "Writing",
+        "name": "Viveka",
+        "original_name": "Viveka",
+        "popularity": 0.237,
+        "profile_path": "/wB1yDf3o3Xxi0zL2IsT7jVCSbxX.jpg",
+        "credit_id": "5b569a6d0e0a2673d602d76f",
+        "department": "Writing",
+        "job": "Lyricist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237681,
+        "known_for_department": "Sound",
+        "name": "Devi Sri Prasad",
+        "original_name": "Devi Sri Prasad",
+        "popularity": 0.4475,
+        "profile_path": "/4Be4HLS7qqbVPfKyA3yHvtpObFc.jpg",
+        "credit_id": "5b569a819251416dd6029606",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1117603,
+        "known_for_department": "Writing",
+        "name": "A. C. Mugil",
+        "original_name": "A. C. Mugil",
+        "popularity": 0.2234,
+        "profile_path": null,
+        "credit_id": "5f8a0ba123851300353dd2bb",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2817627,
+        "known_for_department": "Writing",
+        "name": "Rebel Ravi",
+        "original_name": "Rebel Ravi",
+        "popularity": 0.0,
+        "profile_path": null,
+        "credit_id": "5f8a0bb8a1353300351444df",
+        "department": "Writing",
+        "job": "Dialogue"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 229974,
+        "known_for_department": "Editing",
+        "name": "Kola Bhaskar",
+        "original_name": "Kola Bhaskar",
+        "popularity": 0.1553,
+        "profile_path": null,
+        "credit_id": "5f8a0c37a14bef0035b7ae4c",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 89154,
+        "known_for_department": "Acting",
+        "name": "Prabhu Deva",
+        "original_name": "Prabhu Deva",
+        "popularity": 1.1831,
+        "profile_path": "/lfVxoyweEPkIu6zFa44ajPuSJA1.jpg",
+        "credit_id": "5f8a0bce1443f40039c9a170",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 238013,
+        "known_for_department": "Camera",
+        "name": "Ravi Varman",
+        "original_name": "Ravi Varman",
+        "popularity": 0.3663,
+        "profile_path": "/mIhH5PYAfWLkEzanZh7UdnDPHXc.jpg",
+        "credit_id": "601a70acfb3f610041ca101c",
+        "department": "Camera",
+        "job": "Director of Photography"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt1451763",
+    "wikidata_id": "Q7931129",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "IN",
+        "title": "Ek Aur Jaanbaz Khiladi",
+        "type": "Hindi Dubbed"
+      },
+      {
+        "iso_3166_1": "IN",
+        "title": "Ek Aur Jaanbaaz Khiladi",
+        "type": "Hindi dubbed"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "A son decides to avenge his father, an army officer, who was falsely framed and killed by three corrupt officers. Fatefully, he also ends up falling in love with the daughter of one of the killers.",
+          "runtime": 135,
+          "tagline": "",
+          "title": "Villu"
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "　　故事的主线,是特工普格(Pugal)为了澄清父亲被诬陷杀害的冤案,采取各种手段展开的一系列故事。为了接近当年诬陷杀害父亲的凶手、如今已是国际贩毒黑帮的老大，先要泡上他的女儿。泡妞的戏份，是影片最有看点的部分，也占了相当大的比例。如果将影片中所有泡妞手段搜集起来,简直可以写一部泡妞大全了。妞泡到手，其余就好办了......  　　影片宣传时,号称此片为“坦米尔版的詹姆斯.邦德影片”。  　　影片的喜剧元素颇多，音乐与歌舞相当棒，推荐欣赏。",
+          "runtime": 151,
+          "tagline": "",
+          "title": "特工威龙"
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "故事的主線, 是特工普格 (Pugal) 為了澄清父親被誣陷殺害的冤案, 採取各種手段展開的一系列故事。為了接近當年誣陷殺害父親的兇手、如今已是國際販毒黑幫的老大，先要泡上他的女兒。泡妞的戲份，是影片最有看點的部分，也佔了相當大的比例。如果將影片中所有泡妞手段蒐集起來, 簡直可以寫一部泡妞大全了。妞泡到手，其餘就好辦了. . . . . . 影片宣傳時, 號稱此片為“坦米爾版的詹姆斯. 邦德影片”。\r 影片的喜劇元素頗多，音樂與歌舞相當棒，推薦欣賞。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "特工威龍"
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "homepage": "",
+          "overview": "Пугаж — местный герой, спаситель бедных и нуждающихся. Он ведет тайную переписку с полицейским Джозефом, в которой получает задание. Его миссия разоблачить контрабандитскую группировку. Но у него есть свои тайные счеты с этими людьми…",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Стрелок"
+        }
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "IN",
+        "release_dates": [
+          {
+            "certification": "U",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2009-01-12T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  }
+}

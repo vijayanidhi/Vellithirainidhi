@@ -1,0 +1,205 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 28,
+      "name": "Action"
+    },
+    {
+      "id": 10749,
+      "name": "Romance"
+    }
+  ],
+  "homepage": "",
+  "id": 78655,
+  "imdb_id": "tt6823322",
+  "origin_country": [
+    "IN"
+  ],
+  "original_language": "ta",
+  "original_title": "Maanbumigu Maanavan",
+  "overview": "Shiva, a happy-go-lucky young man, helps two of his best friends get married, much to the dismay of their parents. When the woman is raped by Madan, Shiva and his friends seek to bring him to justice.",
+  "popularity": 0.4165,
+  "poster_path": "/rTZclNNzvS6EVjNL0QGgot6y3Dz.jpg",
+  "production_companies": [],
+  "production_countries": [],
+  "release_date": "1996-04-12",
+  "revenue": 0,
+  "runtime": 0,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Tamil",
+      "iso_639_1": "ta",
+      "name": "தமிழ்"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Maanbumigu Maanavan",
+  "video": false,
+  "vote_average": 4.0,
+  "vote_count": 1,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91547,
+        "known_for_department": "Acting",
+        "name": "Vijay",
+        "original_name": "விஜய்",
+        "popularity": 3.2271,
+        "profile_path": "/zbQ1sDRVRHkroWwvrnqYKMerl66.jpg",
+        "cast_id": 4,
+        "character": "Siva",
+        "credit_id": "52fe49acc3a368484e137ffd",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 584836,
+        "known_for_department": "Acting",
+        "name": "Swapna Bedi",
+        "original_name": "Swapna Bedi",
+        "popularity": 0.0949,
+        "profile_path": "/bxzvoPKsJ7FY9z448cp2jyA9eU0.jpg",
+        "cast_id": 6,
+        "character": "",
+        "credit_id": "52fe49acc3a368484e138005",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 584248,
+        "known_for_department": "Acting",
+        "name": "Srividya",
+        "original_name": "Srividya",
+        "popularity": 0.9921,
+        "profile_path": "/iQ5uS9zImGAGSXVW97t7tY871Q9.jpg",
+        "cast_id": 7,
+        "character": "",
+        "credit_id": "52fe49acc3a368484e138009",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 581181,
+        "known_for_department": "Crew",
+        "name": "Kalyan Kumar",
+        "original_name": "Kalyan Kumar",
+        "popularity": 0.5384,
+        "profile_path": "/nCUClpez9E3FnqwevCn9r3VZvJK.jpg",
+        "cast_id": 8,
+        "character": "Madhan",
+        "credit_id": "5c7de9110e0a264310595d10",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1107736,
+        "known_for_department": "Acting",
+        "name": "Shruthi Raj",
+        "original_name": "Shruthi Raj",
+        "popularity": 0.1865,
+        "profile_path": "/a77tP0BvNWu54WLJzFC7HwraIat.jpg",
+        "cast_id": 9,
+        "character": "Priya",
+        "credit_id": "6ab8439f31f8b7580dc02c3a",
+        "order": 4
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 141075,
+        "known_for_department": "Sound",
+        "name": "Deva",
+        "original_name": "Deva",
+        "popularity": 0.6565,
+        "profile_path": "/nmqZFoKHq52PpAgkd1wdjO11ne.jpg",
+        "credit_id": "52fe49acc3a368484e137fed",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237631,
+        "known_for_department": "Directing",
+        "name": "S. A. Chandrasekhar",
+        "original_name": "S. A. Chandrasekhar",
+        "popularity": 1.1378,
+        "profile_path": "/eEdj8pVV4AVjTKpsv0FURc9txix.jpg",
+        "credit_id": "52fe49acc3a368484e137ff3",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 584737,
+        "known_for_department": "Production",
+        "name": "Manickam Narayanan",
+        "original_name": "Manickam Narayanan",
+        "popularity": 0.1567,
+        "profile_path": null,
+        "credit_id": "52fe49acc3a368484e137ff9",
+        "department": "Production",
+        "job": "Producer"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt6823322",
+    "wikidata_id": "Q6721112",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "alternative_titles": {
+    "titles": []
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "Shiva, a happy-go-lucky young man, helps two of his best friends get married, much to the dismay of their parents. When the woman is raped by Madan, Shiva and his friends seek to bring him to justice.",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "IN",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-04-12T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  }
+}

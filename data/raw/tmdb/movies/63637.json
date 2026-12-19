@@ -1,0 +1,636 @@
+{
+  "adult": false,
+  "backdrop_path": "/vyJsJS2wIQQ8PL305aQxTbjYAi0.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 28,
+      "name": "Action"
+    },
+    {
+      "id": 53,
+      "name": "Thriller"
+    }
+  ],
+  "homepage": "",
+  "id": 63637,
+  "imdb_id": "tt0769499",
+  "origin_country": [
+    "IN"
+  ],
+  "original_language": "ta",
+  "original_title": "Aathi",
+  "overview": "Against the wishes of his foster parents, Aathi goes to college in Chennai. He is actually looking to avenge the murder of his biological parents. He meets and falls for Anjali, who has an agenda as well.",
+  "popularity": 0.68,
+  "poster_path": "/h0tDFt9uqFLG4YQ8wfjH6OtGovv.jpg",
+  "production_companies": [
+    {
+      "id": 300868,
+      "logo_path": null,
+      "name": "V. V. Creations",
+      "origin_country": "IN"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "IN",
+      "name": "India"
+    }
+  ],
+  "release_date": "2006-01-15",
+  "revenue": 0,
+  "runtime": 160,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Tamil",
+      "iso_639_1": "ta",
+      "name": "தமிழ்"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Aathi",
+  "video": false,
+  "vote_average": 5.0,
+  "vote_count": 19,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91547,
+        "known_for_department": "Acting",
+        "name": "Vijay",
+        "original_name": "விஜய்",
+        "popularity": 3.2271,
+        "profile_path": "/zbQ1sDRVRHkroWwvrnqYKMerl66.jpg",
+        "cast_id": 1,
+        "character": "Aathi",
+        "credit_id": "52fe46b4c3a368484e09f2ed",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 116925,
+        "known_for_department": "Acting",
+        "name": "Trisha Krishnan",
+        "original_name": "Trisha Krishnan",
+        "popularity": 1.5408,
+        "profile_path": "/8YkgaUlTshiDWHymBOEXZ948Yyn.jpg",
+        "cast_id": 3,
+        "character": "Anjali",
+        "credit_id": "538e5ad10e0a2644b000031f",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 146148,
+        "known_for_department": "Acting",
+        "name": "Sai Kumar",
+        "original_name": "Sai Kumar",
+        "popularity": 0.9025,
+        "profile_path": "/Xq5VNf8rPgQF0tuQLjl5YwHPoc.jpg",
+        "cast_id": 4,
+        "character": "RDX",
+        "credit_id": "538e5ad90e0a2644b30002d4",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 89153,
+        "known_for_department": "Acting",
+        "name": "Prakash Raj",
+        "original_name": "Prakash Raj",
+        "popularity": 3.7607,
+        "profile_path": "/dJvFZOXmZdkYCOUcKTXQAhBcAoH.jpg",
+        "cast_id": 5,
+        "character": "Aathi's father",
+        "credit_id": "538e5ae40e0a2644b30002d6",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 85523,
+        "known_for_department": "Acting",
+        "name": "Vivek",
+        "original_name": "Vivek",
+        "popularity": 1.9574,
+        "profile_path": "/bewezDUvFZ3I4vUsHUyTTZl9e2D.jpg",
+        "cast_id": 6,
+        "character": "Bullet",
+        "credit_id": "538e5aeb0e0a2644c100037e",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 225315,
+        "known_for_department": "Acting",
+        "name": "Subbaraju",
+        "original_name": "Subbaraju",
+        "popularity": 0.5274,
+        "profile_path": "/upq4ba9D8GgejWkI5tRVzze2yZV.jpg",
+        "cast_id": 7,
+        "character": "RDX's brother",
+        "credit_id": "538e5af60e0a2644bc00049a",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 148363,
+        "known_for_department": "Acting",
+        "name": "Adithya Menon",
+        "original_name": "Adithya Menon",
+        "popularity": 0.5828,
+        "profile_path": "/5cmnhtj6npxjKQ8SwqopNfnHBYD.jpg",
+        "cast_id": 8,
+        "character": "Abdullah",
+        "credit_id": "538e5b010e0a2644b30002da",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 130111,
+        "known_for_department": "Acting",
+        "name": "Nassar",
+        "original_name": "Nassar",
+        "popularity": 2.018,
+        "profile_path": "/p3I0tSQY3C5qZW3NzFfbpjKPNL6.jpg",
+        "cast_id": 9,
+        "character": "Ramachandra",
+        "credit_id": "538e5b090e0a2644b90002b6",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237603,
+        "known_for_department": "Acting",
+        "name": "Manivannan",
+        "original_name": "Manivannan",
+        "popularity": 0.8066,
+        "profile_path": "/nJSRTgpgTpczHaD8bpSjGPOfQje.jpg",
+        "cast_id": 10,
+        "character": "Mani",
+        "credit_id": "538e5b100e0a2644b90002b8",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 534184,
+        "known_for_department": "Acting",
+        "name": "Seetha",
+        "original_name": "Seetha",
+        "popularity": 0.6971,
+        "profile_path": "/gMIqg8c4gnP9mO40rCW7Sc0ei8D.jpg",
+        "cast_id": 35,
+        "character": "Lashmi",
+        "credit_id": "5ad74c69c3a368480b00ea15",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 585086,
+        "known_for_department": "Acting",
+        "name": "Livingston",
+        "original_name": "Livingston",
+        "popularity": 0.7248,
+        "profile_path": "/xDrvqJIDAsuDvsF9Nw7MWVcBHHb.jpg",
+        "cast_id": 11,
+        "character": "Anjali's father",
+        "credit_id": "538e5b1c0e0a2644b60002be",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237638,
+        "known_for_department": "Acting",
+        "name": "Vijayakumar",
+        "original_name": "Vijayakumar",
+        "popularity": 1.2404,
+        "profile_path": "/vCgyfUV09TyWOq30Yh2xPmQ0zhi.jpg",
+        "cast_id": 12,
+        "character": "Aathi's grandfather",
+        "credit_id": "538e5b2b0e0a2644b0000323",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1298760,
+        "known_for_department": "Acting",
+        "name": "Malavika Avinash",
+        "original_name": "Malavika Avinash",
+        "popularity": 0.5494,
+        "profile_path": "/1D3J1HIRP4gm0bYzrOdF2AmreV5.jpg",
+        "cast_id": 13,
+        "character": "Ramachandra's Wife",
+        "credit_id": "538e5b350e0a2644b30002e0",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1327326,
+        "known_for_department": "Acting",
+        "name": "Sneha Nambiar",
+        "original_name": "Sneha Nambiar",
+        "popularity": 0.1777,
+        "profile_path": null,
+        "cast_id": 15,
+        "character": "Anjali's Mother",
+        "credit_id": "538e5b520e0a2644b000032a",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1327327,
+        "known_for_department": "Acting",
+        "name": "Karate Raja",
+        "original_name": "Karate Raja",
+        "popularity": 0.1898,
+        "profile_path": "/qlDTT9dbzjdaNuu4ygvZ5hJgBB2.jpg",
+        "cast_id": 16,
+        "character": "",
+        "credit_id": "538e5b630e0a2644b30002e6",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 581084,
+        "known_for_department": "Acting",
+        "name": "Madhan Bob",
+        "original_name": "Madhan Bob",
+        "popularity": 0.6153,
+        "profile_path": "/7RVFJFEjOwKShYcCypmbUjIOtI3.jpg",
+        "cast_id": 17,
+        "character": "",
+        "credit_id": "538e5b6f0e0a2644b0000330",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 544996,
+        "known_for_department": "Acting",
+        "name": "Raj Kapoor",
+        "original_name": "Raj Kapoor",
+        "popularity": 0.87,
+        "profile_path": "/Uf6j10nvqnDMPbXk3UwYVJWpcA.jpg",
+        "cast_id": 18,
+        "character": "",
+        "credit_id": "538e5b900e0a2644c80002ba",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 584136,
+        "known_for_department": "Acting",
+        "name": "Rajan P Dev",
+        "original_name": "Rajan P Dev",
+        "popularity": 0.6022,
+        "profile_path": "/AnxJVFT3LnEOMzNhnR90zzASWVW.jpg",
+        "cast_id": 19,
+        "character": "Pattabhi",
+        "credit_id": "538e5b9e0e0a2644bc0004a6",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237992,
+        "known_for_department": "Acting",
+        "name": "Santhana Bharathi",
+        "original_name": "Santhana Bharathi",
+        "popularity": 0.8368,
+        "profile_path": "/vdPEpOZTY5CyqWVOO6W7LwgzQjn.jpg",
+        "cast_id": 20,
+        "character": "",
+        "credit_id": "538e5ba50e0a2644b30002ed",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 544873,
+        "known_for_department": "Acting",
+        "name": "Dhamu",
+        "original_name": "Dhamu",
+        "popularity": 0.5015,
+        "profile_path": "/rM6NCyB4oqZdcGrKbfIHyAjnSDJ.jpg",
+        "cast_id": 21,
+        "character": "",
+        "credit_id": "538e5baa0e0a2644b30002ef",
+        "order": 19
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 283294,
+        "known_for_department": "Acting",
+        "name": "Devan",
+        "original_name": "Devan",
+        "popularity": 0.751,
+        "profile_path": "/TSAMYfaw3yWAXWO3cuqehIkYbO.jpg",
+        "cast_id": 23,
+        "character": "Inspector Shankar",
+        "credit_id": "538e5bba0e0a2644ad0002c2",
+        "order": 20
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1319836,
+        "known_for_department": "Acting",
+        "name": "Sampath Ram",
+        "original_name": "Sampath Ram",
+        "popularity": 0.382,
+        "profile_path": "/kuObekNREXMfOh9QidmOgGhkQbv.jpg",
+        "cast_id": 24,
+        "character": "",
+        "credit_id": "538e5bc00e0a2644b30002f1",
+        "order": 21
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1327328,
+        "known_for_department": "Acting",
+        "name": "Nandha Saravanan",
+        "original_name": "Nandha Saravanan",
+        "popularity": 0.1844,
+        "profile_path": null,
+        "cast_id": 25,
+        "character": "",
+        "credit_id": "538e5bce0e0a2644b90002cd",
+        "order": 22
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1339967,
+        "known_for_department": "Acting",
+        "name": "Krishnakumar Ramakumar",
+        "original_name": "Krishnakumar Ramakumar",
+        "popularity": 0.6234,
+        "profile_path": "/VrjUV5s3PmSMFHKXichVzKaLlA.jpg",
+        "cast_id": 32,
+        "character": "",
+        "credit_id": "54d05b43c3a368431e0024bb",
+        "order": 23
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1327325,
+        "known_for_department": "Acting",
+        "name": "Amritha",
+        "original_name": "Amritha",
+        "popularity": 0.0091,
+        "profile_path": null,
+        "cast_id": 36,
+        "character": "Aadhi's mother",
+        "credit_id": "5ad75d140e0a2674be00eb1e",
+        "order": 24
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1472819,
+        "known_for_department": "Crew",
+        "name": "Stunt Silva",
+        "original_name": "Stunt Silva",
+        "popularity": 0.5376,
+        "profile_path": "/p6vwbFjAOIAfy6uYKsasZWTItDk.jpg",
+        "cast_id": 39,
+        "character": "Random Fighter",
+        "credit_id": "65ca26deaaec71019b5ac67f",
+        "order": 25
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 586518,
+        "known_for_department": "Directing",
+        "name": "Ramana",
+        "original_name": "Ramana",
+        "popularity": 0.2982,
+        "profile_path": "/34U4HlsWVdGx2riocrhbONKivvf.jpg",
+        "credit_id": "52fe46b4c3a368484e09f2f3",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237631,
+        "known_for_department": "Directing",
+        "name": "S. A. Chandrasekhar",
+        "original_name": "S. A. Chandrasekhar",
+        "popularity": 1.1378,
+        "profile_path": "/eEdj8pVV4AVjTKpsv0FURc9txix.jpg",
+        "credit_id": "538e5bf30e0a2644b000033b",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 584852,
+        "known_for_department": "Production",
+        "name": "Shoba Chandrasekhar",
+        "original_name": "Shoba Chandrasekhar",
+        "popularity": 0.5131,
+        "profile_path": "/gHpUf1i6DUSKRFTkDtjHFxLRXUF.jpg",
+        "credit_id": "53baa16a0e0a2676d300b833",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 425435,
+        "known_for_department": "Editing",
+        "name": "Suresh Urs",
+        "original_name": "Suresh Urs",
+        "popularity": 0.2,
+        "profile_path": "/46a5Q6pRpDhXeM45duoecLUojje.jpg",
+        "credit_id": "54d2327e9251411b59002a3f",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2079067,
+        "known_for_department": "Sound",
+        "name": "Saindhavi",
+        "original_name": "சைந்தவி",
+        "popularity": 0.4992,
+        "profile_path": "/t6rnSypeK4GMXxMqY6wDnVgWLmn.jpg",
+        "credit_id": "5b3f1b0a92514128f00054b6",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 110297,
+        "known_for_department": "Sound",
+        "name": "Vidyasagar",
+        "original_name": "Vidyasagar",
+        "popularity": 0.408,
+        "profile_path": "/f0mzntGkD90Brbg0db7w8WCPGIT.jpg",
+        "credit_id": "5b3f1b1892514128f00054bb",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1070462,
+        "known_for_department": "Directing",
+        "name": "Surender Reddy",
+        "original_name": "Surender Reddy",
+        "popularity": 0.5429,
+        "profile_path": "/3yEFZgXyufl67uoK6daY4XUjIQC.jpg",
+        "credit_id": "69895e25a65955d2153aa1e7",
+        "department": "Writing",
+        "job": "Original Story"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1115871,
+        "known_for_department": "Camera",
+        "name": "Soundararajan",
+        "original_name": "Soundararajan",
+        "popularity": 0.166,
+        "profile_path": null,
+        "credit_id": "6a80f43248b652cdc12b0fb5",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 586518,
+        "known_for_department": "Directing",
+        "name": "Ramana",
+        "original_name": "Ramana",
+        "popularity": 0.2982,
+        "profile_path": "/34U4HlsWVdGx2riocrhbONKivvf.jpg",
+        "credit_id": "6a80f49662926933356c93dd",
+        "department": "Writing",
+        "job": "Screenplay"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0769499",
+    "wikidata_id": "Q3534623",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "IN",
+        "title": "Nene Raa Aadhi",
+        "type": "Telugu dubbed"
+      },
+      {
+        "iso_3166_1": "IN",
+        "title": "Nenera Aadhi",
+        "type": "Telugu Dubbed"
+      },
+      {
+        "iso_3166_1": "IN",
+        "title": "Aathi",
+        "type": "Malayalam Dubbed"
+      },
+      {
+        "iso_3166_1": "RU",
+        "title": "Месть",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "RU",
+        "title": "Аати",
+        "type": ""
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "Against the wishes of his foster parents, Aathi goes to college in Chennai. He is actually looking to avenge the murder of his biological parents. He meets and falls for Anjali, who has an agenda as well.",
+          "runtime": 160,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "homepage": "",
+          "overview": "Рамешварам. Анджали (Триша) совершенно случайно встречается с полицейским Шанкаром, на берегу океана, они мило беседуют и вдруг девушка ножом убивает своего собеседника, говоря, что она ждала этого момента в течение многих лет. Ченнаи. Здесь судьба сталкивает Анджали и Аати (Виджай), между молодыми людьми зарождается дружба, но только оба они решительно против того, чтобы дружба переросла в нечто большее. У Анджали есть миссия, от которой она не может отказаться, да и с Аати не все так просто...",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Побег из прошлого"
+        }
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "IN",
+        "release_dates": [
+          {
+            "certification": "U",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2006-01-15T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "te",
+            "note": "Telugu dubbed",
+            "release_date": "2011-01-01T00:00:00.000Z",
+            "type": 6
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,1190 @@
+{
+  "adult": false,
+  "backdrop_path": "/fjd6RKx4Zh8UKQfjpSSkM53eJw6.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 28,
+      "name": "Action"
+    },
+    {
+      "id": 12,
+      "name": "Adventure"
+    }
+  ],
+  "homepage": "",
+  "id": 835017,
+  "imdb_id": "tt11998558",
+  "origin_country": [
+    "IN"
+  ],
+  "original_language": "ta",
+  "original_title": "வாரிசு",
+  "overview": "Vijay, The prodigal son of business tycoon Rajendran agrees to take over the reins of the business, much to the chagrin of his brothers. But can Vijay prove himself to be a worthy varisu and also reunite his now-broken family?",
+  "popularity": 1.791,
+  "poster_path": "/iMUIsV6u0pPqfv1j8tGxbJw40sw.jpg",
+  "production_companies": [
+    {
+      "id": 14464,
+      "logo_path": null,
+      "name": "Sri Venkateswara Creations",
+      "origin_country": "IN"
+    },
+    {
+      "id": 12299,
+      "logo_path": "/lZn0b4iiw6ucIn0dUC5MIKlknAU.png",
+      "name": "PVP Cinema",
+      "origin_country": "IN"
+    },
+    {
+      "id": 106088,
+      "logo_path": "/f2fgAWy1lj4fXbxUAjVSmW9oLTV.png",
+      "name": "Seven Screen Studios",
+      "origin_country": "IN"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "IN",
+      "name": "India"
+    }
+  ],
+  "release_date": "2023-01-11",
+  "revenue": 0,
+  "runtime": 169,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Tamil",
+      "iso_639_1": "ta",
+      "name": "தமிழ்"
+    }
+  ],
+  "status": "Released",
+  "tagline": "The Boss Returns",
+  "title": "Varisu",
+  "video": false,
+  "vote_average": 5.034,
+  "vote_count": 73,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91547,
+        "known_for_department": "Acting",
+        "name": "Vijay",
+        "original_name": "விஜய்",
+        "popularity": 3.2271,
+        "profile_path": "/zbQ1sDRVRHkroWwvrnqYKMerl66.jpg",
+        "cast_id": 1,
+        "character": "Vijay Rajendran",
+        "credit_id": "60b36ac6b7b69d004059140d",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237683,
+        "known_for_department": "Acting",
+        "name": "R. Sarathkumar",
+        "original_name": "R. Sarathkumar",
+        "popularity": 0.7184,
+        "profile_path": "/z9hCUd4jzSF1WQS4qOCefOcdLwV.jpg",
+        "cast_id": 7,
+        "character": "Rajendran Palanisamy",
+        "credit_id": "624d436c18864b0055c238ac",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 584418,
+        "known_for_department": "Acting",
+        "name": "Jayasudha",
+        "original_name": "Jayasudha",
+        "popularity": 1.0117,
+        "profile_path": "/xOP3pYlrqyBw5x9CDEMkYXPzpNu.jpg",
+        "cast_id": 24,
+        "character": "Sudha Rajendran",
+        "credit_id": "6277e9e3d7a70a17a6a448cf",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1003981,
+        "known_for_department": "Acting",
+        "name": "Srikanth",
+        "original_name": "శ్రీకాంత్",
+        "popularity": 1.2091,
+        "profile_path": "/o10UQ9zvh9cOAUENybde25yrueV.jpg",
+        "cast_id": 26,
+        "character": "Jai Rajendran",
+        "credit_id": "627a56e9160e7300517f63a3",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237969,
+        "known_for_department": "Acting",
+        "name": "Shaam",
+        "original_name": "Shaam",
+        "popularity": 0.5542,
+        "profile_path": "/eqvAJxumDcXuZA0tnJmhSeEde17.jpg",
+        "cast_id": 21,
+        "character": "Ajay Rajendran",
+        "credit_id": "62676ffed954200099daaecb",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 89153,
+        "known_for_department": "Acting",
+        "name": "Prakash Raj",
+        "original_name": "Prakash Raj",
+        "popularity": 3.7607,
+        "profile_path": "/dJvFZOXmZdkYCOUcKTXQAhBcAoH.jpg",
+        "cast_id": 5,
+        "character": "Jayaprakash 'JP'",
+        "credit_id": "6195fb33497560002cf716fc",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1752056,
+        "known_for_department": "Acting",
+        "name": "Rashmika Mandanna",
+        "original_name": "రష్మిక మందన్న",
+        "popularity": 2.2262,
+        "profile_path": "/lj16BGfdqygHF8PZVt2KO8GUXn1.jpg",
+        "cast_id": 6,
+        "character": "Divya",
+        "credit_id": "624c1dd3fea6e3004f8f6440",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1052854,
+        "known_for_department": "Acting",
+        "name": "Sangeetha Krish",
+        "original_name": "Sangeetha Krish",
+        "popularity": 0.8368,
+        "profile_path": "/s0jx36aN50nO2eFOlsqJzS9RoAl.jpg",
+        "cast_id": 27,
+        "character": "Aarthi",
+        "credit_id": "627a56f16f97460d2b5e64f5",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 85722,
+        "known_for_department": "Acting",
+        "name": "Prabhu",
+        "original_name": "பிரபு",
+        "popularity": 2.0296,
+        "profile_path": "/1ZG65sdJaLrHjTAme5ETZMyqgnM.jpg",
+        "cast_id": 23,
+        "character": "Dr. Anand Padmanaban",
+        "credit_id": "6277e9d4389da100a3209353",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1540764,
+        "known_for_department": "Acting",
+        "name": "Yogi Babu",
+        "original_name": "யோகி பாபு",
+        "popularity": 2.5081,
+        "profile_path": "/4UMOPd8NqGfKp19VQHsnIzlSRUl.jpg",
+        "cast_id": 22,
+        "character": "Kicha",
+        "credit_id": "62727b9ca313b812cbde770d",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237677,
+        "known_for_department": "Acting",
+        "name": "Ganesh Venkatraman",
+        "original_name": "Ganesh Venkatraman",
+        "popularity": 0.6626,
+        "profile_path": "/p9lK3JKTQxnNuTWPHVg4DbApus5.jpg",
+        "cast_id": 46,
+        "character": "Mukesh",
+        "credit_id": "63678e96caaca2007a08525e",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2803970,
+        "known_for_department": "Acting",
+        "name": "Samyuktha Karthik",
+        "original_name": "Samyuktha Karthik",
+        "popularity": 0.3175,
+        "profile_path": "/vWyn9BXOELfA3YfvMiPauPZ3Vqk.jpg",
+        "cast_id": 28,
+        "character": "Ajay's Wife",
+        "credit_id": "627a6ffbd400f310bcd66840",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1751938,
+        "known_for_department": "Acting",
+        "name": "Nandini Rai",
+        "original_name": "Nandini Rai",
+        "popularity": 0.6045,
+        "profile_path": "/4laXdg547yUKp9ZOIrUAVWWFnBJ.jpg",
+        "cast_id": 42,
+        "character": "Smita",
+        "credit_id": "630e9ef5d7a70a007e1b4fd9",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 229982,
+        "known_for_department": "Acting",
+        "name": "Sriman",
+        "original_name": "சிறீமன்",
+        "popularity": 1.1267,
+        "profile_path": "/81liscP15XwpOUmcEid32dcBWyT.jpg",
+        "cast_id": 47,
+        "character": "Thambi Durai",
+        "credit_id": "63678ea0d8d3290082723af5",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 565865,
+        "known_for_department": "Acting",
+        "name": "VTV Ganesh",
+        "original_name": "VTV Ganesh",
+        "popularity": 0.83,
+        "profile_path": "/5JomvpPx6PrExYcZAbHM1MoHjoZ.jpg",
+        "cast_id": 48,
+        "character": "Velraj",
+        "credit_id": "63678ed99d6e33007d7c7847",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 292250,
+        "known_for_department": "Acting",
+        "name": "S. J. Suryah",
+        "original_name": "S. J. Suryah",
+        "popularity": 2.0435,
+        "profile_path": "/7Q8510XwxPU1193cteaFQsiq2rv.jpg",
+        "cast_id": 61,
+        "character": "Adithya Mittal (Special Appearance)",
+        "credit_id": "63b95f6f6d675a0082d2b543",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 930273,
+        "known_for_department": "Acting",
+        "name": "Bharath Reddy",
+        "original_name": "Bharath Reddy",
+        "popularity": 0.4327,
+        "profile_path": "/JR3nxp9Uwba2bAYvUO9vPf4Fo8.jpg",
+        "cast_id": 50,
+        "character": "Police Officer",
+        "credit_id": "63678ef39d6e33007d7c7850",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2304504,
+        "known_for_department": "Acting",
+        "name": "Mathew Varghese",
+        "original_name": "Mathew Varghese",
+        "popularity": 0.4925,
+        "profile_path": "/yfC4N6Hyj4bM6IVYeZvu4SftdwQ.jpg",
+        "cast_id": 60,
+        "character": "Matthew",
+        "credit_id": "63b58ae99715ae00ae3e5448",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3942529,
+        "known_for_department": "Acting",
+        "name": "Sanjana Tiwari",
+        "original_name": "Sanjana Tiwari",
+        "popularity": 1.2299,
+        "profile_path": "/xNhgKZZDQGMpPCQpII3bL6j3qQy.jpg",
+        "cast_id": 62,
+        "character": "Ria Jai",
+        "credit_id": "63fda5ca9653f600b58acc62",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1511161,
+        "known_for_department": "Acting",
+        "name": "Mime Gopi",
+        "original_name": "மைம் கோபி",
+        "popularity": 1.1177,
+        "profile_path": "/gglNAjJMlCb0p7ig3OVpgsXMkMD.jpg",
+        "cast_id": 63,
+        "character": "Union Leader",
+        "credit_id": "63fda5fc699fb700e6fcd418",
+        "order": 19
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2074776,
+        "known_for_department": "Acting",
+        "name": "Pondy Ravi",
+        "original_name": "Pondy Ravi",
+        "popularity": 0.2744,
+        "profile_path": "/aafIqoedC6tLBdRmEV7QuIpR06y.jpg",
+        "cast_id": 64,
+        "character": "Eashwar",
+        "credit_id": "63fda6029653f600817e20b5",
+        "order": 20
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1423902,
+        "known_for_department": "Art",
+        "name": "D.R.K. Kiran",
+        "original_name": "D.R.K. Kiran",
+        "popularity": 0.3171,
+        "profile_path": "/fX0Vgo4kTe7RvhJx5lgzonWErYB.jpg",
+        "cast_id": 65,
+        "character": "Anthony",
+        "credit_id": "63fda61c699fb70096fea4ea",
+        "order": 21
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 130122,
+        "known_for_department": "Acting",
+        "name": "Sathish",
+        "original_name": "Sathish",
+        "popularity": 0.5013,
+        "profile_path": "/1v0zxrknL0dEfAj4bHv9TVVyO93.jpg",
+        "cast_id": 66,
+        "character": "Vijay's Friend",
+        "credit_id": "63fda633c7176d00a8e7b512",
+        "order": 22
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1424281,
+        "known_for_department": "Acting",
+        "name": "Sanjana Sarathy",
+        "original_name": "Sanjana Sarathy",
+        "popularity": 0.5587,
+        "profile_path": "/6zOGLZoQRWeLvhcPLWbNXmHC3LN.jpg",
+        "cast_id": 67,
+        "character": "Vijay's Friend",
+        "credit_id": "63fda6409653f600817e20f5",
+        "order": 23
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91557,
+        "known_for_department": "Acting",
+        "name": "Suman",
+        "original_name": "Suman Talwar",
+        "popularity": 0.6167,
+        "profile_path": "/p8hY2ZtAuZRx7LMpimQa5wCYG60.jpg",
+        "cast_id": 68,
+        "character": "Nimisha Nambiar",
+        "credit_id": "63fda7309653f6007c1c6f42",
+        "order": 24
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3657497,
+        "known_for_department": "Acting",
+        "name": "Nimisha Nambiar",
+        "original_name": "Nimisha Nambiar",
+        "popularity": 0.1369,
+        "profile_path": null,
+        "cast_id": 69,
+        "character": "Gautam’s wife",
+        "credit_id": "63fda7497a4ee700b9167bd5",
+        "order": 25
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1336128,
+        "known_for_department": "Acting",
+        "name": "Supergood Subramani",
+        "original_name": "Supergood Subramani",
+        "popularity": 0.284,
+        "profile_path": "/CS8Gc3UgVjef1vooj7d3qnDH4D.jpg",
+        "cast_id": 70,
+        "character": "Police Constable",
+        "credit_id": "63fda7b9699fb700c64989b7",
+        "order": 26
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3946829,
+        "known_for_department": "Acting",
+        "name": "Advaith Vinod",
+        "original_name": "Advaith Vinod",
+        "popularity": 0.1086,
+        "profile_path": null,
+        "cast_id": 71,
+        "character": "Ajay's son",
+        "credit_id": "64018bfc278d8a00a2f8643a",
+        "order": 27
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 544932,
+        "known_for_department": "Acting",
+        "name": "Gemini Ganesan",
+        "original_name": "Gemini Ganesan",
+        "popularity": 0.56,
+        "profile_path": "/uU7MhI9g3aONK8LB0VYFT2KPsTB.jpg",
+        "cast_id": 72,
+        "character": "Palanisamy (Portrait Only)",
+        "credit_id": "64142358b4224241ac5eccc7",
+        "order": 28
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1319866,
+        "known_for_department": "Acting",
+        "name": "Boys Rajan",
+        "original_name": "Boys Rajan",
+        "popularity": 0.4104,
+        "profile_path": "/i6AnK6LYs8M506vU5aJDM56mXlH.jpg",
+        "cast_id": 73,
+        "character": "Bid Manager",
+        "credit_id": "643cdca141ad8d046f64b237",
+        "order": 29
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 222845,
+        "known_for_department": "Editing",
+        "name": "Praveen K. L.",
+        "original_name": "Praveen K. L.",
+        "popularity": 0.2815,
+        "profile_path": "/kXbykpVSZCS7AhJ6TToGhn636b8.jpg",
+        "credit_id": "624d4bdc18864b00a16f2c04",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1672612,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Deepali Noor",
+        "original_name": "Deepali Noor",
+        "popularity": 0.1545,
+        "profile_path": null,
+        "credit_id": "624d4c7e4cbe12005018fe4a",
+        "department": "Costume & Make-Up",
+        "job": "Costume Design"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1715414,
+        "known_for_department": "Camera",
+        "name": "Kharthik Palani",
+        "original_name": "Kharthik Palani",
+        "popularity": 0.0715,
+        "profile_path": null,
+        "credit_id": "624d4bbcabdafc00a0d9d1dc",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1667437,
+        "known_for_department": "Art",
+        "name": "Vaishnavi Reddy",
+        "original_name": "Vaishnavi Reddy",
+        "popularity": 0.1732,
+        "profile_path": null,
+        "credit_id": "624d4bf5f495ee009b84db1d",
+        "department": "Art",
+        "job": "Production Design"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2102992,
+        "known_for_department": "Writing",
+        "name": "Vivek",
+        "original_name": "Vivek",
+        "popularity": 0.4355,
+        "profile_path": "/24f6DLah5ek1nMZzDRdgCpNSYVo.jpg",
+        "credit_id": "624d4cf0b2681f006a381098",
+        "department": "Writing",
+        "job": "Dialogue"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1553250,
+        "known_for_department": "Art",
+        "name": "T. Sunil Babu",
+        "original_name": "T. Sunil Babu",
+        "popularity": 0.196,
+        "profile_path": null,
+        "credit_id": "624d4be9c39266004f92ac5f",
+        "department": "Art",
+        "job": "Production Design"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1671522,
+        "known_for_department": "Production",
+        "name": "Gopi Prasannaa",
+        "original_name": "Gopi Prasannaa",
+        "popularity": 0.318,
+        "profile_path": "/39FBMhYFkWCyz5akFJoOTWgDQi9.jpg",
+        "credit_id": "624d5e264cbe120098583c90",
+        "department": "Production",
+        "job": "Publicist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3495382,
+        "known_for_department": "Production",
+        "name": "B. Sridhar Rao",
+        "original_name": "B. Sridhar Rao",
+        "popularity": 0.1996,
+        "profile_path": null,
+        "credit_id": "624d5f844975600067558509",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1587628,
+        "known_for_department": "Crew",
+        "name": "Shobi Paulraj",
+        "original_name": "Shobi Paulraj",
+        "popularity": 0.1692,
+        "profile_path": null,
+        "credit_id": "624dd38897a4e60066438773",
+        "department": "Crew",
+        "job": "Choreographer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 230013,
+        "known_for_department": "Production",
+        "name": "Dil Raju",
+        "original_name": "Dil Raju",
+        "popularity": 0.2684,
+        "profile_path": "/rKATd51tomVLWw7EjjNgM7uAQCW.jpg",
+        "credit_id": "60b36c9eaafebd0058a0eefb",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 225310,
+        "known_for_department": "Directing",
+        "name": "Vamshi Paidipally",
+        "original_name": "Vamsi Paidipally",
+        "popularity": 0.7507,
+        "profile_path": "/y10Y5CwvEnr5tRoh5mFznMCJuXs.jpg",
+        "credit_id": "60b36adba61de1003fbee7e4",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1873191,
+        "known_for_department": "Crew",
+        "name": "R Udhayakumar",
+        "original_name": "R Udhayakumar",
+        "popularity": 0.0897,
+        "profile_path": null,
+        "credit_id": "6279134167e0f75368cb5602",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2173939,
+        "known_for_department": "Visual Effects",
+        "name": "Yugandhar Tammareddy",
+        "original_name": "Yugandhar Tammareddy",
+        "popularity": 0.1653,
+        "profile_path": null,
+        "credit_id": "62b2dcff595a5600630590a5",
+        "department": "Visual Effects",
+        "job": "Visual Effects Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2527549,
+        "known_for_department": "Directing",
+        "name": "Rambabu Kongarapi",
+        "original_name": "Rambabu Kongarapi",
+        "popularity": 0.0653,
+        "profile_path": null,
+        "credit_id": "62b2deb01b7c590549a30659",
+        "department": "Directing",
+        "job": "Co-Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2102992,
+        "known_for_department": "Writing",
+        "name": "Vivek",
+        "original_name": "Vivek",
+        "popularity": 0.4355,
+        "profile_path": "/24f6DLah5ek1nMZzDRdgCpNSYVo.jpg",
+        "credit_id": "62b2de77c2bcc60093b911b2",
+        "department": "Writing",
+        "job": "Lyricist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3597921,
+        "known_for_department": "Production",
+        "name": "Sri Hanshitha",
+        "original_name": "Sri Hanshitha",
+        "popularity": 0.1035,
+        "profile_path": null,
+        "credit_id": "62b2e02753f83304d48a447c",
+        "department": "Production",
+        "job": "Co-Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1648170,
+        "known_for_department": "Camera",
+        "name": "D Maneksha",
+        "original_name": "D Maneksha",
+        "popularity": 0.075,
+        "profile_path": null,
+        "credit_id": "62b2def2a24c50047bd7a28c",
+        "department": "Camera",
+        "job": "Still Photographer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1965140,
+        "known_for_department": "Crew",
+        "name": "Lakshman Chella",
+        "original_name": "Lakshman Chella",
+        "popularity": 0.1737,
+        "profile_path": "/kP3jKm1N9kOuUg19kErubDoBRks.jpg",
+        "credit_id": "62b2dd51a24c50047d9b5ee7",
+        "department": "Directing",
+        "job": "Action Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237968,
+        "known_for_department": "Crew",
+        "name": "Raju Sundaram",
+        "original_name": "Raju Sundaram",
+        "popularity": 0.6125,
+        "profile_path": "/zNnOzgKlosRdmO4bG8aDMAYEWWs.jpg",
+        "credit_id": "62b2de9338765105e9bebd73",
+        "department": "Crew",
+        "job": "Choreographer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1765042,
+        "known_for_department": "Production",
+        "name": "Harshith Reddy",
+        "original_name": "Harshith Reddy",
+        "popularity": 0.1361,
+        "profile_path": null,
+        "credit_id": "62b2e00238765105ea2bf2b3",
+        "department": "Production",
+        "job": "Co-Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3597920,
+        "known_for_department": "Crew",
+        "name": "Kishore Surapaneni",
+        "original_name": "Kishore Surapaneni",
+        "popularity": 0.0538,
+        "profile_path": null,
+        "credit_id": "62b2df7c54f6eb008c1e01b9",
+        "department": "Crew",
+        "job": "Production Controller"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1641716,
+        "known_for_department": "Crew",
+        "name": "Riaz K. Ahmed",
+        "original_name": "Riaz K. Ahmed",
+        "popularity": 0.2891,
+        "profile_path": null,
+        "credit_id": "62b2df90c2bcc60093b9128c",
+        "department": "Crew",
+        "job": "Public Relations"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1756349,
+        "known_for_department": "Crew",
+        "name": "Ram Chella",
+        "original_name": "Ram Chella",
+        "popularity": 0.3418,
+        "profile_path": "/kP3jKm1N9kOuUg19kErubDoBRks.jpg",
+        "credit_id": "62b2dd3b245dbe06b6628b9a",
+        "department": "Directing",
+        "job": "Action Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 585344,
+        "known_for_department": "Sound",
+        "name": "S. Thaman",
+        "original_name": "S. Thaman",
+        "popularity": 0.5838,
+        "profile_path": "/cR4sAdn5jcRDzyalNNlIKoAURU8.jpg",
+        "credit_id": "6195fb2971458f006186e2a4",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91547,
+        "known_for_department": "Acting",
+        "name": "Vijay",
+        "original_name": "விஜய்",
+        "popularity": 3.2271,
+        "profile_path": "/zbQ1sDRVRHkroWwvrnqYKMerl66.jpg",
+        "credit_id": "636670de9d6e33008adb606e",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2081728,
+        "known_for_department": "Sound",
+        "name": "M. M. Manasi",
+        "original_name": "M. M. Manasi",
+        "popularity": 0.2014,
+        "profile_path": "/ldqOUOV8cpD57ymKUQ7LBONQAGK.jpg",
+        "credit_id": "636670e922af3e007eaf8513",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1081464,
+        "known_for_department": "Sound",
+        "name": "Anirudh Ravichander",
+        "original_name": "Anirudh Ravichander",
+        "popularity": 1.2073,
+        "profile_path": "/xKvlrZpRaXkm2K2ZiXpqgrEedUU.jpg",
+        "credit_id": "6367945d66565a007d50664f",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 222760,
+        "known_for_department": "Acting",
+        "name": "Silambarasan",
+        "original_name": "Silambarasan",
+        "popularity": 0.6871,
+        "profile_path": "/1T35CiKVldfxElZfQqaoN6GhvuU.jpg",
+        "credit_id": "638c8e0415376c3dc705df3e",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1209386,
+        "known_for_department": "Directing",
+        "name": "Ahishor Solomon",
+        "original_name": "Ahishor Solomon",
+        "popularity": 0.2953,
+        "profile_path": null,
+        "credit_id": "639869a279b3d400a0bc52a0",
+        "department": "Writing",
+        "job": "Story"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 225310,
+        "known_for_department": "Directing",
+        "name": "Vamshi Paidipally",
+        "original_name": "Vamsi Paidipally",
+        "popularity": 0.7507,
+        "profile_path": "/y10Y5CwvEnr5tRoh5mFznMCJuXs.jpg",
+        "credit_id": "639869bcd05a0300cf2b342f",
+        "department": "Writing",
+        "job": "Story"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1209386,
+        "known_for_department": "Directing",
+        "name": "Ahishor Solomon",
+        "original_name": "Ahishor Solomon",
+        "popularity": 0.2953,
+        "profile_path": null,
+        "credit_id": "63986996a0f1a200c8820dee",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3108744,
+        "known_for_department": "Writing",
+        "name": "Hari",
+        "original_name": "Hari",
+        "popularity": 0.2533,
+        "profile_path": null,
+        "credit_id": "6398697aa1a9ba009430ede1",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3108744,
+        "known_for_department": "Writing",
+        "name": "Hari",
+        "original_name": "Hari",
+        "popularity": 0.2533,
+        "profile_path": null,
+        "credit_id": "63986968d05a03007d5a5dc4",
+        "department": "Writing",
+        "job": "Story"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 225310,
+        "known_for_department": "Directing",
+        "name": "Vamshi Paidipally",
+        "original_name": "Vamsi Paidipally",
+        "popularity": 0.7507,
+        "profile_path": "/y10Y5CwvEnr5tRoh5mFznMCJuXs.jpg",
+        "credit_id": "639869c88a88b200c4e33639",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4581906,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Trushala Nayak",
+        "original_name": "Trushala Nayak",
+        "popularity": 0.0752,
+        "profile_path": null,
+        "credit_id": "65ed2995bdc34c01633248f0",
+        "department": "Costume & Make-Up",
+        "job": "Costume Designer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 6560509,
+        "known_for_department": "Production",
+        "name": "Vijay Kumar Gummakonda",
+        "original_name": "Vijay Kumar Gummakonda",
+        "popularity": 0.2659,
+        "profile_path": null,
+        "credit_id": "6ae493fd729882dba73d28d1",
+        "department": "Production",
+        "job": "Accountant"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt11998558",
+    "wikidata_id": "Q112030632",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "IN",
+        "title": "Thalapathy 66",
+        "type": "working title"
+      },
+      {
+        "iso_3166_1": "IN",
+        "title": "Vaarasudu",
+        "type": "Telugu Title"
+      },
+      {
+        "iso_3166_1": "IN",
+        "title": "Vaarisu",
+        "type": "Alternate"
+      },
+      {
+        "iso_3166_1": "IN",
+        "title": "Varasudu",
+        "type": "Telugu Alternate"
+      },
+      {
+        "iso_3166_1": "RU",
+        "title": "Варису",
+        "type": ""
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "Vijay, The prodigal son of business tycoon Rajendran agrees to take over the reins of the business, much to the chagrin of his brothers. But can Vijay prove himself to be a worthy varisu and also reunite his now-broken family?",
+          "runtime": 169,
+          "tagline": "The Boss Returns",
+          "title": "Varisu"
+        }
+      },
+      {
+        "iso_3166_1": "IN",
+        "iso_639_1": "ta",
+        "name": "தமிழ்",
+        "english_name": "Tamil",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "IN",
+        "iso_639_1": "te",
+        "name": "తెలుగు",
+        "english_name": "Telugu",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "వారసుడు"
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Vijay Rajendran est un homme heureux et chanceux, mais les choses changent lorsque son père adoptif meurt de façon inattendue.",
+          "runtime": 163,
+          "tagline": "",
+          "title": "Varisu"
+        }
+      },
+      {
+        "iso_3166_1": "MY",
+        "iso_639_1": "my",
+        "name": "",
+        "english_name": "Burmese",
+        "data": {
+          "homepage": "",
+          "overview": "ဖခင်နဲ့ ပြဿနာတက်ပြီး ကိုယ့်ဒူးကိုယ်ချွန်ဖို့ ထွက်လာတဲ့ ဗီဂျေးဟာ ၇နှစ်အကြာမှာ မိသားစုထဲကို ပြန်ဝင်လာဖို့ အကြောင်းဖန်လာခဲ့ပါတယ်။ တစ်ဖက်မှာလည်း ဖခင်နဲ့အစ်ကိုနှစ်ယောက်က အစိုးရ တင်ဒါကိစ္စ အတွက် ပြိုင်ဘက်တွေနဲ့ အပြင်းအထန် ယှဥ်ပြိုင်နေရပါတယ်။ ဒါပေမဲ့ သူ့မိသားစုဟာ အလုံးစုံအန္တရယ်တွေနဲ့ ရင်ဆိုင်ရတော့မှာကို မသိရှိကြပါဘူး။ ဒီတော့ ဖြစ်လာမယ့်ဘေးဒုက္ခက ဘာတွေဖြစ်လာမလဲ။ သူကရော ဘာကြောင့် ၇နှစ်ကြာပြီးမှ အိမ်ကို ပြန်လာခဲ့တာလဲ။ လှည့်ကွက်တွေ မြှုပ်ကွက်တွေနဲ့ ကြည့်ရဦးမှာမို့ ရှုစားပေးကြပါဦးနော်",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "VN",
+        "iso_639_1": "vi",
+        "name": "Tiếng Việt",
+        "english_name": "Vietnamese",
+        "data": {
+          "homepage": "",
+          "overview": "Vijay Rajendran, con trai út của một ông trùm kinh doanh nổi tiếng, Rajendran Palanisamy, bị từ chối và đuổi ra khỏi nhà khi từ chối tham gia công việc kinh doanh của gia đình, thay vào đó quyết định thành lập một công ty khởi nghiệp giao đồ ăn. Bảy năm sau, Rajendran được chẩn đoán mắc bệnh ung thư tuyến tụy giai đoạn cuối và chỉ còn sống được vài tháng nữa. Anh ta quyết định tiết lộ tình trạng cuối cùng của mình và xức dầu cho một trong hai người con trai lớn của mình, Jai hoặc Ajay, làm người kế vị, trước khi anh ta sắp chết...",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Người Thừa Kế"
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "homepage": "",
+          "overview": "Виджай, блудный сын бизнес-магната Раджендрана соглашается взять бразды правления в свои руки, к большому огорчению своих братьев. Но сможет ли Виджай проявить себя как достойный наследник, а также воссоединить свою уже распавшуюся семью?",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Наследник"
+        }
+      },
+      {
+        "iso_3166_1": "MY",
+        "iso_639_1": "ms",
+        "name": "Bahasa melayu",
+        "english_name": "Malay",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "BR",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Vijay, o filho pródigo do magnata dos negócios Rajendran, concorda em assumir as rédeas do negócio, para desgosto de seus irmãos. Mas será que Vijay pode provar que é um varisu digno e também reunir sua família agora desfeita?",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Varisu"
+        }
+      },
+      {
+        "iso_3166_1": "RO",
+        "iso_639_1": "ro",
+        "name": "Română",
+        "english_name": "Romanian",
+        "data": {
+          "homepage": "",
+          "overview": "Vijay, fiul risipitor al magnatului afacerist Rajendran este de acord să preia frâiele afacerii, spre supărarea fraților săi. Dar poate Vijay să se dovedească a fi un varisu demn și, de asemenea, să-și reunească familia acum distrusă?",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Varisu"
+        }
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "CA",
+        "release_dates": [
+          {
+            "certification": "14A",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2023-01-11T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IN",
+        "release_dates": [
+          {
+            "certification": "U",
+            "descriptors": [],
+            "iso_639_1": "ta",
+            "note": "",
+            "release_date": "2023-01-11T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "MY",
+        "release_dates": [
+          {
+            "certification": "U",
+            "descriptors": [],
+            "iso_639_1": "ta",
+            "note": "",
+            "release_date": "2023-01-11T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  }
+}

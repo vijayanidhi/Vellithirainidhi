@@ -1,0 +1,408 @@
+{
+  "adult": false,
+  "backdrop_path": "/sMk9cqDZY097v4IWz9xLdzuJBZF.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 28,
+      "name": "Action"
+    },
+    {
+      "id": 35,
+      "name": "Comedy"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 10749,
+      "name": "Romance"
+    }
+  ],
+  "homepage": "",
+  "id": 69657,
+  "imdb_id": "tt3332304",
+  "origin_country": [
+    "IN"
+  ],
+  "original_language": "ta",
+  "original_title": "திருமலை",
+  "overview": "Thirumalai, a mechanic, falls in love with Sweta, but her businessman father opposes the union and sends a gangster to break up the romance. Will their love prevail?",
+  "popularity": 0.7413,
+  "poster_path": "/kdWYGd1KnfsFuwpslVMLCDtS7EW.jpg",
+  "production_companies": [
+    {
+      "id": 16430,
+      "logo_path": null,
+      "name": "Kavithalayaa Productions",
+      "origin_country": "IN"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "IN",
+      "name": "India"
+    }
+  ],
+  "release_date": "2003-10-24",
+  "revenue": 0,
+  "runtime": 160,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Tamil",
+      "iso_639_1": "ta",
+      "name": "தமிழ்"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Thirumalai",
+  "video": false,
+  "vote_average": 6.2,
+  "vote_count": 16,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91547,
+        "known_for_department": "Acting",
+        "name": "Vijay",
+        "original_name": "விஜய்",
+        "popularity": 3.2271,
+        "profile_path": "/zbQ1sDRVRHkroWwvrnqYKMerl66.jpg",
+        "cast_id": 2,
+        "character": "Thirumalai",
+        "credit_id": "52fe47d3c3a368484e0dba9d",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 147324,
+        "known_for_department": "Acting",
+        "name": "Jyothika",
+        "original_name": "Jyothika",
+        "popularity": 1.8475,
+        "profile_path": "/n8JVr2ToMbTz3XsJ7uo95J3hgCj.jpg",
+        "cast_id": 1,
+        "character": "Shweta",
+        "credit_id": "52fe47d3c3a368484e0dba99",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237697,
+        "known_for_department": "Acting",
+        "name": "Raghuvaran",
+        "original_name": "ரகுவரன்",
+        "popularity": 1.3623,
+        "profile_path": "/z6IJ61kEaU6cjBHVX2eqxL2nnMx.jpg",
+        "cast_id": 3,
+        "character": "Artist",
+        "credit_id": "52fe47d3c3a368484e0dbaa1",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 85523,
+        "known_for_department": "Acting",
+        "name": "Vivek",
+        "original_name": "Vivek",
+        "popularity": 1.9574,
+        "profile_path": "/bewezDUvFZ3I4vUsHUyTTZl9e2D.jpg",
+        "cast_id": 4,
+        "character": "Ezhumalai",
+        "credit_id": "52fe47d3c3a368484e0dbaa5",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1339967,
+        "known_for_department": "Acting",
+        "name": "Krishnakumar Ramakumar",
+        "original_name": "Krishnakumar Ramakumar",
+        "popularity": 0.6234,
+        "profile_path": "/VrjUV5s3PmSMFHKXichVzKaLlA.jpg",
+        "cast_id": 6,
+        "character": "Krishna",
+        "credit_id": "54d0601e9251413e0b000ba4",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 544871,
+        "known_for_department": "Acting",
+        "name": "Kausalya",
+        "original_name": "Kausalya",
+        "popularity": 0.753,
+        "profile_path": "/5Z4ZsXTacp0S95ysiNLqOTkotXv.jpg",
+        "cast_id": 12,
+        "character": "Nagalakshmi (Raghuvaran's wife)",
+        "credit_id": "54d203839251411b5f002292",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 587719,
+        "known_for_department": "Acting",
+        "name": "Manoj K Jayan",
+        "original_name": "Manoj K Jayan",
+        "popularity": 0.5124,
+        "profile_path": "/jTKRE7c208lvZLNwrLtMleiV8DS.jpg",
+        "cast_id": 13,
+        "character": "Arasu",
+        "credit_id": "54d203b1c3a368307d002910",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1326966,
+        "known_for_department": "Acting",
+        "name": "Shyam Ganesh",
+        "original_name": "Shyam Ganesh",
+        "popularity": 0.2897,
+        "profile_path": "/zWSgv0hCn99D7l1WnWJuW4pbjl8.jpg",
+        "cast_id": 14,
+        "character": "",
+        "credit_id": "54d203d19251411b5c002215",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 378338,
+        "known_for_department": "Acting",
+        "name": "Kiran Rathod",
+        "original_name": "Kiran Rathod",
+        "popularity": 0.5984,
+        "profile_path": "/9bMacubSZtnOj1ZpIqYykxtNTZw.jpg",
+        "cast_id": 15,
+        "character": "Item Number - Vaadiyamma Jakkamma",
+        "credit_id": "54d203ef9251411b6b00250e",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 516473,
+        "known_for_department": "Acting",
+        "name": "Raghava Lawrence",
+        "original_name": "Raghava Lawrence",
+        "popularity": 0.6485,
+        "profile_path": "/vFeHxXlJsqEH2NOTRqiFZ0VRZen.jpg",
+        "cast_id": 16,
+        "character": "Cameo",
+        "credit_id": "54d203fbc3a368306f0024aa",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1341244,
+        "known_for_department": "Acting",
+        "name": "Lavanya",
+        "original_name": "Lavanya",
+        "popularity": 0.6303,
+        "profile_path": "/xauCa5B5mfNxduVFUepHveQUcoQ.jpg",
+        "cast_id": 17,
+        "character": "Uma",
+        "credit_id": "5a4a07cb9251415c8f00c967",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1329460,
+        "known_for_department": "Acting",
+        "name": "Cell Murugan",
+        "original_name": "Cell Murugan",
+        "popularity": 0.4682,
+        "profile_path": "/iPG3k08Bs4mIIr3KWv2kvuIvvBZ.jpg",
+        "cast_id": 21,
+        "character": "",
+        "credit_id": "68fe65d49d4c9d3350938b4c",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1179742,
+        "known_for_department": "Acting",
+        "name": "Avinash",
+        "original_name": "Avinash",
+        "popularity": 0.6544,
+        "profile_path": "/uvDw1elYkPDooFNnq6yHJKBhz6s.jpg",
+        "cast_id": 22,
+        "character": "Shwetha Father",
+        "credit_id": "6ac03246e6d349c626b0e8e5",
+        "order": 12
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 504509,
+        "known_for_department": "Camera",
+        "name": "R. Ratnavelu",
+        "original_name": "R. Ratnavelu",
+        "popularity": 0.1615,
+        "profile_path": "/TqS0XM5iTbHwULFFB4OcpEbTdE.jpg",
+        "credit_id": "605c9d00a2d2e9005593700d",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2981293,
+        "known_for_department": "Writing",
+        "name": "Kabilan",
+        "original_name": "Kabilan",
+        "popularity": 0.3203,
+        "profile_path": "/8llHDpxKEaltSW7yrabcLj6xRxm.jpg",
+        "credit_id": "605c9bb5a2d2e9003fa830e2",
+        "department": "Writing",
+        "job": "Lyricist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 586518,
+        "known_for_department": "Directing",
+        "name": "Ramana",
+        "original_name": "Ramana",
+        "popularity": 0.2982,
+        "profile_path": "/34U4HlsWVdGx2riocrhbONKivvf.jpg",
+        "credit_id": "52fe47d3c3a368484e0dbaab",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 585081,
+        "known_for_department": "Production",
+        "name": "Pushpa Kandaswamy",
+        "original_name": "Pushpa Kandaswamy",
+        "popularity": 0.2446,
+        "profile_path": null,
+        "credit_id": "54d202b09251411b570024a2",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 110297,
+        "known_for_department": "Sound",
+        "name": "Vidyasagar",
+        "original_name": "Vidyasagar",
+        "popularity": 0.408,
+        "profile_path": "/f0mzntGkD90Brbg0db7w8WCPGIT.jpg",
+        "credit_id": "54d202ce9251411b5f002278",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 425435,
+        "known_for_department": "Editing",
+        "name": "Suresh Urs",
+        "original_name": "Suresh Urs",
+        "popularity": 0.2,
+        "profile_path": "/46a5Q6pRpDhXeM45duoecLUojje.jpg",
+        "credit_id": "54d202e79251411b5f00227b",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 586518,
+        "known_for_department": "Directing",
+        "name": "Ramana",
+        "original_name": "Ramana",
+        "popularity": 0.2982,
+        "profile_path": "/34U4HlsWVdGx2riocrhbONKivvf.jpg",
+        "credit_id": "54d20201c3a368308200242f",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1729413,
+        "known_for_department": "Writing",
+        "name": "Na. Muthukumar",
+        "original_name": "நா. முத்துக்குமார்",
+        "popularity": 0.8891,
+        "profile_path": "/4jvZoNdFkce2UjbnqGm1idjBWx2.jpg",
+        "credit_id": "60288a93511d090041585ecb",
+        "department": "Writing",
+        "job": "Lyricist"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt3332304",
+    "wikidata_id": "Q7785318",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "IN",
+        "title": "Dum 2",
+        "type": "Hindi Dubbed"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "Thirumalai, a mechanic, falls in love with Sweta, but her businessman father opposes the union and sends a gangster to break up the romance. Will their love prevail?",
+          "runtime": 160,
+          "tagline": "",
+          "title": "Thirumalai"
+        }
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "IN",
+        "release_dates": [
+          {
+            "certification": "U",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2003-10-24T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  }
+}

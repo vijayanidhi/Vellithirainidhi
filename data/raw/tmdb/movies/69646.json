@@ -1,0 +1,484 @@
+{
+  "adult": false,
+  "backdrop_path": "/7pRPIVgvAA2fDJHxGakPjP7F1wf.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 10749,
+      "name": "Romance"
+    },
+    {
+      "id": 35,
+      "name": "Comedy"
+    }
+  ],
+  "homepage": "",
+  "id": 69646,
+  "imdb_id": "tt0476706",
+  "origin_country": [
+    "IN"
+  ],
+  "original_language": "ta",
+  "original_title": "வசீகரா",
+  "overview": "Bhupathi's father sends him to live under the guidance of his best friend, Viswanath, and find a job. He gets close to the family and falls in love with Viswanath's daughter, who is already engaged.",
+  "popularity": 1.0382,
+  "poster_path": "/ph0HoT40bV1t8vGGHDj7I8ZKcna.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "IN",
+      "name": "India"
+    }
+  ],
+  "release_date": "2003-01-15",
+  "revenue": 0,
+  "runtime": 176,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Tamil",
+      "iso_639_1": "ta",
+      "name": "தமிழ்"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Vaseegara",
+  "video": false,
+  "vote_average": 6.2,
+  "vote_count": 16,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91547,
+        "known_for_department": "Acting",
+        "name": "Vijay",
+        "original_name": "விஜய்",
+        "popularity": 3.2271,
+        "profile_path": "/zbQ1sDRVRHkroWwvrnqYKMerl66.jpg",
+        "cast_id": 3,
+        "character": "Bhoopathy",
+        "credit_id": "52fe47d3c3a368484e0db8d1",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 141083,
+        "known_for_department": "Acting",
+        "name": "Sneha",
+        "original_name": "Sneha",
+        "popularity": 1.4347,
+        "profile_path": "/cCfLk43SbEcx1lAzja037wKTzAs.jpg",
+        "cast_id": 4,
+        "character": "Priya",
+        "credit_id": "52fe47d3c3a368484e0db8d5",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91549,
+        "known_for_department": "Acting",
+        "name": "Vadivelu",
+        "original_name": "Vadivelu",
+        "popularity": 1.9367,
+        "profile_path": "/sgrnhPeUBocXnFVdCx0NJ5QCOFb.jpg",
+        "cast_id": 9,
+        "character": "Kattabomman",
+        "credit_id": "52fe47d3c3a368484e0db8e9",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 585358,
+        "known_for_department": "Acting",
+        "name": "Gayatri Jayaraman",
+        "original_name": "Gayatri Jayaraman",
+        "popularity": 0.4105,
+        "profile_path": "/l7l6rkrBbSn4BS1X6hcO8xi2qya.jpg",
+        "cast_id": 5,
+        "character": "Asha",
+        "credit_id": "52fe47d3c3a368484e0db8d9",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 229982,
+        "known_for_department": "Acting",
+        "name": "Sriman",
+        "original_name": "சிறீமன்",
+        "popularity": 1.1267,
+        "profile_path": "/81liscP15XwpOUmcEid32dcBWyT.jpg",
+        "cast_id": 14,
+        "character": "Sriman",
+        "credit_id": "60281483a67254003f68cba2",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 584464,
+        "known_for_department": "Acting",
+        "name": "Suhasini Maniratnam",
+        "original_name": "Suhasini Maniratnam",
+        "popularity": 1.0001,
+        "profile_path": "/24vsI41UVT3aU4mFwQUfLVGUl6o.jpg",
+        "cast_id": 8,
+        "character": "Lakshmi",
+        "credit_id": "52fe47d3c3a368484e0db8e5",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 580851,
+        "known_for_department": "Acting",
+        "name": "Meera Krishnan",
+        "original_name": "Meera Krishnan",
+        "popularity": 0.6177,
+        "profile_path": "/q9fxjlggbDQnlZV3RmLbvT7AmuA.jpg",
+        "cast_id": 16,
+        "character": "Parvathi",
+        "credit_id": "602814be417aaf003e06b856",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1818457,
+        "known_for_department": "Acting",
+        "name": "Manochithra",
+        "original_name": "Manochithra Balaiah",
+        "popularity": 0.3493,
+        "profile_path": null,
+        "cast_id": 18,
+        "character": "Padma",
+        "credit_id": "6028152edb7058003b082bf2",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237603,
+        "known_for_department": "Acting",
+        "name": "Manivannan",
+        "original_name": "Manivannan",
+        "popularity": 0.8066,
+        "profile_path": "/nJSRTgpgTpczHaD8bpSjGPOfQje.jpg",
+        "cast_id": 6,
+        "character": "Mani Gounder",
+        "credit_id": "52fe47d3c3a368484e0db8dd",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 130111,
+        "known_for_department": "Acting",
+        "name": "Nassar",
+        "original_name": "Nassar",
+        "popularity": 2.018,
+        "profile_path": "/p3I0tSQY3C5qZW3NzFfbpjKPNL6.jpg",
+        "cast_id": 7,
+        "character": "Viswanathan",
+        "credit_id": "52fe47d3c3a368484e0db8e1",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 131262,
+        "known_for_department": "Acting",
+        "name": "Nizhalgal Ravi",
+        "original_name": "Nizhalgal Ravi",
+        "popularity": 1.5809,
+        "profile_path": "/g62k2PPCRcet0PhagJxS3rFTpdK.jpg",
+        "cast_id": 15,
+        "character": "Chandrasekhar",
+        "credit_id": "602814b228723c003dd0d49a",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 580785,
+        "known_for_department": "Acting",
+        "name": "Mayilsamy",
+        "original_name": "Mayilsamy",
+        "popularity": 0.6018,
+        "profile_path": "/xrqzEBpc3qqmlzENAbZ4AeOfwdz.jpg",
+        "cast_id": 19,
+        "character": "Moorthy",
+        "credit_id": "60281572097c49003e9f2e02",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 584745,
+        "known_for_department": "Acting",
+        "name": "Vasu Vikram",
+        "original_name": "Vasu Vikram",
+        "popularity": 0.4337,
+        "profile_path": "/yh6hO0A8Q0cGbr7zuZnNc2hsNvT.jpg",
+        "cast_id": 17,
+        "character": "Sundaram",
+        "credit_id": "602814d06ee3d70040e024bb",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1418458,
+        "known_for_department": "Acting",
+        "name": "Bava Lakshmanan",
+        "original_name": "Bava Lakshmanan",
+        "popularity": 0.2003,
+        "profile_path": "/g5dqxiouHNbFNhk7YwDwqgSEE1H.jpg",
+        "cast_id": 24,
+        "character": "",
+        "credit_id": "695ec34e568690802c4f0254",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1429181,
+        "known_for_department": "Acting",
+        "name": "Bonda Mani",
+        "original_name": "Bonda Mani",
+        "popularity": 0.4812,
+        "profile_path": "/fog2Rfki4yuqDZzCF6GKG7T4QDX.jpg",
+        "cast_id": 20,
+        "character": "",
+        "credit_id": "6028157fb02f5e003fdeb7c7",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 579724,
+        "known_for_department": "Acting",
+        "name": "Pandiarajan",
+        "original_name": "Pandiarajan",
+        "popularity": 0.5759,
+        "profile_path": "/3h5prTq5zNecUqr3Z9dcepypxdy.jpg",
+        "cast_id": 21,
+        "character": "",
+        "credit_id": "60281589db7058003e08313f",
+        "order": 15
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 584805,
+        "known_for_department": "Directing",
+        "name": "K. Selvabharathy",
+        "original_name": "K. Selvabharathy",
+        "popularity": 0.319,
+        "profile_path": "/7Ac2FvlAmHhgRyblebXS40hnKpd.jpg",
+        "credit_id": "52fe47d3c3a368484e0db8cd",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 567212,
+        "known_for_department": "Camera",
+        "name": "Balasubramaniem",
+        "original_name": "Balasubramaniem",
+        "popularity": 0.1392,
+        "profile_path": null,
+        "credit_id": "60281375e1ad790040165a96",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 584805,
+        "known_for_department": "Directing",
+        "name": "K. Selvabharathy",
+        "original_name": "K. Selvabharathy",
+        "popularity": 0.319,
+        "profile_path": "/7Ac2FvlAmHhgRyblebXS40hnKpd.jpg",
+        "credit_id": "602813c2db7058003e082db5",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 116923,
+        "known_for_department": "Directing",
+        "name": "Trivikram Srinivas",
+        "original_name": "Trivikram Srinivas",
+        "popularity": 1.0943,
+        "profile_path": "/i8FMmDxo2tXbKyrpAJWxokeClWI.jpg",
+        "credit_id": "6028139e6ee3d70041e0254c",
+        "department": "Writing",
+        "job": "Original Story"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 545004,
+        "known_for_department": "Editing",
+        "name": "V. T. Vijayan",
+        "original_name": "V. T. Vijayan",
+        "popularity": 0.281,
+        "profile_path": "/9n5fOafjQ6YMhEswVmvGVRa0KwE.jpg",
+        "credit_id": "60281416d236e6003c71ad1b",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1729413,
+        "known_for_department": "Writing",
+        "name": "Na. Muthukumar",
+        "original_name": "நா. முத்துக்குமார்",
+        "popularity": 0.8891,
+        "profile_path": "/4jvZoNdFkce2UjbnqGm1idjBWx2.jpg",
+        "credit_id": "60288d24c7176d003ed4e42a",
+        "department": "Writing",
+        "job": "Lyricist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 581077,
+        "known_for_department": "Sound",
+        "name": "S A Rajkumar",
+        "original_name": "எஸ். ஏ. ராஜ்குமார்",
+        "popularity": 0.6541,
+        "profile_path": "/6EZcj7sWMhxThGpyWVTgiJm2jHO.jpg",
+        "credit_id": "695ec12a53ee5cdfcc5081e9",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0476706",
+    "wikidata_id": "Q3536539",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "IN",
+        "title": "Ek Aur Loafer",
+        "type": "Hindi Dubbed"
+      },
+      {
+        "iso_3166_1": "IN",
+        "title": "Naaku Nuvve Kavali",
+        "type": "Telugu Dubbed"
+      },
+      {
+        "iso_3166_1": "IN",
+        "title": "Awara Deewana",
+        "type": ""
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "Bhupathi's father sends him to live under the guidance of his best friend, Viswanath, and find a job. He gets close to the family and falls in love with Viswanath's daughter, who is already engaged.",
+          "runtime": 176,
+          "tagline": "",
+          "title": "Vaseegara"
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "homepage": "",
+          "overview": "Бупати отец отправляет к своему другу Вишванатану в город Ченнаи, чтобы он посмотрел новые места и нашел себя. Постепенно парень становится практически членом семьи и нравится всем в этом доме, кроме Прии, дочери Вишванатана и девушка даже всячески издевается над Бупати и хочет, чтобы парень побыстрее уехал.\r Но как известно, где ненависть, там бывает и любовь и спустя немного времени Прия призналась Бупати в своих чувствах. Да и парень готов ответить ей взаимностью, но есть одно но, девушка давно обещана другому и если между Прией и Бупати что-то будет, это отразится на дружбе его отца и Вишванатана.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Волшебное очарование"
+        }
+      },
+      {
+        "iso_3166_1": "BG",
+        "iso_639_1": "bg",
+        "name": "Български",
+        "english_name": "Bulgarian",
+        "data": {
+          "homepage": "",
+          "overview": "Васеегара - човек, който привлича. Виджий живее до заглавието на тези снимки.  Млада образована безработна младеж отива да присъства на брака на дъщерята на близкия приятел на своя баща. Той в крайна сметка я кара да се влюби в него и да се ожени за нея в края.",
+          "runtime": 354,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "爱让人醉，让人痴，让人狂。原本两条平行线的俩人，因爱交织出万千情丝。我知你意，然你可知我的难处。只因爱在心口难开......",
+          "runtime": 176,
+          "tagline": "",
+          "title": "爱在心口难开"
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "愛讓人醉，讓人痴，讓人狂。原本兩條平行線的倆人，因愛交織出萬千情絲。我知你意，然你可知我的難處。只因愛在心口難開. . . . . .",
+          "runtime": 0,
+          "tagline": "",
+          "title": "愛在心口難開"
+        }
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "IN",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "ta",
+            "note": "",
+            "release_date": "2003-01-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  }
+}

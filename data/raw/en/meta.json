@@ -1,0 +1,29 @@
+{
+  "language": "en",
+  "title": "Vijay filmography",
+  "revision_id": 1388086518,
+  "permalink": "https://en.wikipedia.org/w/index.php?oldid=1388086518",
+  "fetched_at": "2026-12-07T19:53:23+00:00",
+  "license": "CC BY-SA 4.0 (attribute Wikipedia contributors)",
+  "tables": [
+    {
+      "file": "table_00.csv",
+      "rows": 1,
+      "columns": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "file": "table_01.csv",
+      "rows": 77,
+      "columns": [
+        "Year",
+        "Title",
+        "Role(s)",
+        "Notes",
+        "Ref."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,619 @@
+{
+  "adult": false,
+  "backdrop_path": "/10qih3joKDNsiMQrAkfNhJDejRP.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 10749,
+      "name": "Romance"
+    }
+  ],
+  "homepage": "",
+  "id": 69654,
+  "imdb_id": "tt0361818",
+  "origin_country": [
+    "IN"
+  ],
+  "original_language": "ta",
+  "original_title": "குஷி",
+  "overview": "College friends Jenny and Shiva part ways due to a misunderstanding. Although they are in love and realize they cannot live without each other, their egos prevent them from uniting.",
+  "popularity": 1.0935,
+  "poster_path": "/n0bz0nX3GqPKfoXY8kH8QFTyWCs.jpg",
+  "production_companies": [
+    {
+      "id": 4311,
+      "logo_path": null,
+      "name": "Sri Surya Movies",
+      "origin_country": "IN"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "IN",
+      "name": "India"
+    }
+  ],
+  "release_date": "2000-05-19",
+  "revenue": 0,
+  "runtime": 178,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Tamil",
+      "iso_639_1": "ta",
+      "name": "தமிழ்"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Kushi",
+  "video": false,
+  "vote_average": 7.1,
+  "vote_count": 34,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91547,
+        "known_for_department": "Acting",
+        "name": "Vijay",
+        "original_name": "விஜய்",
+        "popularity": 3.2271,
+        "profile_path": "/zbQ1sDRVRHkroWwvrnqYKMerl66.jpg",
+        "cast_id": 1,
+        "character": "Shiva",
+        "credit_id": "52fe47d3c3a368484e0db9eb",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 147324,
+        "known_for_department": "Acting",
+        "name": "Jyothika",
+        "original_name": "Jyothika",
+        "popularity": 1.8475,
+        "profile_path": "/n8JVr2ToMbTz3XsJ7uo95J3hgCj.jpg",
+        "cast_id": 2,
+        "character": "Jennifer",
+        "credit_id": "52fe47d3c3a368484e0db9ef",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 85523,
+        "known_for_department": "Acting",
+        "name": "Vivek",
+        "original_name": "Vivek",
+        "popularity": 1.9574,
+        "profile_path": "/bewezDUvFZ3I4vUsHUyTTZl9e2D.jpg",
+        "cast_id": 3,
+        "character": "Vicky",
+        "credit_id": "52fe47d3c3a368484e0db9f3",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 584850,
+        "known_for_department": "Acting",
+        "name": "Nagendra Prasad",
+        "original_name": "Nagendra Prasad",
+        "popularity": 0.3404,
+        "profile_path": "/eUXrNJ8Vmsy9LDnxAy76YA7RqG6.jpg",
+        "cast_id": 17,
+        "character": "Babu",
+        "credit_id": "54c7992dc3a36874ac004081",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 131262,
+        "known_for_department": "Acting",
+        "name": "Nizhalgal Ravi",
+        "original_name": "Nizhalgal Ravi",
+        "popularity": 1.5809,
+        "profile_path": "/g62k2PPCRcet0PhagJxS3rFTpdK.jpg",
+        "cast_id": 10,
+        "character": "Shiva's Father",
+        "credit_id": "54c791f29251416789003ec4",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237638,
+        "known_for_department": "Acting",
+        "name": "Vijayakumar",
+        "original_name": "Vijayakumar",
+        "popularity": 1.2404,
+        "profile_path": "/vCgyfUV09TyWOq30Yh2xPmQ0zhi.jpg",
+        "cast_id": 9,
+        "character": "Jennifer's Father",
+        "credit_id": "54c791e5c3a36874ac003ffc",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1033150,
+        "known_for_department": "Acting",
+        "name": "Beena Banerjee",
+        "original_name": "Beena Banerjee",
+        "popularity": 0.6324,
+        "profile_path": "/bpz1mRlbVEYtIgRVoGHC5oGZ9Lt.jpg",
+        "cast_id": 19,
+        "character": "Shiva's Mother",
+        "credit_id": "5bf0f8d10e0a26266b05202d",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1419066,
+        "known_for_department": "Acting",
+        "name": "Janaki Sabesh",
+        "original_name": "Janaki Sabesh",
+        "popularity": 0.5249,
+        "profile_path": "/jaMuEvnjWiihZH7xZc4keP6ajMa.jpg",
+        "cast_id": 8,
+        "character": "Jennifer's mother",
+        "credit_id": "54c791c0c3a3687006000064",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 584136,
+        "known_for_department": "Acting",
+        "name": "Rajan P Dev",
+        "original_name": "Rajan P Dev",
+        "popularity": 0.6022,
+        "profile_path": "/AnxJVFT3LnEOMzNhnR90zzASWVW.jpg",
+        "cast_id": 20,
+        "character": "Shanti's Father",
+        "credit_id": "5bf0f9189251415cc404baf5",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 583959,
+        "known_for_department": "Acting",
+        "name": "Mumtaj",
+        "original_name": "Mumtaj",
+        "popularity": 0.3826,
+        "profile_path": "/nqigGGdVs6nLzAimUeq2uUf2nTs.jpg",
+        "cast_id": 11,
+        "character": "Anita",
+        "credit_id": "54c79216925141678c004233",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2081649,
+        "known_for_department": "Acting",
+        "name": "Besant Ravi",
+        "original_name": "Besant Ravi",
+        "popularity": 0.4479,
+        "profile_path": "/soypBN97yy0agkvkiRTVsHapepT.jpg",
+        "cast_id": 21,
+        "character": "Shankar's Henchman",
+        "credit_id": "5bf0f92fc3a36818b60590bb",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3280297,
+        "known_for_department": "Acting",
+        "name": "Manish Borundia",
+        "original_name": "Manish Borundia",
+        "popularity": 0.2436,
+        "profile_path": null,
+        "cast_id": 28,
+        "character": "Shiva's friend",
+        "credit_id": "6172abce90fca3002ca9e590",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237969,
+        "known_for_department": "Acting",
+        "name": "Shaam",
+        "original_name": "Shaam",
+        "popularity": 0.5542,
+        "profile_path": "/eqvAJxumDcXuZA0tnJmhSeEde17.jpg",
+        "cast_id": 7,
+        "character": "Shiva's Friend's (Uncredited Role)",
+        "credit_id": "533efa4a0e0a261e8a00048b",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1387230,
+        "known_for_department": "Acting",
+        "name": "Bhalajie",
+        "original_name": "Bhalajie",
+        "popularity": 0.3547,
+        "profile_path": "/tXNiiquOMYl6ZGWXHeJGlvBvQKx.jpg",
+        "cast_id": 29,
+        "character": "",
+        "credit_id": "6172abd76d4c97009208bc02",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 292250,
+        "known_for_department": "Acting",
+        "name": "S. J. Suryah",
+        "original_name": "S. J. Suryah",
+        "popularity": 2.0435,
+        "profile_path": "/7Q8510XwxPU1193cteaFQsiq2rv.jpg",
+        "cast_id": 6,
+        "character": "Guest Apparence",
+        "credit_id": "52fe47d3c3a368484e0dba03",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 86060,
+        "known_for_department": "Acting",
+        "name": "Shilpa Shetty Kundra",
+        "original_name": "Shilpa Shetty Kundra",
+        "popularity": 0.9972,
+        "profile_path": "/qEU2hFsnKYdjPp4LNYvqmfRFNeP.jpg",
+        "cast_id": 18,
+        "character": "Special Appearance in \"Macarena\" Song",
+        "credit_id": "54c7994b925141561e0000cf",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 223146,
+        "known_for_department": "Acting",
+        "name": "Ravi Mariya",
+        "original_name": "Ravi Mariya",
+        "popularity": 0.9526,
+        "profile_path": "/2OKPiv0HobYPSrFMM6LZPxuLMgc.jpg",
+        "cast_id": 22,
+        "character": "Man at the Temple (Uncredited Role)",
+        "credit_id": "5bf0f9569251415cd904c0ae",
+        "order": 16
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 292250,
+        "known_for_department": "Acting",
+        "name": "S. J. Suryah",
+        "original_name": "S. J. Suryah",
+        "popularity": 2.0435,
+        "profile_path": "/7Q8510XwxPU1193cteaFQsiq2rv.jpg",
+        "credit_id": "52fe47d3c3a368484e0db9f9",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91629,
+        "known_for_department": "Production",
+        "name": "A. M. Rathnam",
+        "original_name": "A. M. Rathnam",
+        "popularity": 0.1807,
+        "profile_path": null,
+        "credit_id": "54c7984492514157cc0000ce",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 110702,
+        "known_for_department": "Editing",
+        "name": "B. Lenin",
+        "original_name": "B. Lenin",
+        "popularity": 0.2778,
+        "profile_path": "/1LZ1xQkE0KTwWc2u8lU6FeE3bjY.jpg",
+        "credit_id": "54c79870c3a3683f7d0039bb",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 545004,
+        "known_for_department": "Editing",
+        "name": "V. T. Vijayan",
+        "original_name": "V. T. Vijayan",
+        "popularity": 0.281,
+        "profile_path": "/9n5fOafjQ6YMhEswVmvGVRa0KwE.jpg",
+        "credit_id": "54c7988392514167940041c6",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 580844,
+        "known_for_department": "Camera",
+        "name": "Jeeva",
+        "original_name": "Jeeva",
+        "popularity": 0.3359,
+        "profile_path": null,
+        "credit_id": "5bf0f9ec9251415cdd04cabd",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 141075,
+        "known_for_department": "Sound",
+        "name": "Deva",
+        "original_name": "Deva",
+        "popularity": 0.6565,
+        "profile_path": "/nmqZFoKHq52PpAgkd1wdjO11ne.jpg",
+        "credit_id": "5bf0fa5e0e0a26265e054753",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 292250,
+        "known_for_department": "Acting",
+        "name": "S. J. Suryah",
+        "original_name": "S. J. Suryah",
+        "popularity": 2.0435,
+        "profile_path": "/7Q8510XwxPU1193cteaFQsiq2rv.jpg",
+        "credit_id": "5bf0fa790e0a26265c0547d3",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 292250,
+        "known_for_department": "Acting",
+        "name": "S. J. Suryah",
+        "original_name": "S. J. Suryah",
+        "popularity": 2.0435,
+        "profile_path": "/7Q8510XwxPU1193cteaFQsiq2rv.jpg",
+        "credit_id": "5bf0fa7f0e0a262674050636",
+        "department": "Writing",
+        "job": "Story"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 292250,
+        "known_for_department": "Acting",
+        "name": "S. J. Suryah",
+        "original_name": "S. J. Suryah",
+        "popularity": 2.0435,
+        "profile_path": "/7Q8510XwxPU1193cteaFQsiq2rv.jpg",
+        "credit_id": "5bf0fa85c3a36818aa04f5e2",
+        "department": "Writing",
+        "job": "Dialogue"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1125101,
+        "known_for_department": "Writing",
+        "name": "Andrew Louis",
+        "original_name": "Andrew Louis",
+        "popularity": 0.414,
+        "profile_path": "/mC66SfVIxwIegmbqYk111rwGW3a.jpg",
+        "credit_id": "68d0ce764ff8731467cd7baa",
+        "department": "Directing",
+        "job": "Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1420094,
+        "known_for_department": "Writing",
+        "name": "Vairamuthu",
+        "original_name": "Vairamuthu",
+        "popularity": 0.3245,
+        "profile_path": "/lAQLpZL54CNs3RZMzExn5BDaquc.jpg",
+        "credit_id": "6a2277878a68bb6e0abc0f26",
+        "department": "Writing",
+        "job": "Lyricist"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2081010,
+        "known_for_department": "Sound",
+        "name": "Harini",
+        "original_name": "Harini",
+        "popularity": 0.3381,
+        "profile_path": "/x156VvgMO1opdDB24zDOC0XX8XR.jpg",
+        "credit_id": "6a227793729989629acf2ba6",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 292250,
+        "known_for_department": "Acting",
+        "name": "S. J. Suryah",
+        "original_name": "S. J. Suryah",
+        "popularity": 2.0435,
+        "profile_path": "/7Q8510XwxPU1193cteaFQsiq2rv.jpg",
+        "credit_id": "6a2277a09b95bb3c23ff14cb",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2351162,
+        "known_for_department": "Sound",
+        "name": "Sowmya Raoh",
+        "original_name": "Sowmya Raoh",
+        "popularity": 0.1102,
+        "profile_path": null,
+        "credit_id": "6a2277b0ae01624755cf2c79",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2102984,
+        "known_for_department": "Sound",
+        "name": "Devan Ekambaram",
+        "original_name": "Devan Ekambaram",
+        "popularity": 0.2613,
+        "profile_path": "/ekhjYZBSmxgfAJDupASQYNAwkGV.jpg",
+        "credit_id": "6a2277ce2d28b6f4a1202066",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1422792,
+        "known_for_department": "Sound",
+        "name": "Anuradha Sriram",
+        "original_name": "Anuradha Sriram",
+        "popularity": 0.255,
+        "profile_path": "/eTzC68JPJuT2pXcVSq7ciSHtBpI.jpg",
+        "credit_id": "6a2277da7a9d2ce851bc1021",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2060064,
+        "known_for_department": "Sound",
+        "name": "Hariharan",
+        "original_name": "Hariharan",
+        "popularity": 0.3958,
+        "profile_path": "/uuIitARpqW9tQyeN9YdS1SQ8cww.jpg",
+        "credit_id": "6a2277ea8a68bb6e0abc0f29",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1580121,
+        "known_for_department": "Sound",
+        "name": "Sadhana Sargam",
+        "original_name": "Sadhana Sargam",
+        "popularity": 0.3693,
+        "profile_path": "/mgYgQGNncdMwkkftUI1nSlNYCmd.jpg",
+        "credit_id": "6a22781ec931e91cefbc108d",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 85581,
+        "known_for_department": "Sound",
+        "name": "Shankar Mahadevan",
+        "original_name": "Shankar Mahadevan",
+        "popularity": 0.5481,
+        "profile_path": "/dUzAQPFi8t1EOA3XVM5d0ftJCjN.jpg",
+        "credit_id": "6a22782dd1e2da2e55bc0e46",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 6502,
+        "known_for_department": "Acting",
+        "name": "Vasundhara Das",
+        "original_name": "Vasundhara Das",
+        "popularity": 0.4414,
+        "profile_path": "/immSnAFWXRzYwTYHcQ9r2lZO2je.jpg",
+        "credit_id": "6a22783ccde3ff1d9d852f2c",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2228718,
+        "known_for_department": "Sound",
+        "name": "P. Unnikrishnan",
+        "original_name": "P. Unnikrishnan",
+        "popularity": 0.2188,
+        "profile_path": "/6jctu7SZFeIXhkgO1kwVPJxLoZV.jpg",
+        "credit_id": "6a22786bd1e2da2e55bc0e51",
+        "department": "Sound",
+        "job": "Playback Singer"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0361818",
+    "wikidata_id": "Q6447925",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "alternative_titles": {
+    "titles": []
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "College friends Jenny and Shiva part ways due to a misunderstanding. Although they are in love and realize they cannot live without each other, their egos prevent them from uniting.",
+          "runtime": 178,
+          "tagline": "",
+          "title": "Kushi"
+        }
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "IN",
+        "release_dates": [
+          {
+            "certification": "UA",
+            "descriptors": [],
+            "iso_639_1": "ta",
+            "note": "",
+            "release_date": "2000-05-19T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  }
+}

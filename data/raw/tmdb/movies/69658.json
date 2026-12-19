@@ -1,0 +1,327 @@
+{
+  "adult": false,
+  "backdrop_path": "/nwRQejHZXTo0SgKWxn4wXBTVolV.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "homepage": "",
+  "id": 69658,
+  "imdb_id": "tt0369036",
+  "origin_country": [
+    "IN"
+  ],
+  "original_language": "ta",
+  "original_title": "உதயா",
+  "overview": "Udhayakumar and Vasanthi are collegemates and they fall in love. But soon he comes to know that she is engaged to be married. After he moves to Chennai and finds a job as a reporter at a magazine. He tries to fight for social change. In the process , he unknowingly gets to know a group of unsavoury characters who promise to help him in his goals. They frame him up. One day Udhaya is arrested for a crime involving a terrorist plot which he is not responsible. The movie is about how Vasanthi fights to prove his innocence and to get him out from behind bars.",
+  "popularity": 0.7511,
+  "poster_path": "/rTCLFuy4XrKZbLnsUtCFWAUeI42.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "IN",
+      "name": "India"
+    }
+  ],
+  "release_date": "2004-03-28",
+  "revenue": 0,
+  "runtime": 160,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Tamil",
+      "iso_639_1": "ta",
+      "name": "தமிழ்"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Udhaya",
+  "video": false,
+  "vote_average": 5.4,
+  "vote_count": 6,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91547,
+        "known_for_department": "Acting",
+        "name": "Vijay",
+        "original_name": "விஜய்",
+        "popularity": 3.2271,
+        "profile_path": "/zbQ1sDRVRHkroWwvrnqYKMerl66.jpg",
+        "cast_id": 2,
+        "character": "Udhaya Kumar",
+        "credit_id": "52fe47d3c3a368484e0dbabf",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 141705,
+        "known_for_department": "Acting",
+        "name": "Simran",
+        "original_name": "சிம்ரன்",
+        "popularity": 1.7943,
+        "profile_path": "/ujgbn3yLtLLWuqLUvnt8fAhqSUM.jpg",
+        "cast_id": 1,
+        "character": "Vasanthi",
+        "credit_id": "52fe47d3c3a368484e0dbabb",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 130111,
+        "known_for_department": "Acting",
+        "name": "Nassar",
+        "original_name": "Nassar",
+        "popularity": 2.018,
+        "profile_path": "/p3I0tSQY3C5qZW3NzFfbpjKPNL6.jpg",
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "52fe47d3c3a368484e0dbac3",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 85523,
+        "known_for_department": "Acting",
+        "name": "Vivek",
+        "original_name": "Vivek",
+        "popularity": 1.9574,
+        "profile_path": "/bewezDUvFZ3I4vUsHUyTTZl9e2D.jpg",
+        "cast_id": 4,
+        "character": "Bashir",
+        "credit_id": "52fe47d3c3a368484e0dbac7",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 584241,
+        "known_for_department": "Acting",
+        "name": "Rajesh",
+        "original_name": "ராஜேஷ்",
+        "popularity": 1.2564,
+        "profile_path": "/pojZM4IDKCLlUGeTJ5z7Ld9QSxG.jpg",
+        "cast_id": 6,
+        "character": "Muthuswamypillai",
+        "credit_id": "5611bc1d9251417899002e22",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 584736,
+        "known_for_department": "Acting",
+        "name": "Pyramid Natarajan",
+        "original_name": "Pyramid Natarajan",
+        "popularity": 0.5805,
+        "profile_path": "/x3Clhb6vIePD0TmewLyl7cD8l6N.jpg",
+        "cast_id": 7,
+        "character": "Newspaper Editor",
+        "credit_id": "5611bc2a9251417899002e25",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 520089,
+        "known_for_department": "Acting",
+        "name": "Thalaivasal Vijay",
+        "original_name": "Thalaivasal Vijay",
+        "popularity": 0.6963,
+        "profile_path": "/2mlbBSwHF2nzlPpVnjXpTKLaoxQ.jpg",
+        "cast_id": 8,
+        "character": "",
+        "credit_id": "5611bc3bc3a3682206001150",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1059577,
+        "known_for_department": "Acting",
+        "name": "Krishna",
+        "original_name": "Krishna",
+        "popularity": 0.6592,
+        "profile_path": "/A0T5hCvIJRNnFXK0FlyOGp5gEUe.jpg",
+        "cast_id": 9,
+        "character": "Venkat",
+        "credit_id": "5611bc479251414feb00966d",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2850585,
+        "known_for_department": "Acting",
+        "name": "Kumar Natarajan",
+        "original_name": "Kumar Natarajan",
+        "popularity": 0.2535,
+        "profile_path": null,
+        "cast_id": 14,
+        "character": "Seshadri",
+        "credit_id": "621622a70b5fd6006911c2a9",
+        "order": 8
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 238028,
+        "known_for_department": "Acting",
+        "name": "N. Azhagamperumal",
+        "original_name": "N. Azhagamperumal",
+        "popularity": 0.5804,
+        "profile_path": "/4Zvtsaxz5ELZ30Zq1g1lBxUNtbt.jpg",
+        "credit_id": "5611bc6cc3a368681701317b",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 238028,
+        "known_for_department": "Acting",
+        "name": "N. Azhagamperumal",
+        "original_name": "N. Azhagamperumal",
+        "popularity": 0.5804,
+        "profile_path": "/4Zvtsaxz5ELZ30Zq1g1lBxUNtbt.jpg",
+        "credit_id": "5611bc62c3a3682206001155",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 520410,
+        "known_for_department": "Editing",
+        "name": "Raja Mohammad",
+        "original_name": "Raja Mohammad",
+        "popularity": 0.1608,
+        "profile_path": "/8QRj0XabKf8pfv0wogDVCtprC0E.jpg",
+        "credit_id": "5678172ec3a368167a009b26",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5288,
+        "known_for_department": "Sound",
+        "name": "A.R. Rahman",
+        "original_name": "A.R. Rahman",
+        "popularity": 1.3837,
+        "profile_path": "/3po8IwdtONY72BuXr7ZhZZ0ugxQ.jpg",
+        "credit_id": "6a528378803305ec511dba6d",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 584585,
+        "known_for_department": "Sound",
+        "name": "S. P. Balasubramaniam",
+        "original_name": "எஸ். பி. பாலசுப்பிரமணியம்",
+        "popularity": 0.7709,
+        "profile_path": "/vKcUYibvLFRPADiNwQtl27e1STy.jpg",
+        "credit_id": "6a528387bed352933fb7f05d",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1872424,
+        "known_for_department": "Sound",
+        "name": "S. Janaki",
+        "original_name": "S. Janaki",
+        "popularity": 0.2719,
+        "profile_path": "/pIWyqEG2FIEE8HG0chnUuSR3rCS.jpg",
+        "credit_id": "6a528390e20e62aed74e2bd6",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91629,
+        "known_for_department": "Production",
+        "name": "A. M. Rathnam",
+        "original_name": "A. M. Rathnam",
+        "popularity": 0.1807,
+        "profile_path": null,
+        "credit_id": "6a52839ebb7f523f41953d84",
+        "department": "Writing",
+        "job": "Lyricist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2271054,
+        "known_for_department": "Writing",
+        "name": "Pazhani Bharathi",
+        "original_name": "Pazhani Bharathi",
+        "popularity": 0.0855,
+        "profile_path": null,
+        "credit_id": "6a5283aca1c12b08f09d173c",
+        "department": "Writing",
+        "job": "Lyricist"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0369036",
+    "wikidata_id": "Q7877200",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "alternative_titles": {
+    "titles": []
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "Udhayakumar and Vasanthi are collegemates and they fall in love. But soon he comes to know that she is engaged to be married. After he moves to Chennai and finds a job as a reporter at a magazine. He tries to fight for social change. In the process , he unknowingly gets to know a group of unsavoury characters who promise to help him in his goals. They frame him up. One day Udhaya is arrested for a crime involving a terrorist plot which he is not responsible. The movie is about how Vasanthi fights to prove his innocence and to get him out from behind bars.",
+          "runtime": 160,
+          "tagline": "",
+          "title": "Udhaya"
+        }
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "IN",
+        "release_dates": [
+          {
+            "certification": "U",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2004-03-28T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  }
+}

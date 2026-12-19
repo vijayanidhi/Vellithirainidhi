@@ -1,0 +1,311 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 28,
+      "name": "Action"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "homepage": "",
+  "id": 78941,
+  "imdb_id": "tt0373427",
+  "origin_country": [
+    "IN"
+  ],
+  "original_language": "ta",
+  "original_title": "வெற்றி",
+  "overview": "Vijay loves challenges and goes to any limit to win them. But one such challenge lands him in prison on a murder charge, as he was used as a pawn to kill his professor.",
+  "popularity": 0.6017,
+  "poster_path": "/7Qu1lESIDL4Xfpm8vRVUEcRhz1m.jpg",
+  "production_companies": [
+    {
+      "id": 45182,
+      "logo_path": null,
+      "name": "P S V Pictures",
+      "origin_country": "IN"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "IN",
+      "name": "India"
+    }
+  ],
+  "release_date": "1984-02-17",
+  "revenue": 0,
+  "runtime": 135,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Tamil",
+      "iso_639_1": "ta",
+      "name": "தமிழ்"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Vetri",
+  "video": false,
+  "vote_average": 8.0,
+  "vote_count": 1,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237635,
+        "known_for_department": "Acting",
+        "name": "Vijayakanth",
+        "original_name": "விஜயகாந்த்",
+        "popularity": 2.0066,
+        "profile_path": "/p2W0wdiy7QyZ6mtFCVLIPUFCBfD.jpg",
+        "cast_id": 4,
+        "character": "",
+        "credit_id": "533072ccc3a3685fd3006f28",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 584475,
+        "known_for_department": "Acting",
+        "name": "Viji",
+        "original_name": "Viji",
+        "popularity": 0.3798,
+        "profile_path": "/xtoDwyeoqRptFLqVumLfGsIhWDN.jpg",
+        "cast_id": 5,
+        "character": "",
+        "credit_id": "533072cec3a3685fd3006f2a",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 545006,
+        "known_for_department": "Acting",
+        "name": "M. N. Nambiar",
+        "original_name": "M. N. Nambiar",
+        "popularity": 1.092,
+        "profile_path": "/neeF4jM09EaRB70PZJHDLogPEoN.jpg",
+        "cast_id": 6,
+        "character": "",
+        "credit_id": "533072cfc3a3685fe2006f58",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 584604,
+        "known_for_department": "Acting",
+        "name": "P. S. Veerappa",
+        "original_name": "P. S. Veerappa",
+        "popularity": 0.2413,
+        "profile_path": "/gOsjHbpk2xrHBmT4BWq9aRqwIlu.jpg",
+        "cast_id": 7,
+        "character": "",
+        "credit_id": "533072d1c3a3685fac006d68",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 581073,
+        "known_for_department": "Acting",
+        "name": "S. S. Chandran",
+        "original_name": "S. S. Chandran",
+        "popularity": 0.847,
+        "profile_path": "/53Hi0yYiD2keVPVwmCtyMcPfpAS.jpg",
+        "cast_id": 8,
+        "character": "",
+        "credit_id": "533072d3c3a3685fd3006f2c",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 584588,
+        "known_for_department": "Acting",
+        "name": "V. Gopalakrishnan",
+        "original_name": "V. Gopalakrishnan",
+        "popularity": 0.5828,
+        "profile_path": "/fcirkrE0OX9U3F7Y55oydVmdtPV.jpg",
+        "cast_id": 9,
+        "character": "",
+        "credit_id": "533072d4c3a3685fcb006d8e",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 585585,
+        "known_for_department": "Acting",
+        "name": "S. N. Vijayalakshmi",
+        "original_name": "S. N. Vijayalakshmi",
+        "popularity": 0.1114,
+        "profile_path": null,
+        "cast_id": 10,
+        "character": "",
+        "credit_id": "533072d6c3a3685fe2006f5a",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91547,
+        "known_for_department": "Acting",
+        "name": "Vijay",
+        "original_name": "விஜய்",
+        "popularity": 3.2271,
+        "profile_path": "/zbQ1sDRVRHkroWwvrnqYKMerl66.jpg",
+        "cast_id": 11,
+        "character": "Child Artist (Uncredited Role)",
+        "credit_id": "5bf2c1419251417c1d012b99",
+        "order": 7
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 584604,
+        "known_for_department": "Acting",
+        "name": "P. S. Veerappa",
+        "original_name": "P. S. Veerappa",
+        "popularity": 0.2413,
+        "profile_path": "/gOsjHbpk2xrHBmT4BWq9aRqwIlu.jpg",
+        "credit_id": "52fe49bac3a368484e13c19d",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 584319,
+        "known_for_department": "Sound",
+        "name": "Ganesh",
+        "original_name": "Ganesh",
+        "popularity": 0.4369,
+        "profile_path": "/1T0T1LscSuZp8k0EGPzvTWu7tl2.jpg",
+        "credit_id": "52fe49bac3a368484e13c191",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237631,
+        "known_for_department": "Directing",
+        "name": "S. A. Chandrasekhar",
+        "original_name": "S. A. Chandrasekhar",
+        "popularity": 1.1378,
+        "profile_path": "/eEdj8pVV4AVjTKpsv0FURc9txix.jpg",
+        "credit_id": "52fe49bac3a368484e13c197",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1106924,
+        "known_for_department": "Editing",
+        "name": "Gautham Raju",
+        "original_name": "Gautham Raju",
+        "popularity": 0.1933,
+        "profile_path": null,
+        "credit_id": "5fff036f67825900409b8efd",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1078850,
+        "known_for_department": "Sound",
+        "name": "Shankar",
+        "original_name": "Shankar",
+        "popularity": 0.4155,
+        "profile_path": "/4FOXoug8OeELGENA88JvuQ7J7WA.jpg",
+        "credit_id": "5fff02c4594c94003e8f9093",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1340030,
+        "known_for_department": "Camera",
+        "name": "M. Kesavan",
+        "original_name": "M. Kesavan",
+        "popularity": 0.1078,
+        "profile_path": null,
+        "credit_id": "5fff033b223e200040afc936",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237631,
+        "known_for_department": "Directing",
+        "name": "S. A. Chandrasekhar",
+        "original_name": "S. A. Chandrasekhar",
+        "popularity": 1.1378,
+        "profile_path": "/eEdj8pVV4AVjTKpsv0FURc9txix.jpg",
+        "credit_id": "5fff02f17d5db5003dc934bd",
+        "department": "Writing",
+        "job": "Screenplay"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0373427",
+    "wikidata_id": "Q7923767",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "alternative_titles": {
+    "titles": []
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "Vijay loves challenges and goes to any limit to win them. But one such challenge lands him in prison on a murder charge, as he was used as a pawn to kill his professor.",
+          "runtime": 135,
+          "tagline": "",
+          "title": "Vetri"
+        }
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "IN",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1984-02-17T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  }
+}

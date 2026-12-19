@@ -1,0 +1,1285 @@
+{
+  "adult": false,
+  "backdrop_path": "/yzoyr6nuB3ChA38MSHjYKlMpU6W.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 28,
+      "name": "Action"
+    },
+    {
+      "id": 80,
+      "name": "Crime"
+    },
+    {
+      "id": 53,
+      "name": "Thriller"
+    }
+  ],
+  "homepage": "",
+  "id": 370076,
+  "imdb_id": "tt5440700",
+  "origin_country": [
+    "IN"
+  ],
+  "original_language": "ta",
+  "original_title": "தெறி",
+  "overview": "When an honest cop, Vijay Kumar's family is ruthlessly slaughtered by a politician and his aides, he decides to change his identity and commits his life to bring his daughter up in a serene atmosphere. But some freak events end up compromising his identity and what he does to save his daughter and avenge the death of his family unfurls as Theri.",
+  "popularity": 1.3828,
+  "poster_path": "/f6BhexotEqO3GejXa3FopBNGL6M.jpg",
+  "production_companies": [
+    {
+      "id": 27430,
+      "logo_path": "/oKvkv0vBwF3U6FxJJV5CMQvPQOL.png",
+      "name": "V Creations",
+      "origin_country": "IN"
+    },
+    {
+      "id": 102740,
+      "logo_path": null,
+      "name": "Vijaya Films",
+      "origin_country": ""
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "IN",
+      "name": "India"
+    }
+  ],
+  "release_date": "2016-04-14",
+  "revenue": 69,
+  "runtime": 157,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Tamil",
+      "iso_639_1": "ta",
+      "name": "தமிழ்"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Theri",
+  "video": false,
+  "vote_average": 6.855,
+  "vote_count": 124,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91547,
+        "known_for_department": "Acting",
+        "name": "Vijay",
+        "original_name": "விஜய்",
+        "popularity": 3.2271,
+        "profile_path": "/zbQ1sDRVRHkroWwvrnqYKMerl66.jpg",
+        "cast_id": 0,
+        "character": "Vijay Kumar / Joseph Kuruvilla",
+        "credit_id": "5656ba3692514101910078ba",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 225312,
+        "known_for_department": "Acting",
+        "name": "Samantha Ruth Prabhu",
+        "original_name": "Samantha Ruth Prabhu",
+        "popularity": 1.8232,
+        "profile_path": "/2BR0O7JYwt3jQunWYTaynrQ6rou.jpg",
+        "cast_id": 1,
+        "character": "Mithra",
+        "credit_id": "5656ba54c3a368196e0084f6",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 130110,
+        "known_for_department": "Acting",
+        "name": "Amy Jackson",
+        "original_name": "ஏமி சாக்சன்",
+        "popularity": 1.6835,
+        "profile_path": "/qMWitVFeHAfDTZWcChsWFtBdYap.jpg",
+        "cast_id": 2,
+        "character": "Annie",
+        "credit_id": "5656ba6c92514101880076ec",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 85722,
+        "known_for_department": "Acting",
+        "name": "Prabhu",
+        "original_name": "பிரபு",
+        "popularity": 2.0296,
+        "profile_path": "/1ZG65sdJaLrHjTAme5ETZMyqgnM.jpg",
+        "cast_id": 3,
+        "character": "Commissioner",
+        "credit_id": "5656ba9292514101910078cd",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 562177,
+        "known_for_department": "Acting",
+        "name": "Radhika Sarathkumar",
+        "original_name": "Radhika Sarathkumar",
+        "popularity": 1.6046,
+        "profile_path": "/kEKzT8HAJw8lfFUtWWd0SoQ9kC9.jpg",
+        "cast_id": 4,
+        "character": "Pappu",
+        "credit_id": "5656ba9f92514101880076f7",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1606263,
+        "known_for_department": "Acting",
+        "name": "Nainika",
+        "original_name": "Nainika",
+        "popularity": 0.2694,
+        "profile_path": "/mBOXEsHvqbPouZgmkVfms0Jwf1v.jpg",
+        "cast_id": 21,
+        "character": "Nivi",
+        "credit_id": "57112109925141322d00380f",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1064131,
+        "known_for_department": "Acting",
+        "name": "Rajendran",
+        "original_name": "Rajendran",
+        "popularity": 0.7943,
+        "profile_path": "/jgIYDgHQVg1ZPbpK1P2r51W3G7M.jpg",
+        "cast_id": 6,
+        "character": "Rajendar",
+        "credit_id": "5656bb0d92514109e80028dd",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1688050,
+        "known_for_department": "Crew",
+        "name": "Stun Siva",
+        "original_name": "Stun Siva",
+        "popularity": 0.6212,
+        "profile_path": "/rTBzBagl6uD6YooliwpL5MU2kyB.jpg",
+        "cast_id": 52,
+        "character": "Karikalan",
+        "credit_id": "6021e8680e597b003da53c3f",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1306567,
+        "known_for_department": "Acting",
+        "name": "Kaali Venkat",
+        "original_name": "Kaali Venkat",
+        "popularity": 0.6606,
+        "profile_path": "/5TPRkYe5sQ2vx8UG4K2U4vm2UIm.jpg",
+        "cast_id": 12,
+        "character": "Ganesh",
+        "credit_id": "5656bbbe925141018f007ce5",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 238028,
+        "known_for_department": "Acting",
+        "name": "N. Azhagamperumal",
+        "original_name": "N. Azhagamperumal",
+        "popularity": 0.5804,
+        "profile_path": "/4Zvtsaxz5ELZ30Zq1g1lBxUNtbt.jpg",
+        "cast_id": 7,
+        "character": "Rathnam",
+        "credit_id": "5656bb21c3a36819960086a1",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 478543,
+        "known_for_department": "Acting",
+        "name": "Manobala",
+        "original_name": "Manobala",
+        "popularity": 0.9381,
+        "profile_path": "/4t48EbCeJ2urMGv7LsTfcEA68A7.jpg",
+        "cast_id": 74,
+        "character": "School Principal",
+        "credit_id": "69bd8640b2effd49c245f5c2",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 585321,
+        "known_for_department": "Writing",
+        "name": "J. Mahendran",
+        "original_name": "J. Mahendran",
+        "popularity": 0.5128,
+        "profile_path": "/vm5CMXa81rxsyCPmYiAulRoWv51.jpg",
+        "cast_id": 22,
+        "character": "Minister Vanamamalai",
+        "credit_id": "57112185c3a3684ff1005804",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 454163,
+        "known_for_department": "Acting",
+        "name": "Sunaina",
+        "original_name": "Sunaina",
+        "popularity": 0.5572,
+        "profile_path": "/9wGhgSm8bywiBVz80lXfkLS5q81.jpg",
+        "cast_id": 20,
+        "character": "Prospective Bride",
+        "credit_id": "5700c0bcc3a3686e9e004842",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6084951,
+        "known_for_department": "Acting",
+        "name": "Dhivya Sasha",
+        "original_name": "Dhivya Sasha",
+        "popularity": 0.0093,
+        "profile_path": null,
+        "cast_id": 73,
+        "character": "Teenage Nivi",
+        "credit_id": "69bd85c30cdaeba67d6e588d",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1306596,
+        "known_for_department": "Acting",
+        "name": "Swaminathan",
+        "original_name": "Swaminathan",
+        "popularity": 0.6712,
+        "profile_path": "/A6kmhGfvJN99cnnYfcqCBwQ1TSu.jpg",
+        "cast_id": 11,
+        "character": "Prospective Bride's Father",
+        "credit_id": "5656bba9c3a368196e008545",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1399178,
+        "known_for_department": "Acting",
+        "name": "Kalyani Natarajan",
+        "original_name": "Kalyani Natarajan",
+        "popularity": 0.8276,
+        "profile_path": "/jZ8G3QbmUoBonqkpaEXdtt4vzZX.jpg",
+        "cast_id": 8,
+        "character": "Doctor",
+        "credit_id": "5656bb3ac3a368198d008759",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2727654,
+        "known_for_department": "Acting",
+        "name": "R. S. G. Chelladurai",
+        "original_name": "R. S. G. Chelladurai",
+        "popularity": 0.3222,
+        "profile_path": "/rNviOLCfbKtAFbduWOQheLGOFj0.jpg",
+        "cast_id": 51,
+        "character": "Raji's Father",
+        "credit_id": "6002d49e1c635b004ff0ca9e",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1489947,
+        "known_for_department": "Acting",
+        "name": "Boxer Dheena",
+        "original_name": "Boxer Dheena",
+        "popularity": 0.5757,
+        "profile_path": "/dlGNV1eKIwvUvlo8FUVkJ8kkQbz.jpg",
+        "cast_id": 41,
+        "character": "Pulippu",
+        "credit_id": "5a01164d92514156e600b3c8",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1409178,
+        "known_for_department": "Acting",
+        "name": "Liubomir Simeonov",
+        "original_name": "Liubomir Simeonov",
+        "popularity": 0.1675,
+        "profile_path": null,
+        "cast_id": 75,
+        "character": "Vanamaamalai's Henchman",
+        "credit_id": "69bd870bccdadce55a8c223e",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1413822,
+        "known_for_department": "Acting",
+        "name": "Arjai",
+        "original_name": "Arjai",
+        "popularity": 0.414,
+        "profile_path": "/ablBSYFJBGSnylbHHtYJ8ZCPQSf.jpg",
+        "cast_id": 77,
+        "character": "Chetan's Henchman",
+        "credit_id": "69bd8de55fc05d8da48330fb",
+        "order": 19
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2660840,
+        "known_for_department": "Acting",
+        "name": "Shreekumar",
+        "original_name": "Shreekumar",
+        "popularity": 0.3861,
+        "profile_path": "/rgpQi9g4h4EzQQv7fXKhnEGWLq5.jpg",
+        "cast_id": 78,
+        "character": "Assistant Commissioner",
+        "credit_id": "69bd8e4a88fb81b3390b6cb8",
+        "order": 20
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2850585,
+        "known_for_department": "Acting",
+        "name": "Kumar Natarajan",
+        "original_name": "Kumar Natarajan",
+        "popularity": 0.2535,
+        "profile_path": null,
+        "cast_id": 70,
+        "character": "Mithra's Father",
+        "credit_id": "621622e80bb0760043043bfe",
+        "order": 21
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 6085009,
+        "known_for_department": "Acting",
+        "name": "Niharika Harshu",
+        "original_name": "Niharika Harshu",
+        "popularity": 0.0892,
+        "profile_path": "/57L8lzHWrEYeIAnmWi0GrY72svk.jpg",
+        "cast_id": 79,
+        "character": "Mithra's Aunt",
+        "credit_id": "69bd8eee2cbb732e74833125",
+        "order": 22
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 930300,
+        "known_for_department": "Acting",
+        "name": "Palak Jain",
+        "original_name": "Palak Jain",
+        "popularity": 0.2743,
+        "profile_path": "/xfJH1zf9kOkMTzZjnF952ceXuun.jpg",
+        "cast_id": 80,
+        "character": "",
+        "credit_id": "69bd8f06b45d630a493e1554",
+        "order": 23
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1039037,
+        "known_for_department": "Acting",
+        "name": "Sugunthan",
+        "original_name": "Sugunthan",
+        "popularity": 0.1208,
+        "profile_path": null,
+        "cast_id": 42,
+        "character": "Issac",
+        "credit_id": "5a01166f925141571800b217",
+        "order": 24
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1717670,
+        "known_for_department": "Acting",
+        "name": "Aathma Patrick",
+        "original_name": "Aathma Patrick",
+        "popularity": 0.2988,
+        "profile_path": "/tdoWAFJZFttcqRv5ko9q3yG1lTP.jpg",
+        "cast_id": 40,
+        "character": "Vanamaamalai's Henchman",
+        "credit_id": "5a01161192514156e600b37e",
+        "order": 25
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 122968,
+        "known_for_department": "Acting",
+        "name": "Soundara Raja",
+        "original_name": "Soundara Raja",
+        "popularity": 0.51,
+        "profile_path": "/jJz2TfCRLkJVnqfuQ9L9pGpHBOf.jpg",
+        "cast_id": 25,
+        "character": "Karthik",
+        "credit_id": "57a71d88925141783c003aef",
+        "order": 26
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2025608,
+        "known_for_department": "Acting",
+        "name": "Pei Krishnan",
+        "original_name": "Pei Krishnan",
+        "popularity": 0.268,
+        "profile_path": "/3ChI36mQl9M7yFtUn4Z8NCsiz7J.jpg",
+        "cast_id": 81,
+        "character": "",
+        "credit_id": "69bd8fd7abde15486e84f7b1",
+        "order": 27
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1778846,
+        "known_for_department": "Acting",
+        "name": "Raveena Ravi",
+        "original_name": "Raveena Ravi",
+        "popularity": 0.5665,
+        "profile_path": "/xFBHKFjcMp1ujk5UJeiuhf2vGwO.jpg",
+        "cast_id": 68,
+        "character": "Annie (voice)",
+        "credit_id": "605edd85988afd003c4e198e",
+        "order": 28
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2079067,
+        "known_for_department": "Sound",
+        "name": "Saindhavi",
+        "original_name": "சைந்தவி",
+        "popularity": 0.4992,
+        "profile_path": "/t6rnSypeK4GMXxMqY6wDnVgWLmn.jpg",
+        "cast_id": 83,
+        "character": "Sunaina (voice)",
+        "credit_id": "69bd94dea77576fa0284f782",
+        "order": 29
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1501336,
+        "known_for_department": "Acting",
+        "name": "Ayraa",
+        "original_name": "Ayraa",
+        "popularity": 0.5609,
+        "profile_path": "/9T4GGVoUk1nY3vo9rODUwOKGwsb.jpg",
+        "cast_id": 48,
+        "character": "Pallavi (uncredited)",
+        "credit_id": "5d384837b04605000f8dd7c5",
+        "order": 30
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1666865,
+        "known_for_department": "Art",
+        "name": "T. Muthuraj",
+        "original_name": "T. Muthuraj",
+        "popularity": 0.2233,
+        "profile_path": "/86jGL7jOgLuVf8pUxHtX1sZ2KKZ.jpg",
+        "cast_id": 76,
+        "character": "Chetan (uncredited)",
+        "credit_id": "69bd8dcd78e1e5e8ea0b6ca9",
+        "order": 31
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1837897,
+        "known_for_department": "Acting",
+        "name": "Bineesh Bastin",
+        "original_name": "Bineesh Bastin",
+        "popularity": 0.3076,
+        "profile_path": "/x5UWLK94LzR2S7McmAnGHzNq7O3.jpg",
+        "cast_id": 37,
+        "character": "Chetan's Henchman (uncredited)",
+        "credit_id": "598b30d7c3a3681f6e035833",
+        "order": 32
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2022636,
+        "known_for_department": "Acting",
+        "name": "Amritha Aiyer",
+        "original_name": "Amritha Aiyer",
+        "popularity": 0.7295,
+        "profile_path": "/sjhXrtTkB9Nh8qyjrH4UwBEL4K7.jpg",
+        "cast_id": 82,
+        "character": "Mithra's Friend (uncredited)",
+        "credit_id": "69bd921a7c37c04dd03550a4",
+        "order": 33
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1811528,
+        "known_for_department": "Writing",
+        "name": "Ramana Girivasan",
+        "original_name": "Ramana Girivasan",
+        "popularity": 0.4123,
+        "profile_path": null,
+        "credit_id": "605cef6c8c3159002943b133",
+        "department": "Writing",
+        "job": "Dialogue"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2060064,
+        "known_for_department": "Sound",
+        "name": "Hariharan",
+        "original_name": "Hariharan",
+        "popularity": 0.3958,
+        "profile_path": "/uuIitARpqW9tQyeN9YdS1SQ8cww.jpg",
+        "credit_id": "605cf09f8c3159003e4128a4",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2314695,
+        "known_for_department": "Writing",
+        "name": "Rokesh",
+        "original_name": "Rokesh",
+        "popularity": 0.1138,
+        "profile_path": null,
+        "credit_id": "605cf01d8c3159007595f940",
+        "department": "Writing",
+        "job": "Lyricist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 141075,
+        "known_for_department": "Sound",
+        "name": "Deva",
+        "original_name": "Deva",
+        "popularity": 0.6565,
+        "profile_path": "/nmqZFoKHq52PpAgkd1wdjO11ne.jpg",
+        "credit_id": "605cf07814956500526dea08",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2981293,
+        "known_for_department": "Writing",
+        "name": "Kabilan",
+        "original_name": "Kabilan",
+        "popularity": 0.3203,
+        "profile_path": "/8llHDpxKEaltSW7yrabcLj6xRxm.jpg",
+        "credit_id": "605ceeeaf3e0df003db5ab4b",
+        "department": "Writing",
+        "job": "Lyricist"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1880841,
+        "known_for_department": "Sound",
+        "name": "Vaikom Vijayalakshmi",
+        "original_name": "Vaikom Vijayalakshmi",
+        "popularity": 0.2483,
+        "profile_path": "/yhTwr30NCgO9QhaulLwhJrMB3Fv.jpg",
+        "credit_id": "605cf0b0bfeb8b005400bb34",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1209903,
+        "known_for_department": "Directing",
+        "name": "Atlee",
+        "original_name": "Atlee",
+        "popularity": 0.8822,
+        "profile_path": "/rySt5J2RBOqQutRFXc2kmqQ1i0K.jpg",
+        "credit_id": "605cefc95ed8e9003cd1b92c",
+        "department": "Writing",
+        "job": "Dialogue"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3025051,
+        "known_for_department": "Sound",
+        "name": "Uthara Unnikrishnan",
+        "original_name": "Uthara Unnikrishnan",
+        "popularity": 0.1003,
+        "profile_path": null,
+        "credit_id": "605cf115bfeb8b003d99a0de",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91547,
+        "known_for_department": "Acting",
+        "name": "Vijay",
+        "original_name": "விஜய்",
+        "popularity": 3.2271,
+        "profile_path": "/zbQ1sDRVRHkroWwvrnqYKMerl66.jpg",
+        "credit_id": "605cf1a7b84f94003d0f73ed",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 585544,
+        "known_for_department": "Directing",
+        "name": "T. Rajendar",
+        "original_name": "T. Rajendar",
+        "popularity": 0.9564,
+        "profile_path": "/5oXNhP5cK2yEncMrOTzQut3pRtt.jpg",
+        "credit_id": "605cf1fabfeb8b005400bd00",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 584950,
+        "known_for_department": "Sound",
+        "name": "G. V. Prakash Kumar",
+        "original_name": "G. V. Prakash Kumar",
+        "popularity": 0.9638,
+        "profile_path": "/ArX3l6CdNo0sGI8b6PFYveR9Azm.jpg",
+        "credit_id": "605cf0d4cf1afd003fd42272",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2231128,
+        "known_for_department": "Sound",
+        "name": "Bombay Jayashri",
+        "original_name": "Bombay Jayashri",
+        "popularity": 0.2537,
+        "profile_path": "/4ZyrQ6KCVhRXVy4gZpqIAqDEgdy.jpg",
+        "credit_id": "605cf1e823be4600748bc391",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2306121,
+        "known_for_department": "Sound",
+        "name": "Neeti Mohan",
+        "original_name": "Neeti Mohan",
+        "popularity": 0.4545,
+        "profile_path": "/mfrrDiy6lRoNGBz6i8bdJ6l6VXu.jpg",
+        "credit_id": "605cf1b9eea34d006ac2493e",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2315645,
+        "known_for_department": "Sound",
+        "name": "Sonu Kakkar",
+        "original_name": "Sonu Kakkar",
+        "popularity": 0.2798,
+        "profile_path": "/cQD2NMXvVtirijtRn6e3YueLy3d.jpg",
+        "credit_id": "605cf214924ce6006c7a1ade",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1209903,
+        "known_for_department": "Directing",
+        "name": "Atlee",
+        "original_name": "Atlee",
+        "popularity": 0.8822,
+        "profile_path": "/rySt5J2RBOqQutRFXc2kmqQ1i0K.jpg",
+        "credit_id": "5656bbf8c3a36819960086cc",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1209905,
+        "known_for_department": "Editing",
+        "name": "Antony L. Ruben",
+        "original_name": "Antony L. Ruben",
+        "popularity": 0.2833,
+        "profile_path": "/wiGD0WjOhkzqoeSaPxdgni15D5V.jpg",
+        "credit_id": "566cd7b792514173ff00e0cf",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1209904,
+        "known_for_department": "Camera",
+        "name": "George C. Williams",
+        "original_name": "George C. Williams",
+        "popularity": 0.047,
+        "profile_path": null,
+        "credit_id": "578257249251417cba0038ca",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1648170,
+        "known_for_department": "Camera",
+        "name": "D Maneksha",
+        "original_name": "D Maneksha",
+        "popularity": 0.075,
+        "profile_path": null,
+        "credit_id": "578257a19251411bbf000c96",
+        "department": "Camera",
+        "job": "Still Photographer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1643573,
+        "known_for_department": "Sound",
+        "name": "Udhaya Kumar",
+        "original_name": "Udhaya Kumar",
+        "popularity": 0.0431,
+        "profile_path": null,
+        "credit_id": "57c6c18992514138af00018c",
+        "department": "Sound",
+        "job": "Sound Designer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1671023,
+        "known_for_department": "Crew",
+        "name": "M. Sherif",
+        "original_name": "M. Sherif",
+        "popularity": 0.1362,
+        "profile_path": null,
+        "credit_id": "57c6c1ac92514138d500600b",
+        "department": "Crew",
+        "job": "Choreographer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1646144,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Sathya N J",
+        "original_name": "Sathya N J",
+        "popularity": 0.0938,
+        "profile_path": null,
+        "credit_id": "57c6c1d5925141373d0001cf",
+        "department": "Costume & Make-Up",
+        "job": "Costume Design"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1667230,
+        "known_for_department": "Sound",
+        "name": "Tapas Nayak",
+        "original_name": "Tapas Nayak",
+        "popularity": 0.3923,
+        "profile_path": "/loU9EPzLYirkSP7LlluSjobU8ub.jpg",
+        "credit_id": "57c6c177925141373d000196",
+        "department": "Sound",
+        "job": "Sound Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 584950,
+        "known_for_department": "Sound",
+        "name": "G. V. Prakash Kumar",
+        "original_name": "G. V. Prakash Kumar",
+        "popularity": 0.9638,
+        "profile_path": "/ArX3l6CdNo0sGI8b6PFYveR9Azm.jpg",
+        "credit_id": "57c6c157c3a3680b6000016a",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1666865,
+        "known_for_department": "Art",
+        "name": "T. Muthuraj",
+        "original_name": "T. Muthuraj",
+        "popularity": 0.2233,
+        "profile_path": "/86jGL7jOgLuVf8pUxHtX1sZ2KKZ.jpg",
+        "credit_id": "57c6c1969251417387001fe8",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1587628,
+        "known_for_department": "Crew",
+        "name": "Shobi Paulraj",
+        "original_name": "Shobi Paulraj",
+        "popularity": 0.1692,
+        "profile_path": null,
+        "credit_id": "57c6c1b692514138d2006007",
+        "department": "Crew",
+        "job": "Choreographer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1672612,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Deepali Noor",
+        "original_name": "Deepali Noor",
+        "popularity": 0.1545,
+        "profile_path": null,
+        "credit_id": "57c6c1c0c3a3680b190001d2",
+        "department": "Costume & Make-Up",
+        "job": "Costume Design"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1007462,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Komal Shahani",
+        "original_name": "Komal Shahani",
+        "popularity": 0.0401,
+        "profile_path": null,
+        "credit_id": "57c6c1cb9251417387002008",
+        "department": "Costume & Make-Up",
+        "job": "Costume Design"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1337026,
+        "known_for_department": "Crew",
+        "name": "Dhilip Subbarayan",
+        "original_name": "Dhilip Subbarayan",
+        "popularity": 0.3161,
+        "profile_path": "/e3d1D4gaGAiopxtIRzktQhEUkik.jpg",
+        "credit_id": "57c6c1f2c3a3680b290001fd",
+        "department": "Crew",
+        "job": "Stunts Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 112345,
+        "known_for_department": "Crew",
+        "name": "Kaloian Vodenicharov",
+        "original_name": "Kaloian Vodenicharov",
+        "popularity": 0.3369,
+        "profile_path": null,
+        "credit_id": "58c2a68592514104e400fff9",
+        "department": "Crew",
+        "job": "Stunt Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1873179,
+        "known_for_department": "Directing",
+        "name": "T K Madhan Prasad",
+        "original_name": "T K Madhan Prasad",
+        "popularity": 0.0798,
+        "profile_path": null,
+        "credit_id": "59999a57c3a3680f4e01ead8",
+        "department": "Directing",
+        "job": "Co-Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1886200,
+        "known_for_department": "Production",
+        "name": "D Paranthaman",
+        "original_name": "D Paranthaman",
+        "popularity": 0.0364,
+        "profile_path": null,
+        "credit_id": "59b6ace69251417d170177c3",
+        "department": "Production",
+        "job": "Co-Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237694,
+        "known_for_department": "Production",
+        "name": "S. Thanu",
+        "original_name": "S. Thanu",
+        "popularity": 0.3353,
+        "profile_path": "/2x1P2TzzXBoZqQ3xGgLyjPZzcCd.jpg",
+        "credit_id": "5ab43a250e0a265f21012ffe",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1668706,
+        "known_for_department": "Acting",
+        "name": "Arunraja Kamaraj",
+        "original_name": "Arunraja Kamaraj",
+        "popularity": 0.7619,
+        "profile_path": "/Ae39zpi7Y77K0EaLwxFWZrMB7Eo.jpg",
+        "credit_id": "5b3ee3a90e0a2626e7003f73",
+        "department": "Writing",
+        "job": "Lyricist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1668706,
+        "known_for_department": "Acting",
+        "name": "Arunraja Kamaraj",
+        "original_name": "Arunraja Kamaraj",
+        "popularity": 0.7619,
+        "profile_path": "/Ae39zpi7Y77K0EaLwxFWZrMB7Eo.jpg",
+        "credit_id": "5b3f14a09251412919004bd8",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2079067,
+        "known_for_department": "Sound",
+        "name": "Saindhavi",
+        "original_name": "சைந்தவி",
+        "popularity": 0.4992,
+        "profile_path": "/t6rnSypeK4GMXxMqY6wDnVgWLmn.jpg",
+        "credit_id": "5b3fc7ec925141291900a528",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1301701,
+        "known_for_department": "Writing",
+        "name": "Pa. Vijay",
+        "original_name": "Pa. Vijay",
+        "popularity": 0.5314,
+        "profile_path": "/kNpC4qMfZrERPi8vvnIHK7cJM0f.jpg",
+        "credit_id": "5b8256f3c3a368655301ffd5",
+        "department": "Writing",
+        "job": "Lyricist"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1640322,
+        "known_for_department": "Crew",
+        "name": "Brinda Gopal",
+        "original_name": "Brinda",
+        "popularity": 0.2963,
+        "profile_path": "/fcC4NTNqQZaJtVuFHM9oRUDr97Y.jpg",
+        "credit_id": "5de8bd327646fd00119a691d",
+        "department": "Crew",
+        "job": "Choreographer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1729413,
+        "known_for_department": "Writing",
+        "name": "Na. Muthukumar",
+        "original_name": "நா. முத்துக்குமார்",
+        "popularity": 0.8891,
+        "profile_path": "/4jvZoNdFkce2UjbnqGm1idjBWx2.jpg",
+        "credit_id": "602822e3c7176d003fd43bb6",
+        "department": "Writing",
+        "job": "Lyricist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1209903,
+        "known_for_department": "Directing",
+        "name": "Atlee",
+        "original_name": "Atlee",
+        "popularity": 0.8822,
+        "profile_path": "/rySt5J2RBOqQutRFXc2kmqQ1i0K.jpg",
+        "credit_id": "6879d061317a5cfe9cf75b61",
+        "department": "Directing",
+        "job": "Director"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt5440700",
+    "wikidata_id": "Q20814887",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "IN",
+        "title": "Police odu",
+        "type": "Telugu Dubbed"
+      },
+      {
+        "iso_3166_1": "IN",
+        "title": "Policeodu",
+        "type": "Telugu dubbed"
+      },
+      {
+        "iso_3166_1": "IN",
+        "title": "Theri",
+        "type": "Hindi Dubbed"
+      },
+      {
+        "iso_3166_1": "VN",
+        "title": "Bóng Ma Vijay",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "FR",
+        "title": "Theri - L'étincelle",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "CN",
+        "title": "幽灵火花",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "IN",
+        "title": "Killadi ka Khel",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "RU",
+        "title": "Затаённое пламя",
+        "type": ""
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "IN",
+        "iso_639_1": "ta",
+        "name": "தமிழ்",
+        "english_name": "Tamil",
+        "data": {
+          "homepage": "",
+          "overview": "விஜய் -  அட்லீ கூட்டணியில் உருவாகும் படம் தெறி. சமந்தா, ஏமி ஜாக்சன், பிரபு, இயக்குநர் மகேந்திரன், ராதிகா போன்றோர் நடிக்கும் இந்தப் படத்துக்கு ஜி.வி. பிரகாஷ் இசையமைக்கிறார்.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "தெறி"
+        }
+      },
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "When an honest cop, Vijay Kumar's family is ruthlessly slaughtered by a politician and his aides, he decides to change his identity and commits his life to bring his daughter up in a serene atmosphere. But some freak events end up compromising his identity and what he does to save his daughter and avenge the death of his family unfurls as Theri.",
+          "runtime": 157,
+          "tagline": "",
+          "title": "Theri"
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Lorsque la vie de sa fille est mise en danger par un gang local, Joseph Kuruvilla est déterminé à faire tout ce qu'il faut pour les arrêter. Cependant, son passé dangereux refait alors lentement surface.",
+          "runtime": 155,
+          "tagline": "",
+          "title": "Theri – L’étincelle"
+        }
+      },
+      {
+        "iso_3166_1": "HU",
+        "iso_639_1": "hu",
+        "name": "magyar",
+        "english_name": "Hungarian",
+        "data": {
+          "homepage": "",
+          "overview": "Amikor a lánya életét veszélyezteti egy helyi banda, Joseph Kuruvilla (Vijay) mindent megtesz, hogy megállítsa őket. Ugyanakkor saját veszélyes múltja is felszínre tör.",
+          "runtime": 151,
+          "tagline": "",
+          "title": "Theri"
+        }
+      },
+      {
+        "iso_3166_1": "TR",
+        "iso_639_1": "tr",
+        "name": "Türkçe",
+        "english_name": "Turkish",
+        "data": {
+          "homepage": "",
+          "overview": "Vijay Kumar dürüst bir baş komiser yardımcısıdır ve polisliği de eşini de çok sevmektedir fakat hayatında ikisinden birinin olması, diğerinin varlığını zorlaştırmaktadır. İşinden dolayı sık sık tehlikeli adamlarla burun buruna gelen Vijay Kumar'ın yakından tanıklık ettiği bir tecavüz-cinayet olayında kanunlarla vicdanı arasında yapacağı seçim hayatını tamamen değiştirecektir.",
+          "runtime": 0,
+          "tagline": "Kurtarıcı",
+          "title": "Theri"
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "当一位正直的警察维贾伊·库马尔的家人被一位政客及其手下残忍屠杀后，他决定改变身份，将一生奉献给抚养女儿，并让她生活在宁静的环境中。但一些突如其来的事件最终暴露了他的身份，他为救女儿并为家人的死复仇的故事在《幽灵火花》中展开。",
+          "runtime": 157,
+          "tagline": "",
+          "title": "幽灵火花"
+        }
+      },
+      {
+        "iso_3166_1": "BG",
+        "iso_639_1": "bg",
+        "name": "Български",
+        "english_name": "Bulgarian",
+        "data": {
+          "homepage": "",
+          "overview": "Убиха майка му...\r Застреляха жена му...\r Пуснаха водата във ваната, в която къпеха малкото му бебе...\r Оставиха му, едното нищо!\r Елитният полицай Виджай Кумар не само е неподкупен, но и най-върлият защитник на онеправданите. Виновника за неговата трагедия се знае, но самия виновник не знае, какво се задава на политическия му блестящ небосклон!",
+          "runtime": 150,
+          "tagline": "",
+          "title": "Искрата"
+        }
+      },
+      {
+        "iso_3166_1": "PT",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Quando a família de Vijay Kumar, um polícia honesto, é impiedosamente chacinada por um político e os seus ajudantes, ele decide mudar de identidade e dedica a sua vida a criar a filha num ambiente sereno. Mas alguns acontecimentos estranhos acabam por comprometer a sua identidade e o que ele faz para salvar a sua filha e vingar a morte da sua família desenrola-se em Theri.",
+          "runtime": 150,
+          "tagline": "",
+          "title": "Theri"
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "當一位正直的警察維賈伊·庫馬爾的家人被一位政客及其手下殘忍屠殺後，他決定改變身份，將一生奉獻給撫養女兒，並讓她生活在寧靜的環境中。但一些突如其來的事件最終曝露了他的身份，他為救女兒並為家人的死復仇的故事在《幽靈火花》中展開。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "幽靈火花"
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "homepage": "",
+          "overview": "В керальском селе живёт простой булочник Джозеф вместе с пятилетней дочкой Ниви и помощником Раджендраном. Отец и дочка души друг в друге не чают, им хорошо в своём уютном мирке, куда они никого не пускают. Но однажды стычка с местными хулиганами оборачивается для них неприятностями. Ниточки этой стычки тянутся в прошлое, где у Джозефа всё было другим — имя, работа, семья. Из прошлого в настоящее врывается и враг Джозефа, который по-прежнему жаждет мщения. Герой понимает, что прятаться бессмысленно, и единственный шанс спасти себя и дочь — самому нанести удар.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Искра"
+        }
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "FR",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "fr",
+            "note": "",
+            "release_date": "2016-04-14T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "GB",
+        "release_dates": [
+          {
+            "certification": "12A",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IN",
+        "release_dates": [
+          {
+            "certification": "U",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-14T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  }
+}

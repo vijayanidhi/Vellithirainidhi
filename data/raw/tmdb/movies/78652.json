@@ -1,0 +1,205 @@
+{
+  "adult": false,
+  "backdrop_path": "/yZn3N79O1sBELwaRcDiMQdAMjRX.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 28,
+      "name": "Action"
+    },
+    {
+      "id": 10749,
+      "name": "Romance"
+    }
+  ],
+  "homepage": "",
+  "id": 78652,
+  "imdb_id": "tt6823268",
+  "origin_country": [
+    "IN"
+  ],
+  "original_language": "ta",
+  "original_title": "Vasantha Vaasal",
+  "overview": "Vasantha Vaasal starring by vijay and Swathi. Vijay comes to the city with an ambition to star in the movies. He is totally mad about cinema. He lives as a tenant in Swathi's house. He tries acting out film scenes and speaking film dialogues in a loud fashion thus disturbing her studies.So both of them get off on the wrong foot. But finally they fall in love with each other. Mansur Ali Khan is her maternal uncle who also wants to marry Swathi. So the villain starts disturb the lovers. But the hero fight for his love and finally wins his lady love's hand.",
+  "popularity": 0.6684,
+  "poster_path": "/3zjbwUQxBgVE1vf197uyUCDgBP9.jpg",
+  "production_companies": [],
+  "production_countries": [],
+  "release_date": "1996-03-21",
+  "revenue": 0,
+  "runtime": 0,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Tamil",
+      "iso_639_1": "ta",
+      "name": "தமிழ்"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Vasantha Vaasal",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91547,
+        "known_for_department": "Acting",
+        "name": "Vijay",
+        "original_name": "விஜய்",
+        "popularity": 3.2271,
+        "profile_path": "/zbQ1sDRVRHkroWwvrnqYKMerl66.jpg",
+        "cast_id": 1002,
+        "character": "",
+        "credit_id": "52fe49acc3a368484e137f69",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 452595,
+        "known_for_department": "Acting",
+        "name": "Swathi",
+        "original_name": "Swathi",
+        "popularity": 0.4709,
+        "profile_path": "/gJMbTD4oIm9xhgILC2FjLDo4Abm.jpg",
+        "cast_id": 1003,
+        "character": "",
+        "credit_id": "52fe49acc3a368484e137f6d",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237628,
+        "known_for_department": "Acting",
+        "name": "Mansoor Ali Khan",
+        "original_name": "Mansoor Ali Khan",
+        "popularity": 0.6837,
+        "profile_path": "/bXNi9n6Y4dz85xdLnjxquKHleuZ.jpg",
+        "cast_id": 1004,
+        "character": "",
+        "credit_id": "52fe49acc3a368484e137f71",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91549,
+        "known_for_department": "Acting",
+        "name": "Vadivelu",
+        "original_name": "Vadivelu",
+        "popularity": 1.9367,
+        "profile_path": "/sgrnhPeUBocXnFVdCx0NJ5QCOFb.jpg",
+        "cast_id": 1005,
+        "character": "",
+        "credit_id": "52fe49acc3a368484e137f75",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 435722,
+        "known_for_department": "Acting",
+        "name": "Kovai Sarala",
+        "original_name": "Kovai Sarala",
+        "popularity": 1.3873,
+        "profile_path": "/rujbfPg6rp9DOphQZYUjll7KNPz.jpg",
+        "cast_id": 1006,
+        "character": "",
+        "credit_id": "52fe49acc3a368484e137f79",
+        "order": 4
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 584832,
+        "known_for_department": "Directing",
+        "name": "M R",
+        "original_name": "M R",
+        "popularity": 0.0177,
+        "profile_path": null,
+        "credit_id": "52fe49acc3a368484e137f65",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 584831,
+        "known_for_department": "Sound",
+        "name": "Masa",
+        "original_name": "Masa",
+        "popularity": 0.1347,
+        "profile_path": null,
+        "credit_id": "52fe49acc3a368484e137f5f",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4958115,
+        "known_for_department": "Writing",
+        "name": "M. R",
+        "original_name": "M. R",
+        "popularity": 0.1048,
+        "profile_path": null,
+        "credit_id": "66f149c2a97880148f3b0a1d",
+        "department": "Writing",
+        "job": "Writer"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt6823268",
+    "wikidata_id": "Q7916359",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "alternative_titles": {
+    "titles": []
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "Vasantha Vaasal starring by vijay and Swathi. Vijay comes to the city with an ambition to star in the movies. He is totally mad about cinema. He lives as a tenant in Swathi's house. He tries acting out film scenes and speaking film dialogues in a loud fashion thus disturbing her studies.So both of them get off on the wrong foot. But finally they fall in love with each other. Mansur Ali Khan is her maternal uncle who also wants to marry Swathi. So the villain starts disturb the lovers. But the hero fight for his love and finally wins his lady love's hand.",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "IN",
+        "release_dates": [
+          {
+            "certification": "U",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-03-21T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  }
+}

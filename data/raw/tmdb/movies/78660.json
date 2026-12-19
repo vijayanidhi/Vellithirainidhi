@@ -1,0 +1,228 @@
+{
+  "adult": false,
+  "backdrop_path": "/o1HzZVspr7uMkN7XErKidVynU8G.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "homepage": "",
+  "id": 78660,
+  "imdb_id": "tt6823074",
+  "origin_country": [
+    "IN"
+  ],
+  "original_language": "ta",
+  "original_title": "தேவா",
+  "overview": "Deva starring by vijay and swathi. Deva (Vijay) and Bharadhi (Swathi) are two lovers. He's the son of Manorama and brother of Mansur Ali Khan. She's daughter of Sivakumar, who is the village head. Manorama is fully in support of her son to get married to Swathi.Sivakumar refuses to give his daughter's hand to him because his brother does not have a good reputation in the village. But then he realizes that Deva, unlike his brother, is a good guy. In the end, the lovers overcome all problems and get married.",
+  "popularity": 0.6781,
+  "poster_path": "/vh7ugzooasJdZnm4MudcOz01vN6.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "IN",
+      "name": "India"
+    }
+  ],
+  "release_date": "1995-02-17",
+  "revenue": 0,
+  "runtime": 139,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Tamil",
+      "iso_639_1": "ta",
+      "name": "தமிழ்"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Deva",
+  "video": false,
+  "vote_average": 6.0,
+  "vote_count": 2,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91547,
+        "known_for_department": "Acting",
+        "name": "Vijay",
+        "original_name": "விஜய்",
+        "popularity": 3.2271,
+        "profile_path": "/zbQ1sDRVRHkroWwvrnqYKMerl66.jpg",
+        "cast_id": 3,
+        "character": "Deva",
+        "credit_id": "52fe49acc3a368484e1380db",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 452595,
+        "known_for_department": "Acting",
+        "name": "Swathi",
+        "original_name": "Swathi",
+        "popularity": 0.4709,
+        "profile_path": "/gJMbTD4oIm9xhgILC2FjLDo4Abm.jpg",
+        "cast_id": 4,
+        "character": "Bharathi",
+        "credit_id": "52fe49acc3a368484e1380df",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 552989,
+        "known_for_department": "Acting",
+        "name": "Manorama",
+        "original_name": "Manorama",
+        "popularity": 1.0673,
+        "profile_path": "/cykXsswggS5kwnDnJjZx3x8SYLa.jpg",
+        "cast_id": 5,
+        "character": "Raasathi",
+        "credit_id": "52fe49acc3a368484e1380e3",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237628,
+        "known_for_department": "Acting",
+        "name": "Mansoor Ali Khan",
+        "original_name": "Mansoor Ali Khan",
+        "popularity": 0.6837,
+        "profile_path": "/bXNi9n6Y4dz85xdLnjxquKHleuZ.jpg",
+        "cast_id": 6,
+        "character": "Deva's brother",
+        "credit_id": "52fe49acc3a368484e1380e7",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237603,
+        "known_for_department": "Acting",
+        "name": "Manivannan",
+        "original_name": "Manivannan",
+        "popularity": 0.8066,
+        "profile_path": "/nJSRTgpgTpczHaD8bpSjGPOfQje.jpg",
+        "cast_id": 7,
+        "character": "Periyavar",
+        "credit_id": "52fe49acc3a368484e1380eb",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 560060,
+        "known_for_department": "Acting",
+        "name": "Sivakumar",
+        "original_name": "Sivakumar",
+        "popularity": 1.4557,
+        "profile_path": "/gbgeiYqpBeybmYSMsDt50V1TWkC.jpg",
+        "cast_id": 8,
+        "character": "Bharadhi's father",
+        "credit_id": "52fe49acc3a368484e1380ef",
+        "order": 5
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 141075,
+        "known_for_department": "Sound",
+        "name": "Deva",
+        "original_name": "Deva",
+        "popularity": 0.6565,
+        "profile_path": "/nmqZFoKHq52PpAgkd1wdjO11ne.jpg",
+        "credit_id": "52fe49acc3a368484e1380d1",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237631,
+        "known_for_department": "Directing",
+        "name": "S. A. Chandrasekhar",
+        "original_name": "S. A. Chandrasekhar",
+        "popularity": 1.1378,
+        "profile_path": "/eEdj8pVV4AVjTKpsv0FURc9txix.jpg",
+        "credit_id": "52fe49acc3a368484e1380d7",
+        "department": "Directing",
+        "job": "Director"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt6823074",
+    "wikidata_id": "Q5266405",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "IN",
+        "title": "Deva Tamil",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "IN",
+        "title": "Deva (1955)",
+        "type": "Title"
+      },
+      {
+        "iso_3166_1": "IN",
+        "title": "Deva (1995)",
+        "type": "I"
+      },
+      {
+        "iso_3166_1": "IN",
+        "title": "DEVA",
+        "type": ""
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "Deva starring by vijay and swathi. Deva (Vijay) and Bharadhi (Swathi) are two lovers. He's the son of Manorama and brother of Mansur Ali Khan. She's daughter of Sivakumar, who is the village head. Manorama is fully in support of her son to get married to Swathi.Sivakumar refuses to give his daughter's hand to him because his brother does not have a good reputation in the village. But then he realizes that Deva, unlike his brother, is a good guy. In the end, the lovers overcome all problems and get married.",
+          "runtime": 139,
+          "tagline": "",
+          "title": "Deva"
+        }
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "IN",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1995-02-17T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  }
+}

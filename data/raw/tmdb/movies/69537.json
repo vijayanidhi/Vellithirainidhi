@@ -1,0 +1,905 @@
+{
+  "adult": false,
+  "backdrop_path": "/gTK2lEyMSFxKsA52uEYLQlmpAWu.jpg",
+  "belongs_to_collection": null,
+  "budget": 8200000,
+  "genres": [
+    {
+      "id": 35,
+      "name": "Comedy"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "homepage": "",
+  "id": 69537,
+  "imdb_id": "tt2180477",
+  "origin_country": [
+    "IN"
+  ],
+  "original_language": "ta",
+  "original_title": "நண்பன்",
+  "overview": "Two friends and their rival set out to find a third friend from engineering college, who taught them how to be more than just victims of circumstances. During the journey, they recall their college memories.",
+  "popularity": 1.365,
+  "poster_path": "/dmhPnvYQVtx4xS1dkA9trCpQXvY.jpg",
+  "production_companies": [
+    {
+      "id": 27024,
+      "logo_path": null,
+      "name": "Gemini Film Circuit",
+      "origin_country": "IN"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "IN",
+      "name": "India"
+    }
+  ],
+  "release_date": "2012-01-13",
+  "revenue": 0,
+  "runtime": 181,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    },
+    {
+      "english_name": "Tamil",
+      "iso_639_1": "ta",
+      "name": "தமிழ்"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Nanban",
+  "video": false,
+  "vote_average": 7.088,
+  "vote_count": 74,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91547,
+        "known_for_department": "Acting",
+        "name": "Vijay",
+        "original_name": "விஜய்",
+        "popularity": 3.2271,
+        "profile_path": "/zbQ1sDRVRHkroWwvrnqYKMerl66.jpg",
+        "cast_id": 1,
+        "character": "Panchavan 'Pari' Pariventhan / Kosaksi 'Pappu' Pasapugazh",
+        "credit_id": "52fe47cbc3a368484e0da151",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237640,
+        "known_for_department": "Acting",
+        "name": "Jiiva",
+        "original_name": "Jiiva",
+        "popularity": 0.8014,
+        "profile_path": "/2WWVp0eQZs1BqGl4NdhElifrcc9.jpg",
+        "cast_id": 2,
+        "character": "Sevarkodi Senthil",
+        "credit_id": "52fe47cbc3a368484e0da155",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 581891,
+        "known_for_department": "Acting",
+        "name": "Srikanth",
+        "original_name": "Srikanth",
+        "popularity": 0.9626,
+        "profile_path": "/l8KmsNQUzrOl8sDJtDXmiknJb7J.jpg",
+        "cast_id": 3,
+        "character": "Venkat Ramakrishnan",
+        "credit_id": "52fe47cbc3a368484e0da159",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 237040,
+        "known_for_department": "Acting",
+        "name": "Ileana D'Cruz",
+        "original_name": "Ileana D'Cruz",
+        "popularity": 0.7837,
+        "profile_path": "/xoKp6IDot9vG4yB6EtoByzRYlik.jpg",
+        "cast_id": 4,
+        "character": "Ria Santhanam",
+        "credit_id": "52fe47cbc3a368484e0da15d",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 581895,
+        "known_for_department": "Acting",
+        "name": "Sathyaraj",
+        "original_name": "Sathyaraj",
+        "popularity": 1.2626,
+        "profile_path": "/lnlBZ7V3K3Z3OIsjCd0zkKx26L3.jpg",
+        "cast_id": 5,
+        "character": "Virumandi 'Virus' Santhanam",
+        "credit_id": "52fe47cbc3a368484e0da161",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 292250,
+        "known_for_department": "Acting",
+        "name": "S. J. Suryah",
+        "original_name": "S. J. Suryah",
+        "popularity": 2.0435,
+        "profile_path": "/7Q8510XwxPU1193cteaFQsiq2rv.jpg",
+        "cast_id": 6,
+        "character": "Panchavan Pariventhan",
+        "credit_id": "52fe47cbc3a368484e0da165",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 478546,
+        "known_for_department": "Acting",
+        "name": "Sathyan",
+        "original_name": "Sathyan Sivakumar",
+        "popularity": 0.6203,
+        "profile_path": "/11dbFufMpNyhPsZc6X8NYjMqe9X.jpg",
+        "cast_id": 7,
+        "character": "'Silencer' Srivatsan",
+        "credit_id": "52fe47cbc3a368484e0da169",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 237667,
+        "known_for_department": "Acting",
+        "name": "Anuya Bhagvath",
+        "original_name": "Anuya Bhagvath",
+        "popularity": 0.5201,
+        "profile_path": "/42ZJdCvOMo4WLZw3HpiEQoWdAMB.jpg",
+        "cast_id": 8,
+        "character": "Shwetha Santhanam",
+        "credit_id": "52fe47cbc3a368484e0da16d",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 478543,
+        "known_for_department": "Acting",
+        "name": "Manobala",
+        "original_name": "Manobala",
+        "popularity": 0.9381,
+        "profile_path": "/4t48EbCeJ2urMGv7LsTfcEA68A7.jpg",
+        "cast_id": 10,
+        "character": "Librarian Bose",
+        "credit_id": "52fe47cbc3a368484e0da175",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 580894,
+        "known_for_department": "Acting",
+        "name": "Uma Padmanabhan",
+        "original_name": "Uma Padmanabhan",
+        "popularity": 0.545,
+        "profile_path": "/3SRptZ5iRBnJhbD6zQho0pYr7ly.jpg",
+        "cast_id": 11,
+        "character": "Mrs. Ramakrishnan",
+        "credit_id": "52fe47cbc3a368484e0da179",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 580623,
+        "known_for_department": "Acting",
+        "name": "Vijay Vasanth",
+        "original_name": "Vijay Vasanth",
+        "popularity": 0.2985,
+        "profile_path": "/A23x4GQU0B6KsaYb7OUkbkI0PP7.jpg",
+        "cast_id": 20,
+        "character": "Paneerselvam",
+        "credit_id": "5784562bc3a36817a100303e",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1271650,
+        "known_for_department": "Acting",
+        "name": "T.M. Karthik",
+        "original_name": "T.M. Karthik",
+        "popularity": 0.5705,
+        "profile_path": "/1YKFSleIDEQv96san3xRwc8p6WE.jpg",
+        "cast_id": 21,
+        "character": "Rakesh 'Price Tag'",
+        "credit_id": "578456469251411be6000fa1",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 503842,
+        "known_for_department": "Acting",
+        "name": "Aadukalam Naren",
+        "original_name": "Adukalam Naren",
+        "popularity": 0.5907,
+        "profile_path": "/w3a6Qwh6pbnU2j7vJlzpyc2r7Dw.jpg",
+        "cast_id": 22,
+        "character": "Ramakrishnan",
+        "credit_id": "5784565fc3a3683800000eb2",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 583977,
+        "known_for_department": "Acting",
+        "name": "Ajay Rathnam",
+        "original_name": "Ajay Rathnam",
+        "popularity": 0.3378,
+        "profile_path": "/rp3JaGD554QTNzd7fAoKg742nq2.jpg",
+        "cast_id": 23,
+        "character": "Panchavan Pariventhan's father",
+        "credit_id": "5784566cc3a368178e002e1a",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1061913,
+        "known_for_department": "Acting",
+        "name": "Indrans",
+        "original_name": "Indrans",
+        "popularity": 1.1327,
+        "profile_path": "/vs5Acy2hJ4dWoM3xRGdnFKdVXzw.jpg",
+        "cast_id": 24,
+        "character": "Govindan",
+        "credit_id": "5784569dc3a36817a700333e",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1265947,
+        "known_for_department": "Acting",
+        "name": "Balaji Venugopal",
+        "original_name": "Balaji Venugopal",
+        "popularity": 0.2468,
+        "profile_path": "/qDka1EFIUv3v0jZWv5bWJyXzUWi.jpg",
+        "cast_id": 25,
+        "character": "Ragging Senior",
+        "credit_id": "578456acc3a368178e002e2c",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1399163,
+        "known_for_department": "Acting",
+        "name": "Venkat Sundar",
+        "original_name": "Venkat Sundar",
+        "popularity": 0.1247,
+        "profile_path": null,
+        "cast_id": 26,
+        "character": "Ragging Senior",
+        "credit_id": "578456bbc3a36837ac0010f2",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 580225,
+        "known_for_department": "Acting",
+        "name": "Andrea Jeremiah",
+        "original_name": "Andrea Jeremiah",
+        "popularity": 0.7255,
+        "profile_path": "/rYuhyicWBWguymMQ5B02IfENdvI.jpg",
+        "cast_id": 47,
+        "character": "Ria Santhanam (voice)",
+        "credit_id": "5b3e14dbc3a3685062007e0d",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1209903,
+        "known_for_department": "Directing",
+        "name": "Atlee",
+        "original_name": "Atlee",
+        "popularity": 0.8822,
+        "profile_path": "/rySt5J2RBOqQutRFXc2kmqQ1i0K.jpg",
+        "cast_id": 70,
+        "character": "Self",
+        "credit_id": "66e69573050f14e4fccf61f1",
+        "order": 18
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 81090,
+        "known_for_department": "Editing",
+        "name": "Anthony",
+        "original_name": "Anthony",
+        "popularity": 0.2325,
+        "profile_path": "/zNKpopeEnQUqmHBdqqAYRfkcBhZ.jpg",
+        "credit_id": "52fe47ccc3a368484e0da1a7",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91552,
+        "known_for_department": "Directing",
+        "name": "Shankar",
+        "original_name": "Shankar",
+        "popularity": 0.6074,
+        "profile_path": "/p9fL8NqPX6m5u9cFDo8suAlunaR.jpg",
+        "credit_id": "52fe47ccc3a368484e0da183",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 494979,
+        "known_for_department": "Camera",
+        "name": "Manoj Paramahamsa",
+        "original_name": "Manoj Paramahamsa",
+        "popularity": 0.2029,
+        "profile_path": null,
+        "credit_id": "57845a4492514121bb003070",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 120944,
+        "known_for_department": "Sound",
+        "name": "Harris Jayaraj",
+        "original_name": "Harris Jayaraj",
+        "popularity": 0.411,
+        "profile_path": "/pfaDWkK5PzsRjdxzghU2g9fzNSQ.jpg",
+        "credit_id": "57845a5392514121bd003177",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1666869,
+        "known_for_department": "Sound",
+        "name": "Amrit Pritam Dutta",
+        "original_name": "Amrit Pritam Dutta",
+        "popularity": 0.1256,
+        "profile_path": null,
+        "credit_id": "57b2b285925141182f0003d7",
+        "department": "Sound",
+        "job": "Sound Designer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1555198,
+        "known_for_department": "Sound",
+        "name": "Vijay Kumar",
+        "original_name": "Vijay Kumar",
+        "popularity": 0.1759,
+        "profile_path": null,
+        "credit_id": "57b2b2ad925141188f0003a0",
+        "department": "Sound",
+        "job": "Sound Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1209903,
+        "known_for_department": "Directing",
+        "name": "Atlee",
+        "original_name": "Atlee",
+        "popularity": 0.8822,
+        "profile_path": "/rySt5J2RBOqQutRFXc2kmqQ1i0K.jpg",
+        "credit_id": "57b2b20cc3a36830db0034c1",
+        "department": "Directing",
+        "job": "Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 581908,
+        "known_for_department": "Writing",
+        "name": "Madhan Karky",
+        "original_name": "Madhan Karky",
+        "popularity": 0.3438,
+        "profile_path": "/6zwJAtDi6ScjmsL8qwnTwJto70I.jpg",
+        "credit_id": "57b2b164c3a36837c20003c6",
+        "department": "Writing",
+        "job": "Dialogue"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1666867,
+        "known_for_department": "Art",
+        "name": "Krishnamani",
+        "original_name": "Krishnamani",
+        "popularity": 0.0247,
+        "profile_path": null,
+        "credit_id": "57b2b23a925141182f0003bc",
+        "department": "Art",
+        "job": "Set Designer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1666868,
+        "known_for_department": "Sound",
+        "name": "Kannan Ganpat",
+        "original_name": "Kannan Ganpat",
+        "popularity": 0.174,
+        "profile_path": null,
+        "credit_id": "57b2b2729251414e1a003279",
+        "department": "Sound",
+        "job": "Sound Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 8311,
+        "known_for_department": "Crew",
+        "name": "Farah Khan",
+        "original_name": "Farah Khan",
+        "popularity": 0.9428,
+        "profile_path": "/rkAVUE9OfKYuYSCm0zEyjMZE3tC.jpg",
+        "credit_id": "57b2b2d0c3a36837d700038c",
+        "department": "Crew",
+        "job": "Choreographer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91552,
+        "known_for_department": "Directing",
+        "name": "Shankar",
+        "original_name": "Shankar",
+        "popularity": 0.6074,
+        "profile_path": "/p9fL8NqPX6m5u9cFDo8suAlunaR.jpg",
+        "credit_id": "57b2b15b9251414e4d00340d",
+        "department": "Writing",
+        "job": "Dialogue"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1666865,
+        "known_for_department": "Art",
+        "name": "T. Muthuraj",
+        "original_name": "T. Muthuraj",
+        "popularity": 0.2233,
+        "profile_path": "/86jGL7jOgLuVf8pUxHtX1sZ2KKZ.jpg",
+        "credit_id": "57b2b1cbc3a368384b0002fc",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1304318,
+        "known_for_department": "Writing",
+        "name": "Chetan Bhagat",
+        "original_name": "Chetan Bhagat",
+        "popularity": 0.4707,
+        "profile_path": "/jbyHYIGliTXhb52JILxctOcoaFE.jpg",
+        "credit_id": "59264863c3a36877df01a6af",
+        "department": "Writing",
+        "job": "Novel"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2091090,
+        "known_for_department": "Writing",
+        "name": "Viveka",
+        "original_name": "Viveka",
+        "popularity": 0.237,
+        "profile_path": "/wB1yDf3o3Xxi0zL2IsT7jVCSbxX.jpg",
+        "credit_id": "5b56bd5e0e0a2673d602f79b",
+        "department": "Writing",
+        "job": "Lyricist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 17359,
+        "known_for_department": "Visual Effects",
+        "name": "Frankie Chung Chi-Hang",
+        "original_name": "鍾智行",
+        "popularity": 0.5446,
+        "profile_path": null,
+        "credit_id": "5f01dba8d7059400360930a3",
+        "department": "Visual Effects",
+        "job": "Visual Effects Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 123313,
+        "known_for_department": "Writing",
+        "name": "Abhijat Joshi",
+        "original_name": "Abhijat Joshi",
+        "popularity": 0.4032,
+        "profile_path": "/4uAnYkKyM8zPphXRvsllXWOwohg.jpg",
+        "credit_id": "60283454a67254004168fa31",
+        "department": "Writing",
+        "job": "Original Story"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 581908,
+        "known_for_department": "Writing",
+        "name": "Madhan Karky",
+        "original_name": "Madhan Karky",
+        "popularity": 0.3438,
+        "profile_path": "/6zwJAtDi6ScjmsL8qwnTwJto70I.jpg",
+        "credit_id": "602834e6db7058003c0870f3",
+        "department": "Writing",
+        "job": "Lyricist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 85675,
+        "known_for_department": "Writing",
+        "name": "Rajkumar Hirani",
+        "original_name": "Rajkumar Hirani",
+        "popularity": 0.8942,
+        "profile_path": "/wNnmF3mzG7kyaTYuFr5uMpHIJSw.jpg",
+        "credit_id": "602834429603310040f55d62",
+        "department": "Writing",
+        "job": "Original Story"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1180722,
+        "known_for_department": "Sound",
+        "name": "Vijay Prakash",
+        "original_name": "Vijay Prakash",
+        "popularity": 0.1833,
+        "profile_path": "/7y8kA6X5l2b8HsNkKlEuCvRXfq.jpg",
+        "credit_id": "602835bdb02f5e0040dee53c",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1641636,
+        "known_for_department": "Production",
+        "name": "A Manohar Prasad",
+        "original_name": "A Manohar Prasad",
+        "popularity": 0.0898,
+        "profile_path": null,
+        "credit_id": "602836eac7176d0040d4510c",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1729413,
+        "known_for_department": "Writing",
+        "name": "Na. Muthukumar",
+        "original_name": "நா. முத்துக்குமார்",
+        "popularity": 0.8891,
+        "profile_path": "/4jvZoNdFkce2UjbnqGm1idjBWx2.jpg",
+        "credit_id": "602833d17e403d003d3c3e5f",
+        "department": "Writing",
+        "job": "Lyricist"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1244564,
+        "known_for_department": "Sound",
+        "name": "Sunidhi Chauhan",
+        "original_name": "Sunidhi Chauhan",
+        "popularity": 0.5588,
+        "profile_path": "/fFo6dqP4gIEXqJbkBdwIr3uGiOY.jpg",
+        "credit_id": "602836363a48c500410c2319",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2242687,
+        "known_for_department": "Sound",
+        "name": "Suchith Suresan",
+        "original_name": "Suchith Suresan",
+        "popularity": 0.2134,
+        "profile_path": null,
+        "credit_id": "60283563d861af0041568321",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91552,
+        "known_for_department": "Directing",
+        "name": "Shankar",
+        "original_name": "Shankar",
+        "popularity": 0.6074,
+        "profile_path": "/p9fL8NqPX6m5u9cFDo8suAlunaR.jpg",
+        "credit_id": "602834823396b9003bf223e8",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2151610,
+        "known_for_department": "Sound",
+        "name": "Aalaap Raju",
+        "original_name": "Aalaap Raju",
+        "popularity": 0.0987,
+        "profile_path": null,
+        "credit_id": "602836109a358d003efcf019",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1979884,
+        "known_for_department": "Sound",
+        "name": "Javed Ali",
+        "original_name": "Javed Ali",
+        "popularity": 0.3448,
+        "profile_path": "/wrzUSspdLgraaNjEuOWuKxgXJMt.jpg",
+        "credit_id": "6028362692e55b00405c607c",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 99710,
+        "known_for_department": "Writing",
+        "name": "Vidhu Vinod Chopra",
+        "original_name": "Vidhu Vinod Chopra",
+        "popularity": 0.8783,
+        "profile_path": "/qIkXVHUETdK5pVplHMgmgrGAa0M.jpg",
+        "credit_id": "60283474e1ad790040168e7f",
+        "department": "Writing",
+        "job": "Original Story"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2381604,
+        "known_for_department": "Sound",
+        "name": "SuVi",
+        "original_name": "SuVi",
+        "popularity": 0.0806,
+        "profile_path": null,
+        "credit_id": "602835f3dfe31d003d487b38",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2976737,
+        "known_for_department": "Sound",
+        "name": "Ramakrishnan Murthy",
+        "original_name": "Ramakrishnan Murthy",
+        "popularity": 0.0122,
+        "profile_path": null,
+        "credit_id": "60283669c7176d0040d45020",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2081646,
+        "known_for_department": "Sound",
+        "name": "Chinmayi Sripaada",
+        "original_name": "Chinmayi Sripaada",
+        "popularity": 0.2749,
+        "profile_path": "/j3bkeLC42zmfu38suUpK2CyxVXG.jpg",
+        "credit_id": "602835d47e403d003f3c398a",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1301701,
+        "known_for_department": "Writing",
+        "name": "Pa. Vijay",
+        "original_name": "Pa. Vijay",
+        "popularity": 0.5314,
+        "profile_path": "/kNpC4qMfZrERPi8vvnIHK7cJM0f.jpg",
+        "credit_id": "602834bd3a48c5003f0c184b",
+        "department": "Writing",
+        "job": "Lyricist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2080970,
+        "known_for_department": "Sound",
+        "name": "Krish",
+        "original_name": "Krish",
+        "popularity": 0.2208,
+        "profile_path": "/wX0aJ4i4Hd2NOvsbSJnS7gvixSc.jpg",
+        "credit_id": "6028354fe1ad79004016900c",
+        "department": "Sound",
+        "job": "Playback Singer"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt2180477",
+    "wikidata_id": "Q683308",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "IN",
+        "title": "Snehitudu",
+        "type": "Telugu Dubbed"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "Two friends and their rival set out to find a third friend from engineering college, who taught them how to be more than just victims of circumstances. During the journey, they recall their college memories.",
+          "runtime": 181,
+          "tagline": "",
+          "title": "Nanban"
+        }
+      },
+      {
+        "iso_3166_1": "IN",
+        "iso_639_1": "ta",
+        "name": "தமிழ்",
+        "english_name": "Tamil",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Adapté du roman de Chetan Bhagat, Five Point Someone - What not to do at IIT, Nanban raconte les péripéties d’un groupe d’étudiants à l’Imperial College of Engineering, une des plus prestigieuses écoles d’ingénieurs d’Inde.",
+          "runtime": 188,
+          "tagline": "",
+          "title": "Nanban"
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "　　此电影翻拍自北印度2009年的由阿米尔汗主演的火爆全球，正在中国上映的《3 Idiots》。  　　电影以两个好朋友Venkatramakrishnan，Sevalkodi Senthil在寻找多年不见的老朋友Panchavan Parivendan aka Pari的过程中展开回忆。Srivatsan是该部影片的反派角色，虚伪，功利，心眼不好。电影通过断断续续的倒序画面向我们讲述了Pari的故事。Pari是名聪明而又不拘小节的学生，他不随波逐流，特立独行，以自己的魅力成功影响了他的两个好朋友，帮助他们找到了自我，学会去追逐自己的心，抱着笑面吟诵Pari的名言“一切皆好（all is well）”的心态面对生活。Pari敢于对教育体制说不，经常打破陈规，与校长Virumandi Santhanam教授的名言“生活就是场比赛，加油去跑（Life is a rce-Run Run Run）对着干。最终他赢得了Virumandi女儿Riya的芳心。该影片通过回忆讲述了Pari传奇的一生。",
+          "runtime": 188,
+          "tagline": "",
+          "title": "我们的友情岁月"
+        }
+      },
+      {
+        "iso_3166_1": "IN",
+        "iso_639_1": "te",
+        "name": "తెలుగు",
+        "english_name": "Telugu",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "此電影翻拍自北印度 2009 年的由阿米爾汗主演的火爆全球，正在中國上映的《3 Idiots》。\r 電影以兩個好朋友 Venkatramakrishnan，Sevalkodi Senthil 在尋找多年不見的老朋友 Panchavan Parivendan aka Pari 的過程中展開回憶。Srivatsan 是該部影片的反派角色，虛偽，功利，心眼不好。電影通過斷斷續續的倒序畫面向我們講述了 Pari 的故事。Pari 是名聰明而又不拘小節的學生，他不隨波逐流，特立獨行，以自己的魅力成功影響了他的兩個好朋友，幫助他們找到了自我，學會去追逐自己的心，抱着笑面吟誦 Pari 的名言“一切皆好（all is well）”的心態面對生活。Pari 敢於對教育體制説不，經常打破陳規，與校長 Virumandi Santhanam 教授的名言“生活就是場比賽，加油去跑（Life is a rce - Run Run Run）對着幹。最終他贏得了 Virumandi 女兒 Riya 的芳心。該影片通過回憶講述了 Pari 傳奇的一生。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "我們的友情歲月"
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "homepage": "",
+          "overview": "10 лет прошло с тех пор, как Сентил и Венкат закончили колледж. Но до сих пор их мучает одна мысль: куда и почему делся их третий друг, Пари? И вот, когда однокурсник сообщает им, что знает, где искать Пари, мужчины бросают все и, в чем были, мчатся к нему. Но найти потерянного друга не так просто, для этого придется колесить по всему штату, и, конечно, поездка всколыхнет былые воспоминания. О том, как Пари вошел в их жизни и круто их изменил, помог обоим найти себя и исчез из их жизни...",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Друг"
+        }
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "CA",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2012-01-13T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IN",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2012-01-14T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  }
+}

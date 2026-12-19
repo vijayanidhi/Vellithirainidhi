@@ -1,0 +1,1579 @@
+{
+  "adult": false,
+  "backdrop_path": "/vBVYYc5PgXCICNlBmS7cCvxOc3H.jpg",
+  "belongs_to_collection": null,
+  "budget": 42219285,
+  "genres": [
+    {
+      "id": 28,
+      "name": "Action"
+    },
+    {
+      "id": 80,
+      "name": "Crime"
+    },
+    {
+      "id": 53,
+      "name": "Thriller"
+    }
+  ],
+  "homepage": "",
+  "id": 949229,
+  "imdb_id": "tt15654328",
+  "origin_country": [
+    "IN"
+  ],
+  "original_language": "ta",
+  "original_title": "லியோ",
+  "overview": "Parthiban, a cafe owner, lives with his family in Himachal Pradesh. Things take an absurd turn for him when he gets in the way of a drug cartel.",
+  "popularity": 3.5898,
+  "poster_path": "/2XUHC4lp3tDsgfFLFygNZ2x2Um9.jpg",
+  "production_companies": [
+    {
+      "id": 106088,
+      "logo_path": "/f2fgAWy1lj4fXbxUAjVSmW9oLTV.png",
+      "name": "Seven Screen Studios",
+      "origin_country": "IN"
+    },
+    {
+      "id": 182074,
+      "logo_path": null,
+      "name": "The Route",
+      "origin_country": "IN"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "IN",
+      "name": "India"
+    }
+  ],
+  "release_date": "2023-09-18",
+  "revenue": 71772785,
+  "runtime": 163,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Tamil",
+      "iso_639_1": "ta",
+      "name": "தமிழ்"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Bloody Sweet!",
+  "title": "Leo",
+  "video": false,
+  "vote_average": 6.855,
+  "vote_count": 159,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91547,
+        "known_for_department": "Acting",
+        "name": "Vijay",
+        "original_name": "விஜய்",
+        "popularity": 3.2271,
+        "profile_path": "/zbQ1sDRVRHkroWwvrnqYKMerl66.jpg",
+        "cast_id": 3,
+        "character": "Parthiban / Leo Das",
+        "credit_id": "622e61d012970c00469adfa6",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 85881,
+        "known_for_department": "Acting",
+        "name": "Sanjay Dutt",
+        "original_name": "संजय दत्त",
+        "popularity": 3.0411,
+        "profile_path": "/70viNBvKHpX1kMZcfIwULqWnfdM.jpg",
+        "cast_id": 6,
+        "character": "Antony Das",
+        "credit_id": "631f1b97568463007bbe303a",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 544977,
+        "known_for_department": "Acting",
+        "name": "Arjun Sarja",
+        "original_name": "அர்ஜூன்",
+        "popularity": 2.1375,
+        "profile_path": "/fQ0yTvyDdykFxfHNYKNfRKzlCyz.jpg",
+        "cast_id": 24,
+        "character": "Harold Das",
+        "credit_id": "63d4f6b3c15b5500843b0208",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 116925,
+        "known_for_department": "Acting",
+        "name": "Trisha Krishnan",
+        "original_name": "Trisha Krishnan",
+        "popularity": 1.5408,
+        "profile_path": "/8YkgaUlTshiDWHymBOEXZ948Yyn.jpg",
+        "cast_id": 19,
+        "character": "Sathya",
+        "credit_id": "63ba2ad7fc31d300c59c1115",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1473118,
+        "known_for_department": "Acting",
+        "name": "Madonna Sebastian",
+        "original_name": "Madonna Sebastian",
+        "popularity": 0.6862,
+        "profile_path": "/iRalYdZrmqnlrQKrn36qv6KsvLl.jpg",
+        "cast_id": 60,
+        "character": "Elisa Das",
+        "credit_id": "648318fee2726001072171f5",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 120953,
+        "known_for_department": "Directing",
+        "name": "Gautham Vasudev Menon",
+        "original_name": "Gautham Vasudev Menon",
+        "popularity": 1.5558,
+        "profile_path": "/qOFycWPpr3Hi4kVXKWnTTKCAnGk.jpg",
+        "cast_id": 9,
+        "character": "Joshy Andrews",
+        "credit_id": "63ab304909dda400ad9daa41",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3993568,
+        "known_for_department": "Acting",
+        "name": "Baby Iyal",
+        "original_name": "Baby Iyal",
+        "popularity": 0.2648,
+        "profile_path": "/lgERqAORM8hoqQRdhP5awHxZxuu.jpg",
+        "cast_id": 75,
+        "character": "Mathi 'Chintu'",
+        "credit_id": "65323713b2681f00c44e9b8a",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2236875,
+        "known_for_department": "Acting",
+        "name": "Mathew Thomas",
+        "original_name": "Mathew Thomas",
+        "popularity": 0.9071,
+        "profile_path": "/tynqqZ6LXz6TCDUWMG0xR4pNDkw.jpg",
+        "cast_id": 36,
+        "character": "Siddharth 'Siddhu'",
+        "credit_id": "63d926d7955c6500ce0d95b8",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1342068,
+        "known_for_department": "Acting",
+        "name": "George Mariyan",
+        "original_name": "George Mariyan",
+        "popularity": 0.3589,
+        "profile_path": "/izpHGWpHeMeOV7mXlhF19Hu7IER.jpg",
+        "cast_id": 69,
+        "character": "Napoleon",
+        "credit_id": "6530b45251a64e010a8b4526",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 237225,
+        "known_for_department": "Acting",
+        "name": "Priya Anand",
+        "original_name": "Priya Anand",
+        "popularity": 0.7249,
+        "profile_path": "/aU4yM8ioCg50GWlK39XT1AF65nk.jpg",
+        "cast_id": 34,
+        "character": "Deepa Andrews",
+        "credit_id": "63d8ef23a9117f00c0795be9",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 560039,
+        "known_for_department": "Directing",
+        "name": "Mysskin",
+        "original_name": "Mysskin",
+        "popularity": 1.038,
+        "profile_path": "/2g65eG5FBh9oOMAhxpfk5T6um6A.jpg",
+        "cast_id": 15,
+        "character": "Shanmugan",
+        "credit_id": "63b3f0fdc56d2d0096d54d07",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2112010,
+        "known_for_department": "Crew",
+        "name": "Sandy",
+        "original_name": "Sandy",
+        "popularity": 0.3956,
+        "profile_path": "/hyZHicpeea7dtOBUo7nuCEYXsS2.jpg",
+        "cast_id": 66,
+        "character": "Shanmugam's Son",
+        "credit_id": "64f801881b722c00e34ec53f",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237628,
+        "known_for_department": "Acting",
+        "name": "Mansoor Ali Khan",
+        "original_name": "Mansoor Ali Khan",
+        "popularity": 0.6837,
+        "profile_path": "/bXNi9n6Y4dz85xdLnjxquKHleuZ.jpg",
+        "cast_id": 11,
+        "character": "Hridhayaraj D'Souza",
+        "credit_id": "63ab8005be4b36008281318b",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4008275,
+        "known_for_department": "Acting",
+        "name": "Janany Kunaseelan",
+        "original_name": "Janany Kunaseelan",
+        "popularity": 0.2222,
+        "profile_path": "/4Yg4COtonT37cyYXwq0ljBajCcF.jpg",
+        "cast_id": 73,
+        "character": "Shruthi",
+        "credit_id": "6531ac309ac53500c56bfa4b",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1314969,
+        "known_for_department": "Acting",
+        "name": "Ramakrishnan",
+        "original_name": "Ramakrishnan",
+        "popularity": 0.3009,
+        "profile_path": "/2cto1ZxWG55wucXJcsGCNnl9DN5.jpg",
+        "cast_id": 74,
+        "character": "Gabbi",
+        "credit_id": "653236d548138200ff780954",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 458928,
+        "known_for_department": "Acting",
+        "name": "Babu Antony",
+        "original_name": "Babu Antony",
+        "popularity": 0.6975,
+        "profile_path": "/yaT3I5xf8XG806Or6sOMPMPOUVD.jpg",
+        "cast_id": 52,
+        "character": "Antony's henchman",
+        "credit_id": "640b1acd9dee58007ce2f2a6",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 933391,
+        "known_for_department": "Acting",
+        "name": "Denzil Smith",
+        "original_name": "Denzil Smith",
+        "popularity": 0.5639,
+        "profile_path": "/uXzgOO0AuW45wqPdQdtQ40GBVuX.jpg",
+        "cast_id": 59,
+        "character": "Judge",
+        "credit_id": "648318e7bf31f250570580a5",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 238022,
+        "known_for_department": "Acting",
+        "name": "Vaiyapuri",
+        "original_name": "Vaiyapuri",
+        "popularity": 0.8682,
+        "profile_path": "/dXWg4R0zuJEOuEIPZo0ibu355aA.jpg",
+        "cast_id": 61,
+        "character": "Occult Priest",
+        "credit_id": "648dc2af42bf01011e731917",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2035109,
+        "known_for_department": "Acting",
+        "name": "Sachin Mani",
+        "original_name": "Sachin Mani",
+        "popularity": 0.0492,
+        "profile_path": "/Xxb1D9GuYfm0A6TEV71Gn42BP3.jpg",
+        "cast_id": 76,
+        "character": "Shruthi's Husband",
+        "credit_id": "6532379d8d22fc00acb5d3e5",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1328272,
+        "known_for_department": "Acting",
+        "name": "Madhusudhan Rao",
+        "original_name": "Madhusudhan Rao",
+        "popularity": 0.4771,
+        "profile_path": "/e6BpJSqq9KBnsY6p95nrrXRsI0V.jpg",
+        "cast_id": 77,
+        "character": "Shanmugan's brother-in-law",
+        "credit_id": "653237c148138200e2896845",
+        "order": 19
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2984931,
+        "known_for_department": "Acting",
+        "name": "Santhi Mayadevi",
+        "original_name": "Santhi Mayadevi",
+        "popularity": 0.3153,
+        "profile_path": "/pGnYtrkP2Duj7LPMvNMXCCMtilR.jpg",
+        "cast_id": 80,
+        "character": "Parthiban's Advocate",
+        "credit_id": "653283936d9fe80138cab23f",
+        "order": 20
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1435699,
+        "known_for_department": "Acting",
+        "name": "Leela Samson",
+        "original_name": "Leela Samson",
+        "popularity": 0.2622,
+        "profile_path": "/6eLTE9m1mILV2ALZooKGbBoPZ9c.jpg",
+        "cast_id": 78,
+        "character": "Public Prosecutor",
+        "credit_id": "653237d09ac535087b4511b9",
+        "order": 21
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1642548,
+        "known_for_department": "Crew",
+        "name": "Dinesh",
+        "original_name": "Dinesh",
+        "popularity": 0.2249,
+        "profile_path": "/be1qv2CaVlpZZ7e0osZ9Ye7mFU2.jpg",
+        "cast_id": 72,
+        "character": "Das and Co. Member",
+        "credit_id": "6531ac076f8d95010bbca88f",
+        "order": 22
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4330384,
+        "known_for_department": "Acting",
+        "name": "Santhi Master",
+        "original_name": "Santhi Master",
+        "popularity": 0.0657,
+        "profile_path": null,
+        "cast_id": 81,
+        "character": "Shanmugam's Wife",
+        "credit_id": "653284a88d22fc00ea6d14bf",
+        "order": 23
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1310440,
+        "known_for_department": "Acting",
+        "name": "Jawahar",
+        "original_name": "Jawahar",
+        "popularity": 0.1133,
+        "profile_path": null,
+        "cast_id": 82,
+        "character": "Veterinary Doctor",
+        "credit_id": "653284e66d9fe800fea973c9",
+        "order": 24
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 85670,
+        "known_for_department": "Directing",
+        "name": "Anurag Kashyap",
+        "original_name": "Anurag Kashyap",
+        "popularity": 1.1577,
+        "profile_path": "/wS1aF7dFDnKC44ZbFkbDcIpmFq5.jpg",
+        "cast_id": 65,
+        "character": "Daniel (Uncredited)",
+        "credit_id": "64a3f5948289a0012d294e10",
+        "order": 25
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1831381,
+        "known_for_department": "Acting",
+        "name": "Maya S. Krishnan",
+        "original_name": "Maya S. Krishnan",
+        "popularity": 0.2962,
+        "profile_path": "/4krTXtvrpKO9adqU2rEAo1AnoB3.jpg",
+        "cast_id": 71,
+        "character": "Escort",
+        "credit_id": "6531a69cefe37c00aef200c7",
+        "order": 26
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 93193,
+        "known_for_department": "Acting",
+        "name": "Kamal Haasan",
+        "original_name": "Kamal Haasan",
+        "popularity": 1.3662,
+        "profile_path": "/17zscZgz4wOlGDd3Gziw4YbI3G.jpg",
+        "cast_id": 70,
+        "character": "Vikram (voice)",
+        "credit_id": "6530b4b11dbc8800addb4a5c",
+        "order": 27
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2081646,
+        "known_for_department": "Sound",
+        "name": "Chinmayi Sripaada",
+        "original_name": "Chinmayi Sripaada",
+        "popularity": 0.2749,
+        "profile_path": "/j3bkeLC42zmfu38suUpK2CyxVXG.jpg",
+        "cast_id": 79,
+        "character": "Sathya (voice)",
+        "credit_id": "653282d1b2681f00e13aca20",
+        "order": 28
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2035717,
+        "known_for_department": "Acting",
+        "name": "Punya Elizabeth Bose",
+        "original_name": "Punya Elizabeth Bose",
+        "popularity": 0.2506,
+        "profile_path": "/1tTe0HSEbusj6AwCXlCvIlfW6Cu.jpg",
+        "cast_id": 86,
+        "character": "Sathya's Friend",
+        "credit_id": "67beb4976799c482e2efa74d",
+        "order": 29
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1592411,
+        "known_for_department": "Directing",
+        "name": "Lokesh Kanagaraj",
+        "original_name": "லோகேஷ் கனகராஜ்",
+        "popularity": 1.3665,
+        "profile_path": "/yym15SAcSzIe6xzxOWCgDWiSaZN.jpg",
+        "credit_id": "622e61aa98f1f100459c04c1",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1081464,
+        "known_for_department": "Sound",
+        "name": "Anirudh Ravichander",
+        "original_name": "Anirudh Ravichander",
+        "popularity": 1.2073,
+        "profile_path": "/xKvlrZpRaXkm2K2ZiXpqgrEedUU.jpg",
+        "credit_id": "628aa2460c12550054baac7f",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1700746,
+        "known_for_department": "Production",
+        "name": "Lalit Kumar",
+        "original_name": "Lalit Kumar",
+        "popularity": 0.0762,
+        "profile_path": null,
+        "credit_id": "62a4e38a1684f7009e9d87b2",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 306,
+        "known_for_department": "Writing",
+        "name": "John Wagner",
+        "original_name": "John Wagner",
+        "popularity": 0.4158,
+        "profile_path": "/qQ5qRGldEnu8tlj2EyykwkkPptZ.jpg",
+        "credit_id": "6530990330f79c00fe4f89a6",
+        "department": "Writing",
+        "job": "Graphic Novel"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4484,
+        "known_for_department": "Writing",
+        "name": "Vince Locke",
+        "original_name": "Vince Locke",
+        "popularity": 0.0437,
+        "profile_path": null,
+        "credit_id": "65309925f1759c01394b0364",
+        "department": "Writing",
+        "job": "Graphic Novel"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2990233,
+        "known_for_department": "Crew",
+        "name": "Anbumani",
+        "original_name": "Anbumani",
+        "popularity": 0.3302,
+        "profile_path": "/dnCC8sbnKgYcxjkw8Ixhxr3QZCO.jpg",
+        "credit_id": "631f1be767dcc9007afb2950",
+        "department": "Crew",
+        "job": "Stunt Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2990234,
+        "known_for_department": "Crew",
+        "name": "Arivumani",
+        "original_name": "Arivumani",
+        "popularity": 0.3186,
+        "profile_path": "/9cziYqvQnYL5FguzKIkQp4RA3o2.jpg",
+        "credit_id": "631f1c02e55937007f377a72",
+        "department": "Crew",
+        "job": "Stunt Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3050512,
+        "known_for_department": "Writing",
+        "name": "Vishnu Edavan",
+        "original_name": "Vishnu Edavan",
+        "popularity": 0.2322,
+        "profile_path": "/1sUlJGIyzFlV5bLEiwcyXtkMEMO.jpg",
+        "credit_id": "63aed90c8741c4008cb7c1b3",
+        "department": "Writing",
+        "job": "Lyricist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 494979,
+        "known_for_department": "Camera",
+        "name": "Manoj Paramahamsa",
+        "original_name": "Manoj Paramahamsa",
+        "popularity": 0.2029,
+        "profile_path": null,
+        "credit_id": "63aed7f47ef3811f8dcd54db",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1380354,
+        "known_for_department": "Art",
+        "name": "Sathees Kumar",
+        "original_name": "Sathees Kumar",
+        "popularity": 0.207,
+        "profile_path": null,
+        "credit_id": "63d7c3b1c15b5500d089bec4",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1671522,
+        "known_for_department": "Production",
+        "name": "Gopi Prasannaa",
+        "original_name": "Gopi Prasannaa",
+        "popularity": 0.318,
+        "profile_path": "/39FBMhYFkWCyz5akFJoOTWgDQi9.jpg",
+        "credit_id": "63d7c47720e6a5007ffdf9d8",
+        "department": "Production",
+        "job": "Publicist"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1641647,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Eka Lakhani",
+        "original_name": "Eka Lakhani",
+        "popularity": 0.2493,
+        "profile_path": "/3zQWrNO8SMJVj9VuDkODSAPrj5i.jpg",
+        "credit_id": "63d7c4233dc31300c7fa4577",
+        "department": "Costume & Make-Up",
+        "job": "Costume Designer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1643578,
+        "known_for_department": "Sound",
+        "name": "Sachin Sudhakaran",
+        "original_name": "Sachin Sudhakaran",
+        "popularity": 0.4269,
+        "profile_path": "/uCr5Q0tx3MkVFFQC1XlNCUrRAeq.jpg",
+        "credit_id": "63d7c452955c6500a841e1bd",
+        "department": "Sound",
+        "job": "Sound Designer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1775456,
+        "known_for_department": "Editing",
+        "name": "Philomin Raj",
+        "original_name": "Philomin Raj",
+        "popularity": 0.1462,
+        "profile_path": "/yetxlpQycCkshBOoD2o98t7JBk8.jpg",
+        "credit_id": "63d7c3d23dc31300c7fa454c",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1720580,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Praveen Raja",
+        "original_name": "Praveen Raja",
+        "popularity": 0.1322,
+        "profile_path": null,
+        "credit_id": "63d7c434c15b5500a052bc90",
+        "department": "Costume & Make-Up",
+        "job": "Costume Designer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1643577,
+        "known_for_department": "Sound",
+        "name": "Hari Haran",
+        "original_name": "Hari Haran",
+        "popularity": 0.233,
+        "profile_path": "/p8eA1lehNhAsXeYI9o35IOXY7B4.jpg",
+        "credit_id": "63d7c46720e6a500890d8459",
+        "department": "Sound",
+        "job": "Sound Designer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1642548,
+        "known_for_department": "Crew",
+        "name": "Dinesh",
+        "original_name": "Dinesh",
+        "popularity": 0.2249,
+        "profile_path": "/be1qv2CaVlpZZ7e0osZ9Ye7mFU2.jpg",
+        "credit_id": "63d7c3e7955c6500a841e181",
+        "department": "Crew",
+        "job": "Choreographer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1682889,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Pallavi Singh",
+        "original_name": "Pallavi Singh",
+        "popularity": 0.2227,
+        "profile_path": null,
+        "credit_id": "63d7c415955c65007baad7b6",
+        "department": "Costume & Make-Up",
+        "job": "Costume Designer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1666868,
+        "known_for_department": "Sound",
+        "name": "Kannan Ganpat",
+        "original_name": "Kannan Ganpat",
+        "popularity": 0.174,
+        "profile_path": null,
+        "credit_id": "63d9d8cfa6c104007c06f02d",
+        "department": "Sound",
+        "job": "Sound Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3081289,
+        "known_for_department": "Production",
+        "name": "Ramkumar Balasubramanian",
+        "original_name": "Ramkumar Balasubramanian",
+        "popularity": 0.0696,
+        "profile_path": null,
+        "credit_id": "63d9d9d385702e05753c2a3f",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2948521,
+        "known_for_department": "Production",
+        "name": "Jagadish Palanisamy",
+        "original_name": "Jagadish Palanisamy",
+        "popularity": 0.1471,
+        "profile_path": null,
+        "credit_id": "63d9d9ec85702e052c735cf8",
+        "department": "Production",
+        "job": "Co-Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1648170,
+        "known_for_department": "Camera",
+        "name": "D Maneksha",
+        "original_name": "D Maneksha",
+        "popularity": 0.075,
+        "profile_path": null,
+        "credit_id": "63db3fce22df2e00b20bed9b",
+        "department": "Camera",
+        "job": "Still Photographer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3299517,
+        "known_for_department": "Production",
+        "name": "K. T. S. Swamynathan",
+        "original_name": "K. T. S. Swamynathan",
+        "popularity": 0.1014,
+        "profile_path": null,
+        "credit_id": "63db3fb422df2e00df4040d3",
+        "department": "Crew",
+        "job": "Production Controller"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2375983,
+        "known_for_department": "Sound",
+        "name": "Siddharth Basrur",
+        "original_name": "Siddharth Basrur",
+        "popularity": 0.1311,
+        "profile_path": null,
+        "credit_id": "63dd0ae98741c400c7f0f9a0",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1081464,
+        "known_for_department": "Sound",
+        "name": "Anirudh Ravichander",
+        "original_name": "Anirudh Ravichander",
+        "popularity": 1.2073,
+        "profile_path": "/xKvlrZpRaXkm2K2ZiXpqgrEedUU.jpg",
+        "credit_id": "63dd0afbddd52d00a0bb1ea2",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1641716,
+        "known_for_department": "Crew",
+        "name": "Riaz K. Ahmed",
+        "original_name": "Riaz K. Ahmed",
+        "popularity": 0.2891,
+        "profile_path": null,
+        "credit_id": "63dd0b3bcd2046009d4e3669",
+        "department": "Crew",
+        "job": "Public Relations"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2261669,
+        "known_for_department": "Editing",
+        "name": "Glen Castinho",
+        "original_name": "Glen Castinho",
+        "popularity": 0.1416,
+        "profile_path": null,
+        "credit_id": "63dd0b878741c4008713df4d",
+        "department": "Editing",
+        "job": "Colorist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2399147,
+        "known_for_department": "Editing",
+        "name": "Nesika Rajakumaran",
+        "original_name": "Nesika Rajakumaran",
+        "popularity": 0.0944,
+        "profile_path": null,
+        "credit_id": "63dd0bc8ddd52d00d82a2702",
+        "department": "Editing",
+        "job": "Color Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3561583,
+        "known_for_department": "Visual Effects",
+        "name": "H. Monesh",
+        "original_name": "H. Monesh",
+        "popularity": 0.0495,
+        "profile_path": null,
+        "credit_id": "63dd0c48cd20460081e137fc",
+        "department": "Visual Effects",
+        "job": "VFX Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3904065,
+        "known_for_department": "Writing",
+        "name": "Heisenberg",
+        "original_name": "Heisenberg",
+        "popularity": 0.1921,
+        "profile_path": null,
+        "credit_id": "63dd1b2d373ac20085d727ef",
+        "department": "Writing",
+        "job": "Lyricist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3904085,
+        "known_for_department": "Editing",
+        "name": "Igne",
+        "original_name": "Igne",
+        "popularity": 0.1027,
+        "profile_path": null,
+        "credit_id": "63dd1c25cd20460081e13eb4",
+        "department": "Editing",
+        "job": "Digital Intermediate"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91547,
+        "known_for_department": "Acting",
+        "name": "Vijay",
+        "original_name": "விஜய்",
+        "popularity": 3.2271,
+        "profile_path": "/zbQ1sDRVRHkroWwvrnqYKMerl66.jpg",
+        "credit_id": "6491dd21befb0900ff633803",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3321135,
+        "known_for_department": "Writing",
+        "name": "Asal Kolaar",
+        "original_name": "Asal Kolar",
+        "popularity": 0.2028,
+        "profile_path": "/tojrVhYowQzYI11CG3BzfbhVeun.jpg",
+        "credit_id": "6492dad3f9aa470144eb1e88",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3321135,
+        "known_for_department": "Writing",
+        "name": "Asal Kolaar",
+        "original_name": "Asal Kolar",
+        "popularity": 0.2028,
+        "profile_path": "/tojrVhYowQzYI11CG3BzfbhVeun.jpg",
+        "credit_id": "6492dadef9aa4700e7196151",
+        "department": "Writing",
+        "job": "Lyricist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1592411,
+        "known_for_department": "Directing",
+        "name": "Lokesh Kanagaraj",
+        "original_name": "லோகேஷ் கனகராஜ்",
+        "popularity": 1.3665,
+        "profile_path": "/yym15SAcSzIe6xzxOWCgDWiSaZN.jpg",
+        "credit_id": "67773bad496dd952c87241c5",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1387313,
+        "known_for_department": "Writing",
+        "name": "Rathna Kumar",
+        "original_name": "Rathna Kumar",
+        "popularity": 0.3939,
+        "profile_path": "/rI9zRYRweUXvQZuf7k7PG4U0t9N.jpg",
+        "credit_id": "67773bb6c11ee61dd8748c5f",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1540759,
+        "known_for_department": "Writing",
+        "name": "Deeraj Vaidy",
+        "original_name": "Deeraj Vaidy",
+        "popularity": 0.5294,
+        "profile_path": "/4ZgCAYkZ6qMh76vaMDdrRjSbukL.jpg",
+        "credit_id": "67773bc18fd6f5109d72439e",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 224,
+        "known_for_department": "Directing",
+        "name": "David Cronenberg",
+        "original_name": "David Cronenberg",
+        "popularity": 1.9532,
+        "profile_path": "/3xh4e2gWHDilMLtucHzDGsmJMuQ.jpg",
+        "credit_id": "67ebb971b6dc9e0a877aa735",
+        "department": "Writing",
+        "job": "Original Film Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4912759,
+        "known_for_department": "Editing",
+        "name": "Tamilselvan  Sakthivel",
+        "original_name": "tamilselvan sakthivel",
+        "popularity": 0.1547,
+        "profile_path": "/iAPyEXuyzIYri1YNfDsjBSpvPRV.jpg",
+        "credit_id": "68a618e5c92bbc4a06d54d5b",
+        "department": "Editing",
+        "job": "Assistant Editor"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt15654328",
+    "wikidata_id": "Q116536092",
+    "facebook_id": null,
+    "instagram_id": "",
+    "twitter_id": ""
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "IN",
+        "title": "Thalapathy 67",
+        "type": "Tentative Title"
+      },
+      {
+        "iso_3166_1": "US",
+        "title": "LEO: Bloody Sweet",
+        "type": "English Title"
+      },
+      {
+        "iso_3166_1": "IN",
+        "title": "Leo Tamil",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "IN",
+        "title": "Leo (2023)",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "IN",
+        "title": "LEO",
+        "type": "Title"
+      },
+      {
+        "iso_3166_1": "IN",
+        "title": "Leo 2023",
+        "type": "aka"
+      },
+      {
+        "iso_3166_1": "IN",
+        "title": "Leo Hindi",
+        "type": "alter"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "Parthiban, a cafe owner, lives with his family in Himachal Pradesh. Things take an absurd turn for him when he gets in the way of a drug cartel.",
+          "runtime": 163,
+          "tagline": "Bloody Sweet!",
+          "title": "Leo"
+        }
+      },
+      {
+        "iso_3166_1": "IN",
+        "iso_639_1": "ta",
+        "name": "தமிழ்",
+        "english_name": "Tamil",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Le protagoniste et sa famille vivent dans une petite ville vallonnée où ils tiennent un café et mènent une vie paisible. La ville entière est ébranlée lorsqu'une bande de voleurs entre dans la ville, ce qui entraîne la mort mystérieuse de nombreuses personnes. La façon dont cette situation affecte la famille du protagoniste et ce qu'il fait pour y remédier constituent le coeur de l'histoire.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Leo"
+        }
+      },
+      {
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "name": "العربية",
+        "english_name": "Arabic",
+        "data": {
+          "homepage": "",
+          "overview": "يعيش ليو داس رفقة عائلته في بلدة صغيرة حيث تُدير العائلة مقهى بسيط، وسريعًا تنقلب الأمور في حياة العائلة وليو حينما تُهاجم عصابة البلدة وتقتل العديد من المواطنين.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "ليو"
+        }
+      },
+      {
+        "iso_3166_1": "PT",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Leo é um filme de suspense de ação em língua tâmil indiano dirigido por Lokesh Kanagaraj e produzido por S. S. Lalit Kumar e Jagadish Palanisamy. É estrelado por Vijay como personagem titular, ao lado de Sanjay Dutt, Trisha, Arjun, Gautham Vasudev Menon, Mysskin, Mansoor Ali Khan e Priya Anand.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Leo - Bloody Sweet"
+        }
+      },
+      {
+        "iso_3166_1": "IN",
+        "iso_639_1": "hi",
+        "name": "हिंदी",
+        "english_name": "Hindi",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "लियो"
+        }
+      },
+      {
+        "iso_3166_1": "IN",
+        "iso_639_1": "kn",
+        "name": "ಕನ್ನಡ",
+        "english_name": "Kannada",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "ಲಿಯೋ"
+        }
+      },
+      {
+        "iso_3166_1": "IN",
+        "iso_639_1": "te",
+        "name": "తెలుగు",
+        "english_name": "Telugu",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "లియో"
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "一个温文尔雅的人通过暴力行为成为当地的英雄，但它带来了与一个危险世界相关的后果，这个世界将动摇他精心构建的生活的核心。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "里奥"
+        }
+      },
+      {
+        "iso_3166_1": "PL",
+        "iso_639_1": "pl",
+        "name": "polski",
+        "english_name": "Polish",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "MX",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "Un hombre de modales apacibles se convierte en un héroe local a través de un acto de violencia, pero trae consecuencias relacionadas con la conexión con un mundo peligroso, uno que sacudirá su vida cuidadosamente construida hasta la médula.",
+          "runtime": 163,
+          "tagline": "¡Malditamente dulce!",
+          "title": "Leo"
+        }
+      },
+      {
+        "iso_3166_1": "KR",
+        "iso_639_1": "ko",
+        "name": "한국어",
+        "english_name": "Korean",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "레오"
+        }
+      },
+      {
+        "iso_3166_1": "TH",
+        "iso_639_1": "th",
+        "name": "ไทย",
+        "english_name": "Thai",
+        "data": {
+          "homepage": "",
+          "overview": "หนุ่มติดดินเจ้าของคาเฟ่ ต้องลุกขึ้นสู้เพื่อปกป้องครอบครัวและค้นหาความจริงว่าตัวเองเป็นใคร หลังมีกลุ่มอาชญากรตามไล่ล่าและตราหน้าว่าเขาคืออดีตสมาชิกแก๊งเถื่อน",
+          "runtime": 0,
+          "tagline": "",
+          "title": "ลีโอ สิงห์ร้ายอหังการ (Leo)"
+        }
+      },
+      {
+        "iso_3166_1": "NL",
+        "iso_639_1": "nl",
+        "name": "Nederlands",
+        "english_name": "Dutch; Flemish",
+        "data": {
+          "homepage": "",
+          "overview": "Een zachtaardige man wordt een plaatselijke held door een daad van geweld, maar dit brengt gevolgen met zich mee als hij verbonden is met een gevaarlijke wereld, een wereld die zijn zorgvuldig opgebouwde leven tot in de kern zal doen schudden.",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "BR",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Parthiban é o dono de uma cafeteria de maneiras suaves na Caxemira. Ao se defender de uma gangue de bandidos assassinos, ele chama a atenção de um cartel de drogas que alega que ele já fez parte deles.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Doce e Sangrento"
+        }
+      },
+      {
+        "iso_3166_1": "CH",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "HU",
+        "iso_639_1": "hu",
+        "name": "magyar",
+        "english_name": "Hungarian",
+        "data": {
+          "homepage": "",
+          "overview": "Parthiban egyszerű életet él Shimla-ban feleségével, Satya-val és két gyermekével. Egy kávézót üzemeltet. Néhány bérgyilkos érkezik a városba, és  egy éjszaka megtámadják Parthiban kávézóját. Ő mindet lelövi, miközben próbálja megmenteni a lányát és az alkalmazottját. A tárgyalás a bíróságon zajlik, majd Parthibant szabadon engedik, mivel az összes férfi bűnöző volt, és önvédelemből ölt. Parthiban hős lesz a városban, a tette különböző újságokban jelenik meg. Ezután néhányan holtan akarják látni.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Leo"
+        }
+      },
+      {
+        "iso_3166_1": "DE",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Leo"
+        }
+      },
+      {
+        "iso_3166_1": "VN",
+        "iso_639_1": "vi",
+        "name": "Tiếng Việt",
+        "english_name": "Vietnamese",
+        "data": {
+          "homepage": "",
+          "overview": "Người Hùng Leo - லியோ (2023) xoay quanh Parthiban, chủ quán cà phê ở Kashmir, người đã đứng lên chống lại băng nhóm côn đồ giết người. Cuộc chiến của anh không chỉ thu hút sự chú ý từ cộng đồng mà còn khiến cho một băng đảng ma túy tuyên bố rằng anh từng là thành viên của họ. Trong bối cảnh giao tranh giữa công lý và tội ác, Parthiban phải đối mặt với những thách thức khó khăn để bảo vệ quán cà phê và sự an toàn của mọi người xung quanh.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Người Hùng Leo"
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "homepage": "",
+          "overview": "Партибан живёт в небольшом городке вместе с женой и двумя детьми. Он управляет кафе и периодически занимается спасением диких животных. Однажды вечером в его заведение заходят опасные бандиты, которые после заказного убийства пытаются добыть денег и скрыться. Понимая, что его вместе с маленькой дочкой как свидетелей в живых не оставят, Партибан вступает в бой с преступниками, и, завладев оружием, убивает их всех. Ситуация получает широкую огласку в прессе, а лицо героя появляется на первых страницах газет. Вскоре данная информация доходит до главаря криминальной группировки, который узнаёт в Партибане своего погибшего сына, которого звали Лео Дас.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Лео"
+        }
+      },
+      {
+        "iso_3166_1": "RO",
+        "iso_639_1": "ro",
+        "name": "Română",
+        "english_name": "Romanian",
+        "data": {
+          "homepage": "",
+          "overview": "Urmărit de criminali care susțin că ar fi fost gangster, proprietarul unei cafenea modeste se luptă să-și apere familia – și adevărul despre trecutul său.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Leo"
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "一個温文爾雅的人通過暴力行為成為當地的英雄，但它帶來了與一個危險世界相關的後果，這個世界將動搖他精心構建的生活的核心。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "里奧"
+        }
+      },
+      {
+        "iso_3166_1": "BD",
+        "iso_639_1": "bn",
+        "name": "বাংলা",
+        "english_name": "Bengali",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "লিও"
+        }
+      },
+      {
+        "iso_3166_1": "IR",
+        "iso_639_1": "fa",
+        "name": "فارسی",
+        "english_name": "Persian",
+        "data": {
+          "homepage": "",
+          "overview": "پارتیبان، صاحب یک کافه، به همراه خانواده‌اش در هیماچال پرادش زندگی می‌کند. اوضاع برای او وقتی که سر راه یک کارتل مواد مخدر قرار می‌گیرد، به طرز عجیبی تغییر می‌کند.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "لئو"
+        }
+      },
+      {
+        "iso_3166_1": "JP",
+        "iso_639_1": "ja",
+        "name": "日本語",
+        "english_name": "Japanese",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "レオ"
+        }
+      },
+      {
+        "iso_3166_1": "IN",
+        "iso_639_1": "ml",
+        "name": "മലയാളം",
+        "english_name": "Malayalam",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "ലിയോ"
+        }
+      },
+      {
+        "iso_3166_1": "OR",
+        "iso_639_1": "or",
+        "name": "",
+        "english_name": "Oriya",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "ଲିଓ"
+        }
+      },
+      {
+        "iso_3166_1": "PK",
+        "iso_639_1": "ur",
+        "name": "اردو",
+        "english_name": "Urdu",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "لیو"
+        }
+      },
+      {
+        "iso_3166_1": "HR",
+        "iso_639_1": "hr",
+        "name": "hrvatski",
+        "english_name": "Croatian",
+        "data": {
+          "homepage": "",
+          "overview": "U ovom intenzivnom akcijskom trileru vlasnik kafiéa u bijegu je pred gangsterima koji ga progone.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Leo"
+        }
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "BD",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2023-10-19T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "FR",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2023-10-18T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "GB",
+        "release_dates": [
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Censored (blurred violence)",
+            "release_date": "2023-10-20T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2023-10-30T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IN",
+        "release_dates": [
+          {
+            "certification": "UA",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2023-10-19T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "UA",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Netflix",
+            "release_date": "2023-11-24T00:00:00.000Z",
+            "type": 4
+          },
+          {
+            "certification": "UA",
+            "descriptors": [],
+            "iso_639_1": "en",
+            "note": "Netflix",
+            "release_date": "2023-12-12T00:00:00.000Z",
+            "type": 4
+          },
+          {
+            "certification": "UA",
+            "descriptors": [],
+            "iso_639_1": "ml",
+            "note": "Netflix",
+            "release_date": "2023-10-19T00:00:00.000Z",
+            "type": 4
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "JP",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2023-10-20T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "MY",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2023-10-19T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "NR",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Premiere show",
+            "release_date": "2023-09-18T00:00:00.000Z",
+            "type": 2
+          },
+          {
+            "certification": "NR",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2023-10-19T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "R",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Netflix",
+            "release_date": "2023-11-28T00:00:00.000Z",
+            "type": 4
+          },
+          {
+            "certification": "R",
+            "descriptors": [],
+            "iso_639_1": "en",
+            "note": "Netflix",
+            "release_date": "2023-12-12T00:00:00.000Z",
+            "type": 4
+          }
+        ]
+      }
+    ]
+  }
+}

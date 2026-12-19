@@ -1,0 +1,228 @@
+{
+  "adult": false,
+  "backdrop_path": "/yzoC6v2geTu3jbwuVuEZSYcmQJc.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 28,
+      "name": "Action"
+    },
+    {
+      "id": 10749,
+      "name": "Romance"
+    }
+  ],
+  "homepage": "",
+  "id": 78664,
+  "imdb_id": "tt6827584",
+  "origin_country": [
+    "IN"
+  ],
+  "original_language": "ta",
+  "original_title": "ப்ரியமுடன்",
+  "overview": "Vasanth, the son of a wealthy businessman, falls in love with Priya when he visits Rajasthan. He impersonates a man named Vasanth Kumar, who had saved her life before, to get closer to Priya.",
+  "popularity": 0.4122,
+  "poster_path": "/4i5KE2A31HAk6uAhWo1RXmJwZSi.jpg",
+  "production_companies": [
+    {
+      "id": 7140,
+      "logo_path": null,
+      "name": "Lakshmi Movie Makers",
+      "origin_country": "IN"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "IN",
+      "name": "India"
+    }
+  ],
+  "release_date": "1998-06-12",
+  "revenue": 0,
+  "runtime": 149,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Tamil",
+      "iso_639_1": "ta",
+      "name": "தமிழ்"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Priyamudan",
+  "video": false,
+  "vote_average": 7.7,
+  "vote_count": 6,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91547,
+        "known_for_department": "Acting",
+        "name": "Vijay",
+        "original_name": "விஜய்",
+        "popularity": 3.2271,
+        "profile_path": "/zbQ1sDRVRHkroWwvrnqYKMerl66.jpg",
+        "cast_id": 3,
+        "character": "Vasanth",
+        "credit_id": "52fe49acc3a368484e138197",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 544871,
+        "known_for_department": "Acting",
+        "name": "Kausalya",
+        "original_name": "Kausalya",
+        "popularity": 0.753,
+        "profile_path": "/5Z4ZsXTacp0S95ysiNLqOTkotXv.jpg",
+        "cast_id": 4,
+        "character": "Priya",
+        "credit_id": "52fe49adc3a368484e13819b",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 130111,
+        "known_for_department": "Acting",
+        "name": "Nassar",
+        "original_name": "Nassar",
+        "popularity": 2.018,
+        "profile_path": "/p3I0tSQY3C5qZW3NzFfbpjKPNL6.jpg",
+        "cast_id": 5,
+        "character": "CBI officer",
+        "credit_id": "52fe49adc3a368484e13819f",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1470926,
+        "known_for_department": "Acting",
+        "name": "Sujith Sagar",
+        "original_name": "Sujith Sagar",
+        "popularity": 0.1342,
+        "profile_path": null,
+        "cast_id": 6,
+        "character": "",
+        "credit_id": "5564e15a92514141c700255a",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237603,
+        "known_for_department": "Acting",
+        "name": "Manivannan",
+        "original_name": "Manivannan",
+        "popularity": 0.8066,
+        "profile_path": "/nJSRTgpgTpczHaD8bpSjGPOfQje.jpg",
+        "cast_id": 7,
+        "character": "",
+        "credit_id": "5564e165c3a368740e0047c1",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 580786,
+        "known_for_department": "Acting",
+        "name": "T. P. Gajendran",
+        "original_name": "T. P. Gajendran",
+        "popularity": 0.3245,
+        "profile_path": "/10h53qLsCAazRdm8Bei1i3ZjSPo.jpg",
+        "cast_id": 8,
+        "character": "",
+        "credit_id": "5564e16dc3a36806c80028f2",
+        "order": 5
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 141075,
+        "known_for_department": "Sound",
+        "name": "Deva",
+        "original_name": "Deva",
+        "popularity": 0.6565,
+        "profile_path": "/nmqZFoKHq52PpAgkd1wdjO11ne.jpg",
+        "credit_id": "52fe49acc3a368484e13818d",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 584853,
+        "known_for_department": "Directing",
+        "name": "Vincent Selva",
+        "original_name": "Vincent Selva",
+        "popularity": 0.254,
+        "profile_path": null,
+        "credit_id": "52fe49acc3a368484e138193",
+        "department": "Directing",
+        "job": "Director"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt6827584",
+    "wikidata_id": "Q7246497",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "IN",
+        "title": "பிரியமுடன்",
+        "type": "alternative spelling"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "Vasanth, the son of a wealthy businessman, falls in love with Priya when he visits Rajasthan. He impersonates a man named Vasanth Kumar, who had saved her life before, to get closer to Priya.",
+          "runtime": 149,
+          "tagline": "",
+          "title": "Priyamudan"
+        }
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "IN",
+        "release_dates": [
+          {
+            "certification": "U",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1998-06-12T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  }
+}

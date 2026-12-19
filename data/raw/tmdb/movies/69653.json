@@ -1,0 +1,416 @@
+{
+  "adult": false,
+  "backdrop_path": "/88D5pSq2BRckkV1fjkGzyUjZTAv.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "homepage": "",
+  "id": 69653,
+  "imdb_id": "tt2778674",
+  "origin_country": [
+    "IN"
+  ],
+  "original_language": "ta",
+  "original_title": "பத்ரி",
+  "overview": "Badri (Vijay) is a troublemaker and a source of heartburn for his father (Kitty). So the father pins his hopes on his elder son, Vetri (Riyaz Khan), to win the kickboxing championship. Janu (Bhumika Chawla), Badri's neighbour, is in love with him but it is just one-sided as Badri considers her a good friend and a source of money (and since her dad is a garage owner, his gateway to new cars to impress the other girls). He falls in love with Mamathi (Monal), a rich girl, and poses as a rich guy to impress her. But he soon realises his mistakes and when his brother becomes bedridden, he decides to redeem himself in his father's eyes by fighting in the championship match. He finally redeems himself by defeating his opponent and at the same time, accepts Janu's love.",
+  "popularity": 0.8706,
+  "poster_path": "/vywiSMBCsnXyWTwSD5KcYKkviYM.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "IN",
+      "name": "India"
+    }
+  ],
+  "release_date": "2001-04-16",
+  "revenue": 0,
+  "runtime": 160,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Tamil",
+      "iso_639_1": "ta",
+      "name": "தமிழ்"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Badri",
+  "video": false,
+  "vote_average": 5.8,
+  "vote_count": 15,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91547,
+        "known_for_department": "Acting",
+        "name": "Vijay",
+        "original_name": "விஜய்",
+        "popularity": 3.2271,
+        "profile_path": "/zbQ1sDRVRHkroWwvrnqYKMerl66.jpg",
+        "cast_id": 1,
+        "character": "Badri",
+        "credit_id": "52fe47d3c3a368484e0db9b5",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 120429,
+        "known_for_department": "Acting",
+        "name": "Bhumika Chawla",
+        "original_name": "Bhumika Chawla",
+        "popularity": 1.191,
+        "profile_path": "/bHYS02elIbafREPXW77aTWgN58f.jpg",
+        "cast_id": 3,
+        "character": "Janu",
+        "credit_id": "52fe47d3c3a368484e0db9b9",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 583940,
+        "known_for_department": "Acting",
+        "name": "Riyaz Khan",
+        "original_name": "Riyaz Khan",
+        "popularity": 0.6672,
+        "profile_path": "/pBfhSNnoYnCvleiuYurhN8xkBuV.jpg",
+        "cast_id": 6,
+        "character": "",
+        "credit_id": "52fe47d3c3a368484e0db9c9",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 583979,
+        "known_for_department": "Acting",
+        "name": "Monal",
+        "original_name": "Monal",
+        "popularity": 0.5553,
+        "profile_path": "/cPIlHL9Jis8I2t6PWCrysUlvzoy.jpg",
+        "cast_id": 7,
+        "character": "",
+        "credit_id": "52fe47d3c3a368484e0db9cd",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 85523,
+        "known_for_department": "Acting",
+        "name": "Vivek",
+        "original_name": "Vivek",
+        "popularity": 1.9574,
+        "profile_path": "/bewezDUvFZ3I4vUsHUyTTZl9e2D.jpg",
+        "cast_id": 8,
+        "character": "",
+        "credit_id": "52fe47d3c3a368484e0db9d1",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 544873,
+        "known_for_department": "Acting",
+        "name": "Dhamu",
+        "original_name": "Dhamu",
+        "popularity": 0.5015,
+        "profile_path": "/rM6NCyB4oqZdcGrKbfIHyAjnSDJ.jpg",
+        "cast_id": 9,
+        "character": "",
+        "credit_id": "52fe47d3c3a368484e0db9d5",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 582185,
+        "known_for_department": "Acting",
+        "name": "Anu Mohan",
+        "original_name": "Anu Mohan",
+        "popularity": 0.3754,
+        "profile_path": "/iegk5xYmijlwt4ZQApgss4ACz0v.jpg",
+        "cast_id": 10,
+        "character": "",
+        "credit_id": "52fe47d3c3a368484e0db9d9",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1339808,
+        "known_for_department": "Acting",
+        "name": "Kazan Khan",
+        "original_name": "Kazan Khan",
+        "popularity": 0.4677,
+        "profile_path": "/ctbyL99nOf73LkQIFr3qAgRjhTd.jpg",
+        "cast_id": 11,
+        "character": "",
+        "credit_id": "5b090116c3a3683a42000323",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1185281,
+        "known_for_department": "Acting",
+        "name": "Shihan Hussaini",
+        "original_name": "Shihan Hussaini",
+        "popularity": 0.2808,
+        "profile_path": null,
+        "cast_id": 12,
+        "character": "",
+        "credit_id": "5b09012892514146e70001e8",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 237999,
+        "known_for_department": "Acting",
+        "name": "Meena Kumari",
+        "original_name": "Meena Kumari",
+        "popularity": 0.16,
+        "profile_path": "/mCtzgKpQNJeG58k1kl7bY4VMLfT.jpg",
+        "cast_id": 13,
+        "character": "",
+        "credit_id": "5b09016e92514146f10001f7",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2032900,
+        "known_for_department": "Acting",
+        "name": "Bhupinder Singh",
+        "original_name": "Bhupinder Singh",
+        "popularity": 0.2483,
+        "profile_path": null,
+        "cast_id": 14,
+        "character": "",
+        "credit_id": "5b0901b2c3a3683a6000035d",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1336610,
+        "known_for_department": "Acting",
+        "name": "Kitty",
+        "original_name": "Kitty",
+        "popularity": 0.4456,
+        "profile_path": "/djqzmaBMNkzcsYD7GxrhaPgosgD.jpg",
+        "cast_id": 15,
+        "character": "",
+        "credit_id": "5b0901ba92514146e700022a",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 584344,
+        "known_for_department": "Acting",
+        "name": "Malaysia Vasudevan",
+        "original_name": "Malaysia Vasudevan",
+        "popularity": 0.3362,
+        "profile_path": "/uoY0Pa2M39BmOONm1wDfFObNiQV.jpg",
+        "cast_id": 16,
+        "character": "",
+        "credit_id": "5b0901c1c3a3683a4500029d",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1332744,
+        "known_for_department": "Acting",
+        "name": "Alphonsa",
+        "original_name": "Alphonsa",
+        "popularity": 0.3412,
+        "profile_path": "/vDK9P8tsWBQXltSQ5YAsm2SLeTn.jpg",
+        "cast_id": 17,
+        "character": "Item Number",
+        "credit_id": "5b0901d90e0a267c0b0002e8",
+        "order": 13
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 937682,
+        "known_for_department": "Sound",
+        "name": "Ramana Gogula",
+        "original_name": "Ramana Gogula",
+        "popularity": 0.0898,
+        "profile_path": null,
+        "credit_id": "52fe47d3c3a368484e0db9c5",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 937680,
+        "known_for_department": "Directing",
+        "name": "P.A. Arun Prasad",
+        "original_name": "P.A. Arun Prasad",
+        "popularity": 0.2866,
+        "profile_path": null,
+        "credit_id": "52fe47d3c3a368484e0db9bf",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 937680,
+        "known_for_department": "Directing",
+        "name": "P.A. Arun Prasad",
+        "original_name": "P.A. Arun Prasad",
+        "popularity": 0.2866,
+        "profile_path": null,
+        "credit_id": "5b0902170e0a267c11000314",
+        "department": "Writing",
+        "job": "Story"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237681,
+        "known_for_department": "Sound",
+        "name": "Devi Sri Prasad",
+        "original_name": "Devi Sri Prasad",
+        "popularity": 0.4475,
+        "profile_path": "/4Be4HLS7qqbVPfKyA3yHvtpObFc.jpg",
+        "credit_id": "5b09026cc3a3683a4b000234",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 937680,
+        "known_for_department": "Directing",
+        "name": "P.A. Arun Prasad",
+        "original_name": "P.A. Arun Prasad",
+        "popularity": 0.2866,
+        "profile_path": null,
+        "credit_id": "5b09020dc3a3683a3c00039a",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1419808,
+        "known_for_department": "Writing",
+        "name": "Prasanna Kumar",
+        "original_name": "Prasanna Kumar",
+        "popularity": 0.2615,
+        "profile_path": null,
+        "credit_id": "5b0901fc0e0a267c060002f0",
+        "department": "Writing",
+        "job": "Dialogue"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1073535,
+        "known_for_department": "Camera",
+        "name": "Jayanan Vincent",
+        "original_name": "Jayanan Vincent",
+        "popularity": 0.2468,
+        "profile_path": "/h3xXIwndY0bw4ND0gsrmZE0h7rq.jpg",
+        "credit_id": "5b09027c92514146e00002bf",
+        "department": "Camera",
+        "job": "Director of Photography"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt2778674",
+    "wikidata_id": "Q4841125",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "IN",
+        "title": "Badhri",
+        "type": ""
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "Badri (Vijay) is a troublemaker and a source of heartburn for his father (Kitty). So the father pins his hopes on his elder son, Vetri (Riyaz Khan), to win the kickboxing championship. Janu (Bhumika Chawla), Badri's neighbour, is in love with him but it is just one-sided as Badri considers her a good friend and a source of money (and since her dad is a garage owner, his gateway to new cars to impress the other girls). He falls in love with Mamathi (Monal), a rich girl, and poses as a rich guy to impress her. But he soon realises his mistakes and when his brother becomes bedridden, he decides to redeem himself in his father's eyes by fighting in the championship match. He finally redeems himself by defeating his opponent and at the same time, accepts Janu's love.",
+          "runtime": 160,
+          "tagline": "",
+          "title": "Badri"
+        }
+      },
+      {
+        "iso_3166_1": "CH",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "homepage": "",
+          "overview": "Бадри – сын владельца столовой и брат начинающего кикбоксера – ведёт беззаботную жизнь со своими друзьями по колледжу и не осознаёт важности образования. Каждый раз, когда он попадает в беду, Джанаки, подруга детства, выручает его и во всём поддерживает. Джану влюблена в Бадри, но он об этом даже не догадывается. Он увлечен Маммати, богатой девушкой из частного колледжа. Чтобы завоевать её, Бадри всё сильнее запутывается во лжи. А в это время тучи сгущаются не только над ним, но и над всей его семьей...",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Бадри"
+        }
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "IN",
+        "release_dates": [
+          {
+            "certification": "U",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2001-04-16T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  }
+}

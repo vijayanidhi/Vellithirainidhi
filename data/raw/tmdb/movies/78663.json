@@ -1,0 +1,215 @@
+{
+  "adult": false,
+  "backdrop_path": "/nMDPYfUILZbbFgiTLmjLVR5DP5u.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 10749,
+      "name": "Romance"
+    }
+  ],
+  "homepage": "",
+  "id": 78663,
+  "imdb_id": "tt4976496",
+  "origin_country": [
+    "IN"
+  ],
+  "original_language": "ta",
+  "original_title": "Nilaave Vaa",
+  "overview": "Nilaave Vaa starring by vijay and suvalakshmi. Siluvai (Vijay) is the son of Vinu Chakravarthy. They are Christians living in a fishing village. In another town, Perumaal (Jaiganesh) is the father to Sangeetha (Suvalakshmi) and Gauri. Suvluksmi comes to the small fishing village. Raghuvaran is proposed (and later engaged) to marry her.However, Gauri, falls in love with Siluvai's friend and after hearing that their father Jaiganesh doesn't want to accept the Hindu-Christian marriage, she decides to elope with her lover. This leads to the break up of Sangeetha and Siluvai's love...",
+  "popularity": 0.2758,
+  "poster_path": "/5agZjsvX3TLXmkShCsoPhmZKEiA.jpg",
+  "production_companies": [],
+  "production_countries": [],
+  "release_date": "1998-08-14",
+  "revenue": 0,
+  "runtime": 140,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Tamil",
+      "iso_639_1": "ta",
+      "name": "தமிழ்"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Nilaave Vaa",
+  "video": false,
+  "vote_average": 6.0,
+  "vote_count": 1,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91547,
+        "known_for_department": "Acting",
+        "name": "Vijay",
+        "original_name": "விஜய்",
+        "popularity": 3.2271,
+        "profile_path": "/zbQ1sDRVRHkroWwvrnqYKMerl66.jpg",
+        "cast_id": 4,
+        "character": "Siluvai",
+        "credit_id": "52fe49acc3a368484e13815b",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 584727,
+        "known_for_department": "Acting",
+        "name": "Suvalakshmi",
+        "original_name": "Suvalakshmi",
+        "popularity": 0.673,
+        "profile_path": "/lwQn2fTzLdedf0r9pLSCCRAm0xn.jpg",
+        "cast_id": 5,
+        "character": "Sangeetha",
+        "credit_id": "52fe49acc3a368484e13815f",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 238021,
+        "known_for_department": "Acting",
+        "name": "Vinu Chakravarthy",
+        "original_name": "Vinu Chakravarthy",
+        "popularity": 1.5348,
+        "profile_path": "/o83gIfpvnPe4wPTtUTwA7JImqQd.jpg",
+        "cast_id": 6,
+        "character": "Cruz",
+        "credit_id": "52fe49acc3a368484e138163",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237697,
+        "known_for_department": "Acting",
+        "name": "Raghuvaran",
+        "original_name": "ரகுவரன்",
+        "popularity": 1.3623,
+        "profile_path": "/z6IJ61kEaU6cjBHVX2eqxL2nnMx.jpg",
+        "cast_id": 7,
+        "character": "Siva",
+        "credit_id": "52fe49acc3a368484e138167",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 584695,
+        "known_for_department": "Acting",
+        "name": "Sanghavi",
+        "original_name": "Sanghavi",
+        "popularity": 0.4581,
+        "profile_path": "/9b3ui7wmI4gSk7MZiLayzRns6Cp.jpg",
+        "cast_id": 8,
+        "character": "Pilomina",
+        "credit_id": "52fe49acc3a368484e13816b",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 544888,
+        "known_for_department": "Acting",
+        "name": "Charle",
+        "original_name": "Charle",
+        "popularity": 0.7973,
+        "profile_path": "/fprDHhsu4TJsoUKycYZ6GZ8nqZ6.jpg",
+        "cast_id": 13,
+        "character": "Kilipas",
+        "credit_id": "53b406ee0e0a26598c00ca81",
+        "order": 5
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 545007,
+        "known_for_department": "Production",
+        "name": "K. T. Kunjumon",
+        "original_name": "K. T. Kunjumon",
+        "popularity": 0.5145,
+        "profile_path": "/poOsO2uzAM9pEU9qXJ9y7vZZ9dI.jpg",
+        "credit_id": "52fe49acc3a368484e138171",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 110297,
+        "known_for_department": "Sound",
+        "name": "Vidyasagar",
+        "original_name": "Vidyasagar",
+        "popularity": 0.408,
+        "profile_path": "/f0mzntGkD90Brbg0db7w8WCPGIT.jpg",
+        "credit_id": "52fe49acc3a368484e138157",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 584471,
+        "known_for_department": "Directing",
+        "name": "A. Venkatesh",
+        "original_name": "A. Venkatesh",
+        "popularity": 0.8069,
+        "profile_path": "/la7CFlGa7UA7kaZ0Iu7fYJk9gDb.jpg",
+        "credit_id": "52fe49acc3a368484e13817b",
+        "department": "Directing",
+        "job": "Director"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt4976496",
+    "wikidata_id": "Q7036824",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "alternative_titles": {
+    "titles": []
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "Nilaave Vaa starring by vijay and suvalakshmi. Siluvai (Vijay) is the son of Vinu Chakravarthy. They are Christians living in a fishing village. In another town, Perumaal (Jaiganesh) is the father to Sangeetha (Suvalakshmi) and Gauri. Suvluksmi comes to the small fishing village. Raghuvaran is proposed (and later engaged) to marry her.However, Gauri, falls in love with Siluvai's friend and after hearing that their father Jaiganesh doesn't want to accept the Hindu-Christian marriage, she decides to elope with her lover. This leads to the break up of Sangeetha and Siluvai's love...",
+          "runtime": 140,
+          "tagline": "",
+          "title": ""
+        }
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "IN",
+        "release_dates": [
+          {
+            "certification": "U",
+            "descriptors": [],
+            "iso_639_1": "ta",
+            "note": "",
+            "release_date": "1998-08-14T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  }
+}

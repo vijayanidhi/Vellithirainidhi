@@ -1,0 +1,348 @@
+{
+  "adult": false,
+  "backdrop_path": "/qOPCRl6Sc6vQ1IQ3gor5ywNiKZ2.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "homepage": "",
+  "id": 69655,
+  "imdb_id": "tt7562630",
+  "origin_country": [
+    "IN"
+  ],
+  "original_language": "ta",
+  "original_title": "மின்சார கண்ணா",
+  "overview": "Indira hates men and only employs women in her company and personal staff. Kasi enters her life as a driver and soon, one by one, his entire family starts working in the same household.",
+  "popularity": 0.7863,
+  "poster_path": "/mGWZsE7GWnXd4q8Cnz1Q7ikTgnk.jpg",
+  "production_companies": [
+    {
+      "id": 18267,
+      "logo_path": null,
+      "name": "K.R.G. Movies International",
+      "origin_country": "IN"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "IN",
+      "name": "India"
+    }
+  ],
+  "release_date": "1999-09-09",
+  "revenue": 0,
+  "runtime": 160,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Tamil",
+      "iso_639_1": "ta",
+      "name": "தமிழ்"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Minsara Kanna",
+  "video": false,
+  "vote_average": 6.5,
+  "vote_count": 5,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91547,
+        "known_for_department": "Acting",
+        "name": "Vijay",
+        "original_name": "விஜய்",
+        "popularity": 3.2271,
+        "profile_path": "/zbQ1sDRVRHkroWwvrnqYKMerl66.jpg",
+        "cast_id": 3,
+        "character": "Kannan",
+        "credit_id": "52fe47d3c3a368484e0dba27",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 237709,
+        "known_for_department": "Acting",
+        "name": "Rambha",
+        "original_name": "Rambha",
+        "popularity": 0.9061,
+        "profile_path": "/hrJSSIEr5f5je2XHmnYVDF52vvn.jpg",
+        "cast_id": 4,
+        "character": "Priya",
+        "credit_id": "52fe47d3c3a368484e0dba2b",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 82078,
+        "known_for_department": "Acting",
+        "name": "Khusbhu Sundar",
+        "original_name": "Khusbhu Sundar",
+        "popularity": 1.9425,
+        "profile_path": "/cu6ABz6a7iR1hLlCvBUzDSM2vag.jpg",
+        "cast_id": 5,
+        "character": "Indra Devi",
+        "credit_id": "52fe47d3c3a368484e0dba2f",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237603,
+        "known_for_department": "Acting",
+        "name": "Manivannan",
+        "original_name": "Manivannan",
+        "popularity": 0.8066,
+        "profile_path": "/nJSRTgpgTpczHaD8bpSjGPOfQje.jpg",
+        "cast_id": 6,
+        "character": "Mani",
+        "credit_id": "52fe47d3c3a368484e0dba33",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 544874,
+        "known_for_department": "Acting",
+        "name": "Karan",
+        "original_name": "Karan",
+        "popularity": 0.469,
+        "profile_path": "/dBhs5LYQdenf7PmAs9jJ8Z6b6WR.jpg",
+        "cast_id": 7,
+        "character": "Karan",
+        "credit_id": "52fe47d3c3a368484e0dba37",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 93194,
+        "known_for_department": "Directing",
+        "name": "K. S. Ravikumar",
+        "original_name": "K. S. Ravikumar",
+        "popularity": 1.0657,
+        "profile_path": "/8dUdM3sFvL4aXnDtLJJCkDMNEbo.jpg",
+        "cast_id": 8,
+        "character": "",
+        "credit_id": "52fe47d3c3a368484e0dba3b",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237628,
+        "known_for_department": "Acting",
+        "name": "Mansoor Ali Khan",
+        "original_name": "Mansoor Ali Khan",
+        "popularity": 0.6837,
+        "profile_path": "/bXNi9n6Y4dz85xdLnjxquKHleuZ.jpg",
+        "cast_id": 9,
+        "character": "Vedhachalam",
+        "credit_id": "52fe47d3c3a368484e0dba3f",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 478543,
+        "known_for_department": "Acting",
+        "name": "Manobala",
+        "original_name": "Manobala",
+        "popularity": 0.9381,
+        "profile_path": "/4t48EbCeJ2urMGv7LsTfcEA68A7.jpg",
+        "cast_id": 10,
+        "character": "",
+        "credit_id": "5ef89a4613af5f0034591dbc",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 585109,
+        "known_for_department": "Acting",
+        "name": "Mahendran",
+        "original_name": "Mahendran",
+        "popularity": 1.068,
+        "profile_path": "/eqv9gaikHJkzrTA78VdWxVcnbyo.jpg",
+        "cast_id": 12,
+        "character": "Vetri",
+        "credit_id": "602e57662cde98003e2fee14",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2154270,
+        "known_for_department": "Acting",
+        "name": "Monica Castelino",
+        "original_name": "Monica Castelino",
+        "popularity": 0.3882,
+        "profile_path": "/81oJIsu1qzOhtPmY3klsPPxCI0k.jpg",
+        "cast_id": 18,
+        "character": "Ishwarya",
+        "credit_id": "63d98313a9117f00b2ec8119",
+        "order": 9
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1124720,
+        "known_for_department": "Production",
+        "name": "K. R. Ganghadaran",
+        "original_name": "K. R. Ganghadaran",
+        "popularity": 0.0926,
+        "profile_path": null,
+        "credit_id": "62375c232efe4e001b2ee23e",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 93194,
+        "known_for_department": "Directing",
+        "name": "K. S. Ravikumar",
+        "original_name": "K. S. Ravikumar",
+        "popularity": 1.0657,
+        "profile_path": "/8dUdM3sFvL4aXnDtLJJCkDMNEbo.jpg",
+        "credit_id": "62375be8209f18001b5fde7d",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 141075,
+        "known_for_department": "Sound",
+        "name": "Deva",
+        "original_name": "Deva",
+        "popularity": 0.6565,
+        "profile_path": "/nmqZFoKHq52PpAgkd1wdjO11ne.jpg",
+        "credit_id": "62375bf38ac3d0001bbbb242",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 582187,
+        "known_for_department": "Editing",
+        "name": "Thanigachalam",
+        "original_name": "Thanigachalam",
+        "popularity": 0.0861,
+        "profile_path": null,
+        "credit_id": "62375c422efe4e0075327ced",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1106921,
+        "known_for_department": "Camera",
+        "name": "Ashok Rajan",
+        "original_name": "Ashok Rajan",
+        "popularity": 0.1849,
+        "profile_path": null,
+        "credit_id": "62375c3334e152007347ce42",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 93194,
+        "known_for_department": "Directing",
+        "name": "K. S. Ravikumar",
+        "original_name": "K. S. Ravikumar",
+        "popularity": 1.0657,
+        "profile_path": "/8dUdM3sFvL4aXnDtLJJCkDMNEbo.jpg",
+        "credit_id": "52fe47d3c3a368484e0dba23",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1729413,
+        "known_for_department": "Writing",
+        "name": "Na. Muthukumar",
+        "original_name": "நா. முத்துக்குமார்",
+        "popularity": 0.8891,
+        "profile_path": "/4jvZoNdFkce2UjbnqGm1idjBWx2.jpg",
+        "credit_id": "602890e8d861af00405709c8",
+        "department": "Writing",
+        "job": "Lyricist"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt7562630",
+    "wikidata_id": "Q6869426",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "alternative_titles": {
+    "titles": []
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "Indira hates men and only employs women in her company and personal staff. Kasi enters her life as a driver and soon, one by one, his entire family starts working in the same household.",
+          "runtime": 160,
+          "tagline": "",
+          "title": "Minsara Kanna"
+        }
+      },
+      {
+        "iso_3166_1": "IT",
+        "iso_639_1": "it",
+        "name": "Italiano",
+        "english_name": "Italian",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "IN",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1999-09-09T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "adult": false,
+  "backdrop_path": "/kqDJiBnDZzsTyRZyF5giO9rvD8P.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 28,
+      "name": "Action"
+    },
+    {
+      "id": 10749,
+      "name": "Romance"
+    }
+  ],
+  "homepage": "",
+  "id": 78659,
+  "imdb_id": "tt0331642",
+  "origin_country": [
+    "IN"
+  ],
+  "original_language": "ta",
+  "original_title": "ரசிகன்",
+  "overview": "Vijay and Anitha secretly love each other but are unable to confess their love for each other. Her father realises this and tries to separate the two. However, fate has other plans in store.",
+  "popularity": 0.5205,
+  "poster_path": "/nouT9OZUcqUmMNDZt6SWoh1evVO.jpg",
+  "production_companies": [],
+  "production_countries": [],
+  "release_date": "1994-07-08",
+  "revenue": 0,
+  "runtime": 140,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Tamil",
+      "iso_639_1": "ta",
+      "name": "தமிழ்"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Rasigan",
+  "video": false,
+  "vote_average": 9.0,
+  "vote_count": 1,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91547,
+        "known_for_department": "Acting",
+        "name": "Vijay",
+        "original_name": "விஜய்",
+        "popularity": 3.2271,
+        "profile_path": "/zbQ1sDRVRHkroWwvrnqYKMerl66.jpg",
+        "cast_id": 2,
+        "character": "Vijay",
+        "credit_id": "52fe49acc3a368484e1380a9",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 584695,
+        "known_for_department": "Acting",
+        "name": "Sanghavi",
+        "original_name": "Sanghavi",
+        "popularity": 0.4581,
+        "profile_path": "/9b3ui7wmI4gSk7MZiLayzRns6Cp.jpg",
+        "cast_id": 3,
+        "character": "Anitha Raghavan",
+        "credit_id": "52fe49acc3a368484e1380ad",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237638,
+        "known_for_department": "Acting",
+        "name": "Vijayakumar",
+        "original_name": "Vijayakumar",
+        "popularity": 1.2404,
+        "profile_path": "/vCgyfUV09TyWOq30Yh2xPmQ0zhi.jpg",
+        "cast_id": 4,
+        "character": "Raghavan",
+        "credit_id": "52fe49acc3a368484e1380b1",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 584248,
+        "known_for_department": "Acting",
+        "name": "Srividya",
+        "original_name": "Srividya",
+        "popularity": 0.9921,
+        "profile_path": "/iQ5uS9zImGAGSXVW97t7tY871Q9.jpg",
+        "cast_id": 5,
+        "character": "Bhagyalakshmi",
+        "credit_id": "52fe49acc3a368484e1380b5",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 552989,
+        "known_for_department": "Acting",
+        "name": "Manorama",
+        "original_name": "Manorama",
+        "popularity": 1.0673,
+        "profile_path": "/cykXsswggS5kwnDnJjZx3x8SYLa.jpg",
+        "cast_id": 6,
+        "character": "Vijay's grandmother",
+        "credit_id": "52fe49acc3a368484e1380b9",
+        "order": 4
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237631,
+        "known_for_department": "Directing",
+        "name": "S. A. Chandrasekhar",
+        "original_name": "S. A. Chandrasekhar",
+        "popularity": 1.1378,
+        "profile_path": "/eEdj8pVV4AVjTKpsv0FURc9txix.jpg",
+        "credit_id": "52fe49acc3a368484e1380a5",
+        "department": "Directing",
+        "job": "Director"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0331642",
+    "wikidata_id": "Q7295040",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "alternative_titles": {
+    "titles": []
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "Vijay and Anitha secretly love each other but are unable to confess their love for each other. Her father realises this and tries to separate the two. However, fate has other plans in store.",
+          "runtime": 140,
+          "tagline": "",
+          "title": "Rasigan"
+        }
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "IN",
+        "release_dates": [
+          {
+            "certification": "U",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1994-07-08T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  }
+}

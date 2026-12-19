@@ -1,0 +1,705 @@
+{
+  "adult": false,
+  "backdrop_path": "/ntHGUdeosYWniQbYc13Gm2jAL3c.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 14,
+      "name": "Fantasy"
+    },
+    {
+      "id": 28,
+      "name": "Action"
+    },
+    {
+      "id": 12,
+      "name": "Adventure"
+    }
+  ],
+  "homepage": "",
+  "id": 330420,
+  "imdb_id": "tt3803860",
+  "origin_country": [
+    "IN"
+  ],
+  "original_language": "ta",
+  "original_title": "புலி",
+  "overview": "A virtuous soldier Magadheera aka Puli (Tiger) vows to save his people from the rule of a cruel queen and her treacherous Marshal. Does good triumph over evil?",
+  "popularity": 0.8807,
+  "poster_path": "/stSvPGauOU75qO17xh1TNpwZPyb.jpg",
+  "production_companies": [
+    {
+      "id": 66758,
+      "logo_path": null,
+      "name": "SKT Studios",
+      "origin_country": ""
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "IN",
+      "name": "India"
+    }
+  ],
+  "release_date": "2015-10-01",
+  "revenue": 0,
+  "runtime": 155,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Tamil",
+      "iso_639_1": "ta",
+      "name": "தமிழ்"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Puli",
+  "video": false,
+  "vote_average": 4.1,
+  "vote_count": 51,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91547,
+        "known_for_department": "Acting",
+        "name": "Vijay",
+        "original_name": "விஜய்",
+        "popularity": 3.2271,
+        "profile_path": "/zbQ1sDRVRHkroWwvrnqYKMerl66.jpg",
+        "cast_id": 0,
+        "character": "Marudheeran / Pulivendhan",
+        "credit_id": "55099e3292514110da003af7",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 109549,
+        "known_for_department": "Acting",
+        "name": "Sridevi",
+        "original_name": "Sridevi",
+        "popularity": 1.3983,
+        "profile_path": "/6wxquADm0CMYMon04uEI48ZiBBf.jpg",
+        "cast_id": 2,
+        "character": "Yavanaraani",
+        "credit_id": "55099f4cc3a3682b4e003ae9",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 389604,
+        "known_for_department": "Acting",
+        "name": "Kichcha Sudeepa",
+        "original_name": "Sudeep",
+        "popularity": 0.7401,
+        "profile_path": "/8c5TYgGwbkcQkvC3ZlTU41OfYBN.jpg",
+        "cast_id": 1,
+        "character": "Thalapathy Jalatharangan",
+        "credit_id": "55099f4292514110da003b25",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 85883,
+        "known_for_department": "Acting",
+        "name": "Shruti Haasan",
+        "original_name": "Shruti Haasan",
+        "popularity": 1.1409,
+        "profile_path": "/1zYJuSccSA45VVBdgozpRcL99Rd.jpg",
+        "cast_id": 5,
+        "character": "Pavazhamalli",
+        "credit_id": "55099f609251413c71001ecf",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 237967,
+        "known_for_department": "Acting",
+        "name": "Hansika Motwani",
+        "original_name": "Hansika Motwani",
+        "popularity": 0.8749,
+        "profile_path": "/3xCuu8Wwj8TCCtYjVTiXt1nGTtn.jpg",
+        "cast_id": 6,
+        "character": "Princess Manthagini",
+        "credit_id": "55099f67c3a3682b4c003c44",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 85722,
+        "known_for_department": "Acting",
+        "name": "Prabhu",
+        "original_name": "பிரபு",
+        "popularity": 2.0296,
+        "profile_path": "/1ZG65sdJaLrHjTAme5ETZMyqgnM.jpg",
+        "cast_id": 3,
+        "character": "Vembunathan",
+        "credit_id": "55099f5392514110cc003a25",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237638,
+        "known_for_department": "Acting",
+        "name": "Vijayakumar",
+        "original_name": "Vijayakumar",
+        "popularity": 1.2404,
+        "profile_path": "/vCgyfUV09TyWOq30Yh2xPmQ0zhi.jpg",
+        "cast_id": 4,
+        "character": "The Vedhalam King",
+        "credit_id": "55099f5892514110dd003ade",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 478546,
+        "known_for_department": "Acting",
+        "name": "Sathyan",
+        "original_name": "Sathyan Sivakumar",
+        "popularity": 0.6203,
+        "profile_path": "/11dbFufMpNyhPsZc6X8NYjMqe9X.jpg",
+        "cast_id": 11,
+        "character": "Sama",
+        "credit_id": "55099f8592514122d20007c3",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1114589,
+        "known_for_department": "Acting",
+        "name": "Thambi Ramaiah",
+        "original_name": "Thambi Ramaiah",
+        "popularity": 0.5893,
+        "profile_path": "/murNGZdySdA7uKgLBeMwOK4wEdg.jpg",
+        "cast_id": 7,
+        "character": "Kodangi",
+        "credit_id": "55099f6bc3a36834a1001843",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 503842,
+        "known_for_department": "Acting",
+        "name": "Aadukalam Naren",
+        "original_name": "Adukalam Naren",
+        "popularity": 0.5907,
+        "profile_path": "/w3a6Qwh6pbnU2j7vJlzpyc2r7Dw.jpg",
+        "cast_id": 8,
+        "character": "Pavazhamalli's Father",
+        "credit_id": "55099f7092514110ca003b49",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1114582,
+        "known_for_department": "Acting",
+        "name": "Nandita Swetha",
+        "original_name": "Nandita Swetha",
+        "popularity": 0.446,
+        "profile_path": "/9PWBdThyj768kMKVq5vbv0p8FFF.jpg",
+        "cast_id": 23,
+        "character": "Puspha",
+        "credit_id": "562db5b29251414ab7007abd",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1326583,
+        "known_for_department": "Acting",
+        "name": "Joe Malloori",
+        "original_name": "Joe Malloori",
+        "popularity": 0.1802,
+        "profile_path": "/sVDaus7uWRGjburG9SJwp86didH.jpg",
+        "cast_id": 9,
+        "character": "Herbalist",
+        "credit_id": "55099f78c3a3682b4e003aef",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 120949,
+        "known_for_department": "Acting",
+        "name": "Karunas",
+        "original_name": "Karunas",
+        "popularity": 0.6986,
+        "profile_path": "/dnh00MeOyiWFQ21l5az3UVJ5rhp.jpg",
+        "cast_id": 13,
+        "character": "Sooran",
+        "credit_id": "55099fab92514110cc003a34",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 969328,
+        "known_for_department": "Acting",
+        "name": "Imman Annachi",
+        "original_name": "Imman Annachi",
+        "popularity": 0.5399,
+        "profile_path": "/6VrN0psypcaNoaOYGDgsJ3n2ii8.jpg",
+        "cast_id": 14,
+        "character": "Peter @ Beta",
+        "credit_id": "55099fb0c3a36834a100184c",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1069468,
+        "known_for_department": "Acting",
+        "name": "Robo Shankar",
+        "original_name": "Robo Shankar",
+        "popularity": 0.3454,
+        "profile_path": "/jjKdriPFYRaniZDlWlIw6ctdHqC.jpg",
+        "cast_id": 15,
+        "character": "Albert @ Alpha",
+        "credit_id": "55099fb7c3a3685393003a44",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1182186,
+        "known_for_department": "Acting",
+        "name": "Vidyullekha Raman",
+        "original_name": "Vidyullekha Raman",
+        "popularity": 0.7641,
+        "profile_path": "/shYIb0u7bGOrgxvXJxkZosCCmeW.jpg",
+        "cast_id": 16,
+        "character": "Einstein Kamalakshi @ Gamma",
+        "credit_id": "55099fbc92514110cc003a38",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1336630,
+        "known_for_department": "Acting",
+        "name": "Jasper",
+        "original_name": "Jasper",
+        "popularity": 0.1278,
+        "profile_path": null,
+        "cast_id": 17,
+        "character": "Jalatharangan's Assistant",
+        "credit_id": "55099fcfc3a3682b430036fc",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 583977,
+        "known_for_department": "Acting",
+        "name": "Ajay Rathnam",
+        "original_name": "Ajay Rathnam",
+        "popularity": 0.3378,
+        "profile_path": "/rp3JaGD554QTNzd7fAoKg742nq2.jpg",
+        "cast_id": 10,
+        "character": "",
+        "credit_id": "55099f7d92514110cc003a2f",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1328508,
+        "known_for_department": "Acting",
+        "name": "Jangiri Madhumitha",
+        "original_name": "Jangiri Madhumitha",
+        "popularity": 0.6141,
+        "profile_path": "/62c1TdbMUmvHGl7RACZBdZuOi8C.jpg",
+        "cast_id": 25,
+        "character": "Tharagamangalam",
+        "credit_id": "566423789251412d7b007e5d",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1631288,
+        "known_for_department": "Acting",
+        "name": "Raveena Daha",
+        "original_name": "Raveena Daha",
+        "popularity": 0.5068,
+        "profile_path": "/yecUwdWWcLoujjGupsDsivVJn4H.jpg",
+        "cast_id": 38,
+        "character": "",
+        "credit_id": "60547a4f8cfcc7006a3b744e",
+        "order": 19
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 585292,
+        "known_for_department": "Acting",
+        "name": "Junior Balaiah",
+        "original_name": "Junior Balaiah",
+        "popularity": 0.2505,
+        "profile_path": "/ebi1vWUmFgCtXW6UuHYgRVExEtL.jpg",
+        "cast_id": 41,
+        "character": "",
+        "credit_id": "6543426ee1ad79012c90fba9",
+        "order": 20
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1666865,
+        "known_for_department": "Art",
+        "name": "T. Muthuraj",
+        "original_name": "T. Muthuraj",
+        "popularity": 0.2233,
+        "profile_path": "/86jGL7jOgLuVf8pUxHtX1sZ2KKZ.jpg",
+        "credit_id": "60e146074ca6760075013a95",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 223148,
+        "known_for_department": "Camera",
+        "name": "Natarajan Subramaniam",
+        "original_name": "Natarajan Subramaniam",
+        "popularity": 0.8742,
+        "profile_path": "/1sKmgVKSw8qJUzBTJGvL45wlDss.jpg",
+        "credit_id": "550af7c69251414689001c45",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 587744,
+        "known_for_department": "Directing",
+        "name": "Chimbu Deven",
+        "original_name": "Chimbu Deven",
+        "popularity": 0.322,
+        "profile_path": "/76oPinp6cYaYPYyA9OuwKWY89Us.jpg",
+        "credit_id": "55099fe1c3a3682b4600373c",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 37242,
+        "known_for_department": "Editing",
+        "name": "Sreekar Prasad",
+        "original_name": "Sreekar Prasad",
+        "popularity": 0.3936,
+        "profile_path": "/cHpDtVlleMlplodhKmjPCGqaAFS.jpg",
+        "credit_id": "55099ffa92514130660033c3",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2112051,
+        "known_for_department": "Production",
+        "name": "Red Dot Pawan",
+        "original_name": "Red Dot Pawan",
+        "popularity": 0.0899,
+        "profile_path": null,
+        "credit_id": "61e17b6ea0b6b5006559a7f9",
+        "department": "Production",
+        "job": "Publicist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1306569,
+        "known_for_department": "Production",
+        "name": "P. T. Selvakumar",
+        "original_name": "P. T. Selvakumar",
+        "popularity": 0.04,
+        "profile_path": null,
+        "credit_id": "5c833146c3a36839d4d0e4be",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1263976,
+        "known_for_department": "Production",
+        "name": "Shibu Thameens",
+        "original_name": "Shibu Thameens",
+        "popularity": 0.1558,
+        "profile_path": "/arV6Or06UOy258LUrvL5LHPTfwA.jpg",
+        "credit_id": "5c83314fc3a3684e8fd9627d",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 587744,
+        "known_for_department": "Directing",
+        "name": "Chimbu Deven",
+        "original_name": "Chimbu Deven",
+        "popularity": 0.322,
+        "profile_path": "/76oPinp6cYaYPYyA9OuwKWY89Us.jpg",
+        "credit_id": "5c83316a92514127661da52b",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237681,
+        "known_for_department": "Sound",
+        "name": "Devi Sri Prasad",
+        "original_name": "Devi Sri Prasad",
+        "popularity": 0.4475,
+        "profile_path": "/4Be4HLS7qqbVPfKyA3yHvtpObFc.jpg",
+        "credit_id": "5c8331730e0a2642fb61fac7",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2260793,
+        "known_for_department": "Crew",
+        "name": "Pradit Seeluem",
+        "original_name": "Pradit Seeluem",
+        "popularity": 0.0183,
+        "profile_path": null,
+        "credit_id": "5c833183c3a3684e8fd962e1",
+        "department": "Crew",
+        "job": "Choreographer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1681214,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Chaitanya Rao",
+        "original_name": "Chaitanya Rao",
+        "popularity": 0.0226,
+        "profile_path": null,
+        "credit_id": "5c8331970e0a264305612482",
+        "department": "Costume & Make-Up",
+        "job": "Costume Design"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1672612,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Deepali Noor",
+        "original_name": "Deepali Noor",
+        "popularity": 0.1545,
+        "profile_path": null,
+        "credit_id": "5c83319f0e0a26430a61b958",
+        "department": "Costume & Make-Up",
+        "job": "Costume Design"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 8733,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Manish Malhotra",
+        "original_name": "Manish Malhotra",
+        "popularity": 0.4337,
+        "profile_path": "/su2Eyoth6koDZ3QfJPkawpr7Wiq.jpg",
+        "credit_id": "5c8331a8c3a3684e8fd96314",
+        "department": "Costume & Make-Up",
+        "job": "Costume Design"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1337026,
+        "known_for_department": "Crew",
+        "name": "Dhilip Subbarayan",
+        "original_name": "Dhilip Subbarayan",
+        "popularity": 0.3161,
+        "profile_path": "/e3d1D4gaGAiopxtIRzktQhEUkik.jpg",
+        "credit_id": "5c8331b3925141277a1ddbdd",
+        "department": "Crew",
+        "job": "Stunt Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 92508,
+        "known_for_department": "Crew",
+        "name": "Lee Whittaker",
+        "original_name": "Lee Whittaker",
+        "popularity": 0.5557,
+        "profile_path": "/xDcxHYWmK2O5MFGrmMd3DAPMUn5.jpg",
+        "credit_id": "5c8331db925141291919462b",
+        "department": "Crew",
+        "job": "Stunt Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1785033,
+        "known_for_department": "Crew",
+        "name": "Sunil Rodrigues",
+        "original_name": "Sunil Rodrigues",
+        "popularity": 0.1853,
+        "profile_path": null,
+        "credit_id": "5c8331e3c3a3684e98d8eb92",
+        "department": "Crew",
+        "job": "Stunt Coordinator"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt3803860",
+    "wikidata_id": "Q18703181",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "alternative_titles": {
+    "titles": []
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "A virtuous soldier Magadheera aka Puli (Tiger) vows to save his people from the rule of a cruel queen and her treacherous Marshal. Does good triumph over evil?",
+          "runtime": 155,
+          "tagline": "",
+          "title": "Puli"
+        }
+      },
+      {
+        "iso_3166_1": "DK",
+        "iso_639_1": "da",
+        "name": "dansk",
+        "english_name": "Danish",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "IN",
+        "iso_639_1": "ta",
+        "name": "தமிழ்",
+        "english_name": "Tamil",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "GR",
+        "iso_639_1": "el",
+        "name": "Ελληνικά",
+        "english_name": "Greek",
+        "data": {
+          "homepage": "",
+          "overview": "Ο Marudheeran (Vijay) είναι ο υιοθετημένος γιος του επικεφαλής του χωριού Vembunathan (Prabhu) Από νεαρή ηλικία, παρατηρεί τις αγριότητες που διαπράττονται τακτικά στους κατοίκους του χωριού από μια ομάδα ανθρώπων από το γειτονικό βασίλειο της Vedhalapuram που ονομάζονται Vedhalams, οι οποίοι έχουν υπερφυσικές δυνάμεις Όταν ενηλικειώνεται, αρχίζει να προστατεύει τους χωρικούς από τους Vedhalams, κερδίζοντας τον σεβασμό των χωρικών By bollywood-home com Team",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Marudheeran est élevé dans un village vivant sous la domination oppressive d'un groupe monstrueux doté de pouvoirs surnaturels et appelé les 'Vedalam'. Quand sa femme est enlevée pour être sacrifiée par le commandant en chef  des 'Vedalam',  Marudheeran se rend à leur forteresse afin de délivrer sa bien-aimée et de mettre fin à la tyrannie .",
+          "runtime": 0,
+          "tagline": "Dans un royaume où règne le mal, Vijay arrive comme l'unique lueur d'espoir.",
+          "title": "Le tigre"
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "马鲁迪朗是村长凡布那顿所领养的孩子，生长在一个名叫维郎那罗的部落中。从小，马鲁迪朗就发现村子受一群名叫维它拉族的恶魔所迫害，当小马鲁迪朗挺身而出时，姊姊却因救他而牺牲。长大后，与青梅竹马的帕薇玛莉相恋，正当一切都渐入佳境时，帕薇玛莉却被突来的恶魔给抓走，村子被摧毁，凡布那顿被杀，马鲁迪朗誓言要讨回一切，与两位同伴一同踏上了旅途，在途中遇见了许多奇人奇事，还解开了自己的身世之谜。究竟马鲁迪朗发现了什么？会不会平安救回帕薇玛莉呢？",
+          "runtime": 155,
+          "tagline": "",
+          "title": "老虎"
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "馬魯迪朗是村長凡布那頓所領養的孩子，生長在一個名叫維郎那羅的部落中。從小，馬魯迪朗就發現村子受一群名叫維它拉族的惡魔所迫害，當小馬魯迪朗挺身而出時，姊姊卻因救他而犧牲。長大後，與青梅竹馬的帕薇瑪莉相戀，正當一切都漸入佳境時，帕薇瑪莉卻被突來的惡魔給抓走，村子被摧毀，凡布那頓被殺，馬魯迪朗誓言要討回一切，與兩位同伴一同踏上了旅途，在途中遇見了許多奇人奇事，還解開了自己的身世之謎。究竟馬魯迪朗發現了什麼？會不會平安救回帕薇瑪莉呢？",
+          "runtime": 0,
+          "tagline": "",
+          "title": "老虎"
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "homepage": "",
+          "overview": "Клан демонов Ветал во главе с королевой Яваной, мигрировав из островов Агхори, вторгается на земли мирных жителей деревни и заседает там на долгие годы, подчинив под свою власть простой люд. Староста деревни Вембунатан пытается освободить своих жителей от угнетения злобных монстров, которым чужды жалость и сострадание, но всякий раз его попытки терпят крах. Единственным, кто способен подарить своему народу свободу, является храбрый воин Марудхира, который не знал бы о своём предназначении, если бы веталы не похитили его молодую жену Паваламалли. Марудхира тут же бросается на поиски своей жены, прихватив себе в помощники говорящую птицу Суру, и двух своих друзей. Но прежде чем попасть в Королевство веталов, бравому воину предстоит встретиться с черепахой - мудрецом Мачакудан, который во спасение девушки задаёт Марудхире и его помощникам загадки, разгадав которые они смогут вызволить из лап смерти похищенную, и навсегда освободить жителей деревни от гнёта веталов.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Тигр"
+        }
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "IN",
+        "release_dates": [
+          {
+            "certification": "U",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2015-10-01T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  }
+}

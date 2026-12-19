@@ -1,0 +1,280 @@
+{
+  "adult": false,
+  "backdrop_path": "/zdOFWg5nEDMisfQcYVadXhmETV6.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 28,
+      "name": "Action"
+    }
+  ],
+  "homepage": "",
+  "id": 504050,
+  "imdb_id": "tt0319583",
+  "origin_country": [
+    "IN"
+  ],
+  "original_language": "ta",
+  "original_title": "இது எங்கள் நீதி",
+  "overview": "Ithu Engal Neethi is a 1988 Indian Tamil film, directed by S. A. Chandrasekhar and produced by S. S. Neelakandan and Shoba Chandrasekhar. The film stars Ramki, Radhika, Ramki and Vani Viswanath in lead roles. The film had musical score by Ilayaraja.",
+  "popularity": 0.6626,
+  "poster_path": "/6SHzbbwALxnXkkekwSZv7ucbs4.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "IN",
+      "name": "India"
+    }
+  ],
+  "release_date": "1988-02-12",
+  "revenue": 0,
+  "runtime": 140,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Tamil",
+      "iso_639_1": "ta",
+      "name": "தமிழ்"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Ithu Engal Neethi",
+  "video": false,
+  "vote_average": 10.0,
+  "vote_count": 1,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 584286,
+        "known_for_department": "Acting",
+        "name": "Ramki",
+        "original_name": "Ramki",
+        "popularity": 0.7524,
+        "profile_path": "/vLlfDwmoNzQJsmuVQezZbJyb387.jpg",
+        "cast_id": 5,
+        "character": "",
+        "credit_id": "5a7d65650e0a263e79003bff",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 562177,
+        "known_for_department": "Acting",
+        "name": "Radhika Sarathkumar",
+        "original_name": "Radhika Sarathkumar",
+        "popularity": 1.6046,
+        "profile_path": "/kEKzT8HAJw8lfFUtWWd0SoQ9kC9.jpg",
+        "cast_id": 6,
+        "character": "",
+        "credit_id": "5a7d65890e0a263e8b003ede",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 131262,
+        "known_for_department": "Acting",
+        "name": "Nizhalgal Ravi",
+        "original_name": "Nizhalgal Ravi",
+        "popularity": 1.5809,
+        "profile_path": "/g62k2PPCRcet0PhagJxS3rFTpdK.jpg",
+        "cast_id": 7,
+        "character": "",
+        "credit_id": "5a7d659e92514155040039f9",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1165600,
+        "known_for_department": "Acting",
+        "name": "Vani Viswanath",
+        "original_name": "Vani Viswanath",
+        "popularity": 0.8637,
+        "profile_path": "/gQ6u4Wlw3auhgHVJ5I9cYDvGy9n.jpg",
+        "cast_id": 8,
+        "character": "",
+        "credit_id": "5a7d65a9c3a368447d0037fe",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1326963,
+        "known_for_department": "Acting",
+        "name": "Raja",
+        "original_name": "Raja",
+        "popularity": 0.581,
+        "profile_path": "/5QolNxIgKhcucjkv8ncSLXAV6xZ.jpg",
+        "cast_id": 9,
+        "character": "",
+        "credit_id": "5a7d65b5c3a3684465003f3d",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 581073,
+        "known_for_department": "Acting",
+        "name": "S. S. Chandran",
+        "original_name": "S. S. Chandran",
+        "popularity": 0.847,
+        "profile_path": "/53Hi0yYiD2keVPVwmCtyMcPfpAS.jpg",
+        "cast_id": 10,
+        "character": "",
+        "credit_id": "5a7d65ce0e0a263e7c003e62",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91547,
+        "known_for_department": "Acting",
+        "name": "Vijay",
+        "original_name": "விஜய்",
+        "popularity": 3.2271,
+        "profile_path": "/zbQ1sDRVRHkroWwvrnqYKMerl66.jpg",
+        "cast_id": 12,
+        "character": "Child Artist",
+        "credit_id": "5a7d66220e0a263e7f003ea3",
+        "order": 6
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237631,
+        "known_for_department": "Directing",
+        "name": "S. A. Chandrasekhar",
+        "original_name": "S. A. Chandrasekhar",
+        "popularity": 1.1378,
+        "profile_path": "/eEdj8pVV4AVjTKpsv0FURc9txix.jpg",
+        "credit_id": "5a7d64ec925141550e0038c0",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237631,
+        "known_for_department": "Directing",
+        "name": "S. A. Chandrasekhar",
+        "original_name": "S. A. Chandrasekhar",
+        "popularity": 1.1378,
+        "profile_path": "/eEdj8pVV4AVjTKpsv0FURc9txix.jpg",
+        "credit_id": "5a7d64f3c3a3684475003bf1",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237631,
+        "known_for_department": "Directing",
+        "name": "S. A. Chandrasekhar",
+        "original_name": "S. A. Chandrasekhar",
+        "popularity": 1.1378,
+        "profile_path": "/eEdj8pVV4AVjTKpsv0FURc9txix.jpg",
+        "credit_id": "5a7d64e20e0a263e7c003d80",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 584852,
+        "known_for_department": "Production",
+        "name": "Shoba Chandrasekhar",
+        "original_name": "Shoba Chandrasekhar",
+        "popularity": 0.5131,
+        "profile_path": "/gHpUf1i6DUSKRFTkDtjHFxLRXUF.jpg",
+        "credit_id": "5a7d6547925141550700360d",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 76888,
+        "known_for_department": "Sound",
+        "name": "Ilaiyaraaja",
+        "original_name": "Ilaiyaraaja",
+        "popularity": 1.2504,
+        "profile_path": "/eBiHTgm2cbOl9uIO3Q21UrLx9hF.jpg",
+        "credit_id": "5a7d64fd0e0a263e7c003d93",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0319583",
+    "wikidata_id": "Q17495723",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "IN",
+        "title": "Idhu Engal Needhi",
+        "type": "Tamil"
+      },
+      {
+        "iso_3166_1": "IN",
+        "title": "Ithu Engal Needhi",
+        "type": "Tamil"
+      },
+      {
+        "iso_3166_1": "IN",
+        "title": "Idhu Engal Neethi",
+        "type": "Tamil"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "Ithu Engal Neethi is a 1988 Indian Tamil film, directed by S. A. Chandrasekhar and produced by S. S. Neelakandan and Shoba Chandrasekhar. The film stars Ramki, Radhika, Ramki and Vani Viswanath in lead roles. The film had musical score by Ilayaraja.",
+          "runtime": 140,
+          "tagline": "",
+          "title": "Ithu Engal Neethi"
+        }
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "IN",
+        "release_dates": [
+          {
+            "certification": "UA",
+            "descriptors": [],
+            "iso_639_1": "ta",
+            "note": "",
+            "release_date": "1988-02-12T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  }
+}

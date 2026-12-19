@@ -1,0 +1,224 @@
+{
+  "adult": false,
+  "backdrop_path": "/dqiOkY9gH2S9e2fkTQsx3I2HETe.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 10749,
+      "name": "Romance"
+    }
+  ],
+  "homepage": "",
+  "id": 78643,
+  "imdb_id": "tt0318357",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Chandralekha",
+  "overview": "Chandralekha starring by vijay and Vanitha vijayakumar. An orthodox brahmin girl falls in love with Muslim boy Rahim. Their families don't accept it. Meanwhile, the lovers try to run away from everybody, but are caught by militants in the forest.They are rescued from the militants by the police and brought safely to the village. Finally they overcome all of their problems thanks to their love. The message of the movie is that love should be beyond religion, caste, and creed.",
+  "popularity": 0.3932,
+  "poster_path": "/r4bPITC7T0WdkjD5um6fWFGGDZY.jpg",
+  "production_companies": [],
+  "production_countries": [],
+  "release_date": "1995-10-01",
+  "revenue": 0,
+  "runtime": 0,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "Chandralekha",
+  "video": false,
+  "vote_average": 4.2,
+  "vote_count": 2,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91547,
+        "known_for_department": "Acting",
+        "name": "Vijay",
+        "original_name": "விஜய்",
+        "popularity": 3.2271,
+        "profile_path": "/zbQ1sDRVRHkroWwvrnqYKMerl66.jpg",
+        "cast_id": 3,
+        "character": "Rahim",
+        "credit_id": "52fe49acc3a368484e137d55",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 584801,
+        "known_for_department": "Acting",
+        "name": "Vanitha Vijayakumar",
+        "original_name": "Vanitha Vijayakumar",
+        "popularity": 0.4949,
+        "profile_path": "/6DKNbDYrCbQlvezkgtmTOQE3bxm.jpg",
+        "cast_id": 4,
+        "character": "",
+        "credit_id": "52fe49acc3a368484e137d59",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 544874,
+        "known_for_department": "Acting",
+        "name": "Karan",
+        "original_name": "Karan",
+        "popularity": 0.469,
+        "profile_path": "/dBhs5LYQdenf7PmAs9jJ8Z6b6WR.jpg",
+        "cast_id": 5,
+        "character": "",
+        "credit_id": "52fe49acc3a368484e137d5d",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 584125,
+        "known_for_department": "Acting",
+        "name": "Ponnambalam",
+        "original_name": "Ponnambalam",
+        "popularity": 0.9679,
+        "profile_path": "/x4Y8MqXrxcxxEXME4CgifzbwiW6.jpg",
+        "cast_id": 6,
+        "character": "",
+        "credit_id": "5564d4dbc3a36806c8002790",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237629,
+        "known_for_department": "Acting",
+        "name": "Sarath Babu",
+        "original_name": "Sarath Babu",
+        "popularity": 0.7208,
+        "profile_path": "/giugWi2EV6GYxmrkn4XKgyvjRGp.jpg",
+        "cast_id": 7,
+        "character": "",
+        "credit_id": "5564d4e2c3a368071f0026ec",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 584255,
+        "known_for_department": "Acting",
+        "name": "Jaishankar",
+        "original_name": "Jaishankar",
+        "popularity": 0.9439,
+        "profile_path": "/D87nTUHqaiURQMfPNMiFrA7ZRz.jpg",
+        "cast_id": 8,
+        "character": "",
+        "credit_id": "5564d4e9925141130e006a90",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91549,
+        "known_for_department": "Acting",
+        "name": "Vadivelu",
+        "original_name": "Vadivelu",
+        "popularity": 1.9367,
+        "profile_path": "/sgrnhPeUBocXnFVdCx0NJ5QCOFb.jpg",
+        "cast_id": 9,
+        "character": "",
+        "credit_id": "5564d4efc3a368740e00462e",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 140468,
+        "known_for_department": "Acting",
+        "name": "Senthil",
+        "original_name": "Senthil",
+        "popularity": 1.1209,
+        "profile_path": "/4p0yBgR0tmfVi8evBBG5epJtVIs.jpg",
+        "cast_id": 10,
+        "character": "",
+        "credit_id": "5564d4f692514144e80015ee",
+        "order": 7
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 76888,
+        "known_for_department": "Sound",
+        "name": "Ilaiyaraaja",
+        "original_name": "Ilaiyaraaja",
+        "popularity": 1.2504,
+        "profile_path": "/eBiHTgm2cbOl9uIO3Q21UrLx9hF.jpg",
+        "credit_id": "52fe49acc3a368484e137d4b",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 584800,
+        "known_for_department": "Directing",
+        "name": "Nambirajan",
+        "original_name": "Nambirajan",
+        "popularity": 0.1021,
+        "profile_path": null,
+        "credit_id": "52fe49acc3a368484e137d51",
+        "department": "Directing",
+        "job": "Director"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0318357",
+    "wikidata_id": "Q5071397",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "alternative_titles": {
+    "titles": []
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "Chandralekha starring by vijay and Vanitha vijayakumar. An orthodox brahmin girl falls in love with Muslim boy Rahim. Their families don't accept it. Meanwhile, the lovers try to run away from everybody, but are caught by militants in the forest.They are rescued from the militants by the police and brought safely to the village. Finally they overcome all of their problems thanks to their love. The message of the movie is that love should be beyond religion, caste, and creed.",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "IN",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1995-10-01T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  }
+}

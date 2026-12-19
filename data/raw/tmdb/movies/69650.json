@@ -1,0 +1,538 @@
+{
+  "adult": false,
+  "backdrop_path": "/mXyqtRLVWoxKpw01hK4DjTPVcOt.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 28,
+      "name": "Action"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "homepage": "",
+  "id": 69650,
+  "imdb_id": "tt2326107",
+  "origin_country": [
+    "IN"
+  ],
+  "original_language": "ta",
+  "original_title": "யூத்",
+  "overview": "On his wedding day, Shiva (Vijay) discovers that his cousin and bride, Aruna, has run away because she does not want to marry a cook. But he takes it lightly and moves to Chennai with the girl's brother (Shyam Ganesh) to look for a job. One night, he saves Sandya from some goons. In gratitude, she kisses him. Shiva starts to fall in love with Sandya. After several occasions where they bumped into each other, Shiva harbours hope that she too reciprocates his affections.",
+  "popularity": 0.8484,
+  "poster_path": "/1qwP8Y9zWFHW8r0RJ47iINjEfKy.jpg",
+  "production_companies": [
+    {
+      "id": 105940,
+      "logo_path": null,
+      "name": "Lakshmi Productions",
+      "origin_country": "IN"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "IN",
+      "name": "India"
+    }
+  ],
+  "release_date": "2002-07-19",
+  "revenue": 0,
+  "runtime": 160,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Tamil",
+      "iso_639_1": "ta",
+      "name": "தமிழ்"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Youth",
+  "video": false,
+  "vote_average": 6.0,
+  "vote_count": 13,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91547,
+        "known_for_department": "Acting",
+        "name": "Vijay",
+        "original_name": "விஜய்",
+        "popularity": 3.2271,
+        "profile_path": "/zbQ1sDRVRHkroWwvrnqYKMerl66.jpg",
+        "cast_id": 1,
+        "character": "Shiva",
+        "credit_id": "52fe47d3c3a368484e0db937",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 85523,
+        "known_for_department": "Acting",
+        "name": "Vivek",
+        "original_name": "Vivek",
+        "popularity": 1.9574,
+        "profile_path": "/bewezDUvFZ3I4vUsHUyTTZl9e2D.jpg",
+        "cast_id": 2,
+        "character": "Kandhasamy",
+        "credit_id": "52fe47d3c3a368484e0db93b",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237638,
+        "known_for_department": "Acting",
+        "name": "Vijayakumar",
+        "original_name": "Vijayakumar",
+        "popularity": 1.2404,
+        "profile_path": "/vCgyfUV09TyWOq30Yh2xPmQ0zhi.jpg",
+        "cast_id": 13,
+        "character": "Shiva's uncle",
+        "credit_id": "566d5d59c3a36834c100b221",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1033426,
+        "known_for_department": "Acting",
+        "name": "Yugendran",
+        "original_name": "Yugendran",
+        "popularity": 0.2924,
+        "profile_path": "/rp11uukH0gA8nEXN04QWU6UvEuR.jpg",
+        "cast_id": 5,
+        "character": "Pratap",
+        "credit_id": "5564e4dbc3a36806c800296f",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237603,
+        "known_for_department": "Acting",
+        "name": "Manivannan",
+        "original_name": "Manivannan",
+        "popularity": 0.8066,
+        "profile_path": "/nJSRTgpgTpczHaD8bpSjGPOfQje.jpg",
+        "cast_id": 18,
+        "character": "Sandhya's father",
+        "credit_id": "602e68b9ad87f7003e93d706",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 545009,
+        "known_for_department": "Acting",
+        "name": "Cochin Haneefa",
+        "original_name": "Cochin Haneefa",
+        "popularity": 0.9197,
+        "profile_path": "/mWh9nTl1uyRkwg9jbC5RCUclPOx.jpg",
+        "cast_id": 19,
+        "character": "Dhanushkodi",
+        "credit_id": "602e68cdc3bffe004136ab5c",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 545014,
+        "known_for_department": "Acting",
+        "name": "Sindhu Menon",
+        "original_name": "Sindhu Menon",
+        "popularity": 0.4858,
+        "profile_path": "/uTC9XyDNdAYU99vFRUBA6KBkuVW.jpg",
+        "cast_id": 20,
+        "character": "Aruna",
+        "credit_id": "602e68eed55c3d003e1f985d",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 545011,
+        "known_for_department": "Acting",
+        "name": "Kalairani",
+        "original_name": "Kalairani",
+        "popularity": 0.5621,
+        "profile_path": "/lfA66R05zwvNHsLCl3KbvYHmM24.jpg",
+        "cast_id": 21,
+        "character": "Aruna's mom",
+        "credit_id": "602e6901db4ed600416dc7f0",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 141705,
+        "known_for_department": "Acting",
+        "name": "Simran",
+        "original_name": "சிம்ரன்",
+        "popularity": 1.7943,
+        "profile_path": "/ujgbn3yLtLLWuqLUvnt8fAhqSUM.jpg",
+        "cast_id": 4,
+        "character": "Item number for the song \"Aal Thotta Boopathy\"",
+        "credit_id": "52fe47d3c3a368484e0db93f",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 581084,
+        "known_for_department": "Acting",
+        "name": "Madhan Bob",
+        "original_name": "Madhan Bob",
+        "popularity": 0.6153,
+        "profile_path": "/7RVFJFEjOwKShYcCypmbUjIOtI3.jpg",
+        "cast_id": 22,
+        "character": "Interviewer",
+        "credit_id": "602e693d0f3655003f274925",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1399204,
+        "known_for_department": "Acting",
+        "name": "Bosskey",
+        "original_name": "Bosskey",
+        "popularity": 0.1073,
+        "profile_path": null,
+        "cast_id": 23,
+        "character": "Giri",
+        "credit_id": "602e694c223e20003f98a604",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 584702,
+        "known_for_department": "Acting",
+        "name": "Fathima Babu",
+        "original_name": "Fathima Babu",
+        "popularity": 0.514,
+        "profile_path": "/pEAUTnvuSysqTF3dpkS7tlblNdu.jpg",
+        "cast_id": 24,
+        "character": "Sandhya's mother",
+        "credit_id": "602e6964c3bffe004136ad1f",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 580891,
+        "known_for_department": "Acting",
+        "name": "Pandu",
+        "original_name": "Pandu",
+        "popularity": 0.7276,
+        "profile_path": "/rMp0TKuuKkQ49EcHIEsLP4vjozz.jpg",
+        "cast_id": 25,
+        "character": "",
+        "credit_id": "602e69af8e2ba6003d15aef5",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 585342,
+        "known_for_department": "Acting",
+        "name": "Muthukalai",
+        "original_name": "Muthukalai",
+        "popularity": 0.42,
+        "profile_path": "/viUGSXh2YftvLF4nGq3KewsYmRA.jpg",
+        "cast_id": 26,
+        "character": "",
+        "credit_id": "602e7186d55c3d003f1f62e1",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1429181,
+        "known_for_department": "Acting",
+        "name": "Bonda Mani",
+        "original_name": "Bonda Mani",
+        "popularity": 0.4812,
+        "profile_path": "/fog2Rfki4yuqDZzCF6GKG7T4QDX.jpg",
+        "cast_id": 27,
+        "character": "",
+        "credit_id": "602e7222d55c3d003e1fab49",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 223148,
+        "known_for_department": "Camera",
+        "name": "Natarajan Subramaniam",
+        "original_name": "Natarajan Subramaniam",
+        "popularity": 0.8742,
+        "profile_path": "/1sKmgVKSw8qJUzBTJGvL45wlDss.jpg",
+        "cast_id": 14,
+        "character": "Customer asking for Rani magazine",
+        "credit_id": "566d5e299251412dbc006187",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 560039,
+        "known_for_department": "Directing",
+        "name": "Mysskin",
+        "original_name": "Mysskin",
+        "popularity": 1.038,
+        "profile_path": "/2g65eG5FBh9oOMAhxpfk5T6um6A.jpg",
+        "cast_id": 28,
+        "character": "",
+        "credit_id": "602e722bcedac4004052a9e4",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 237995,
+        "known_for_department": "Acting",
+        "name": "Diya",
+        "original_name": "Diya",
+        "popularity": 0.2691,
+        "profile_path": "/2CXd7K4vfL36e0ntqW4kIHa6lrP.jpg",
+        "cast_id": 29,
+        "character": "",
+        "credit_id": "602e723ae86017003d01ae72",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1509985,
+        "known_for_department": "Crew",
+        "name": "Sridhar",
+        "original_name": "Sridhar",
+        "popularity": 0.2214,
+        "profile_path": null,
+        "cast_id": 30,
+        "character": "",
+        "credit_id": "602e7283223e20003e984699",
+        "order": 19
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1329460,
+        "known_for_department": "Acting",
+        "name": "Cell Murugan",
+        "original_name": "Cell Murugan",
+        "popularity": 0.4682,
+        "profile_path": "/iPG3k08Bs4mIIr3KWv2kvuIvvBZ.jpg",
+        "cast_id": 32,
+        "character": "Thief",
+        "credit_id": "68fe64b33474360a26fb6f4e",
+        "order": 20
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 6390372,
+        "known_for_department": "Acting",
+        "name": "Shaheen Khan",
+        "original_name": "Shaheen Khan",
+        "popularity": 0.0793,
+        "profile_path": null,
+        "cast_id": 33,
+        "character": "Sandhya",
+        "credit_id": "6a7242421a72da9ca1358eb6",
+        "order": 21
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 584853,
+        "known_for_department": "Directing",
+        "name": "Vincent Selva",
+        "original_name": "Vincent Selva",
+        "popularity": 0.254,
+        "profile_path": null,
+        "credit_id": "5564e4edc3a368740e00481c",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 225317,
+        "known_for_department": "Sound",
+        "name": "Mani Sharma",
+        "original_name": "Mani Sharma",
+        "popularity": 0.3352,
+        "profile_path": "/99QZjwoHVgDxH6FJ5apNNaS0aAP.jpg",
+        "credit_id": "566d5cebc3a3683f5600a9f3",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 582192,
+        "known_for_department": "Writing",
+        "name": "Prasanna Kumar Bejawada",
+        "original_name": "Prasanna Kumar Bejawada",
+        "popularity": 0.2369,
+        "profile_path": null,
+        "credit_id": "566d5cff92514169e200b334",
+        "department": "Writing",
+        "job": "Dialogue"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 545004,
+        "known_for_department": "Editing",
+        "name": "V. T. Vijayan",
+        "original_name": "V. T. Vijayan",
+        "popularity": 0.281,
+        "profile_path": "/9n5fOafjQ6YMhEswVmvGVRa0KwE.jpg",
+        "credit_id": "566d5d0fc3a368264700aec1",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 560039,
+        "known_for_department": "Directing",
+        "name": "Mysskin",
+        "original_name": "Mysskin",
+        "popularity": 1.038,
+        "profile_path": "/2g65eG5FBh9oOMAhxpfk5T6um6A.jpg",
+        "credit_id": "66b720f96c5b7636cc017ef9",
+        "department": "Directing",
+        "job": "Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2981293,
+        "known_for_department": "Writing",
+        "name": "Kabilan",
+        "original_name": "Kabilan",
+        "popularity": 0.3203,
+        "profile_path": "/8llHDpxKEaltSW7yrabcLj6xRxm.jpg",
+        "credit_id": "602d19dcdb4ed6003e6c6e81",
+        "department": "Writing",
+        "job": "Lyricist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 116923,
+        "known_for_department": "Directing",
+        "name": "Trivikram Srinivas",
+        "original_name": "Trivikram Srinivas",
+        "popularity": 1.0943,
+        "profile_path": "/i8FMmDxo2tXbKyrpAJWxokeClWI.jpg",
+        "credit_id": "602d1a05c3bffe003e3487f4",
+        "department": "Writing",
+        "job": "Original Story"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 223148,
+        "known_for_department": "Camera",
+        "name": "Natarajan Subramaniam",
+        "original_name": "Natarajan Subramaniam",
+        "popularity": 0.8742,
+        "profile_path": "/1sKmgVKSw8qJUzBTJGvL45wlDss.jpg",
+        "credit_id": "602d1a1dd94035003e75eda8",
+        "department": "Camera",
+        "job": "Director of Photography"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt2326107",
+    "wikidata_id": "Q8059159",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "IN",
+        "title": "Youth Tamil",
+        "type": ""
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "On his wedding day, Shiva (Vijay) discovers that his cousin and bride, Aruna, has run away because she does not want to marry a cook. But he takes it lightly and moves to Chennai with the girl's brother (Shyam Ganesh) to look for a job. One night, he saves Sandya from some goons. In gratitude, she kisses him. Shiva starts to fall in love with Sandya. After several occasions where they bumped into each other, Shiva harbours hope that she too reciprocates his affections.",
+          "runtime": 160,
+          "tagline": "",
+          "title": "Youth"
+        }
+      },
+      {
+        "iso_3166_1": "NL",
+        "iso_639_1": "nl",
+        "name": "Nederlands",
+        "english_name": "Dutch; Flemish",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "IN",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2002-07-19T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  }
+}

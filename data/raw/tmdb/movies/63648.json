@@ -1,0 +1,241 @@
+{
+  "adult": false,
+  "backdrop_path": "/1jOqG59qbiFC7bof8qB7aHcxe4L.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 28,
+      "name": "Action"
+    }
+  ],
+  "homepage": "",
+  "id": 63648,
+  "imdb_id": "tt1988733",
+  "origin_country": [
+    "IN"
+  ],
+  "original_language": "ta",
+  "original_title": "நாளைய தீர்ப்பு",
+  "overview": "Mahalakshmi endures abuse from her husband, Arun Mehta, who is unfaithful to her with multiple women. Despite this, Mahalakshmi independently raises her son Vijay. As Vijay grows up, he seeks revenge for his father's wrongdoings.",
+  "popularity": 0.5713,
+  "poster_path": "/4k2p95mNHUrEV3uEll4WUp6Ql4c.jpg",
+  "production_companies": [
+    {
+      "id": 300868,
+      "logo_path": null,
+      "name": "V. V. Creations",
+      "origin_country": "IN"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "IN",
+      "name": "India"
+    }
+  ],
+  "release_date": "1992-12-11",
+  "revenue": 0,
+  "runtime": 140,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Tamil",
+      "iso_639_1": "ta",
+      "name": "தமிழ்"
+    }
+  ],
+  "status": "Released",
+  "tagline": "A violent movie without violence!",
+  "title": "Naalaiya Theerpu",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91547,
+        "known_for_department": "Acting",
+        "name": "Vijay",
+        "original_name": "விஜய்",
+        "popularity": 3.2271,
+        "profile_path": "/zbQ1sDRVRHkroWwvrnqYKMerl66.jpg",
+        "cast_id": 1,
+        "character": "Vijay",
+        "credit_id": "52fe46b4c3a368484e09f4d3",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 237625,
+        "known_for_department": "Acting",
+        "name": "Keerthana",
+        "original_name": "Keerthana",
+        "popularity": 0.5963,
+        "profile_path": "/7jZbuK3sRPDvtp0gMuGFT9Xkl8y.jpg",
+        "cast_id": 2,
+        "character": "Priya",
+        "credit_id": "52fe46b4c3a368484e09f4d7",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237627,
+        "known_for_department": "Acting",
+        "name": "Radha Ravi",
+        "original_name": "Radha Ravi",
+        "popularity": 1.8881,
+        "profile_path": "/tyL3XTRkbJVqyVDIE6dHFmv7R4d.jpg",
+        "cast_id": 4,
+        "character": "Mehta",
+        "credit_id": "52fe46b4c3a368484e09f4df",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237628,
+        "known_for_department": "Acting",
+        "name": "Mansoor Ali Khan",
+        "original_name": "Mansoor Ali Khan",
+        "popularity": 0.6837,
+        "profile_path": "/bXNi9n6Y4dz85xdLnjxquKHleuZ.jpg",
+        "cast_id": 5,
+        "character": "",
+        "credit_id": "52fe46b4c3a368484e09f4e3",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237629,
+        "known_for_department": "Acting",
+        "name": "Sarath Babu",
+        "original_name": "Sarath Babu",
+        "popularity": 0.7208,
+        "profile_path": "/giugWi2EV6GYxmrkn4XKgyvjRGp.jpg",
+        "cast_id": 6,
+        "character": "",
+        "credit_id": "52fe46b4c3a368484e09f4e7",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 583971,
+        "known_for_department": "Acting",
+        "name": "K. R. Vijaya",
+        "original_name": "K. R. Vijaya",
+        "popularity": 0.767,
+        "profile_path": "/w4w3vlKbjswuzEJz3WxdyHfstxe.jpg",
+        "cast_id": 11,
+        "character": "",
+        "credit_id": "52fe46b4c3a368484e09f4fd",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 584248,
+        "known_for_department": "Acting",
+        "name": "Srividya",
+        "original_name": "Srividya",
+        "popularity": 0.9921,
+        "profile_path": "/iQ5uS9zImGAGSXVW97t7tY871Q9.jpg",
+        "cast_id": 12,
+        "character": "",
+        "credit_id": "5338569d9251417daa002ee1",
+        "order": 6
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237631,
+        "known_for_department": "Directing",
+        "name": "S. A. Chandrasekhar",
+        "original_name": "S. A. Chandrasekhar",
+        "popularity": 1.1378,
+        "profile_path": "/eEdj8pVV4AVjTKpsv0FURc9txix.jpg",
+        "credit_id": "52fe46b4c3a368484e09f4ed",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 237633,
+        "known_for_department": "Sound",
+        "name": "Manimekalai",
+        "original_name": "Manimekalai",
+        "popularity": 0.0235,
+        "profile_path": null,
+        "credit_id": "52fe46b4c3a368484e09f4f9",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 584852,
+        "known_for_department": "Production",
+        "name": "Shoba Chandrasekhar",
+        "original_name": "Shoba Chandrasekhar",
+        "popularity": 0.5131,
+        "profile_path": "/gHpUf1i6DUSKRFTkDtjHFxLRXUF.jpg",
+        "credit_id": "53baa17e0e0a2676cf00bb7c",
+        "department": "Production",
+        "job": "Producer"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt1988733",
+    "wikidata_id": "Q6956528",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "alternative_titles": {
+    "titles": []
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "Mahalakshmi endures abuse from her husband, Arun Mehta, who is unfaithful to her with multiple women. Despite this, Mahalakshmi independently raises her son Vijay. As Vijay grows up, he seeks revenge for his father's wrongdoings.",
+          "runtime": 140,
+          "tagline": "A violent movie without violence!",
+          "title": "Naalaiya Theerpu"
+        }
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "IN",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1992-12-11T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  }
+}

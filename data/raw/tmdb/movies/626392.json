@@ -1,0 +1,1668 @@
+{
+  "adult": false,
+  "backdrop_path": "/x1I63Mm5KU2DXjL4HdBy6JaGTms.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 28,
+      "name": "Action"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "homepage": "",
+  "id": 626392,
+  "imdb_id": "tt10579952",
+  "origin_country": [
+    "IN"
+  ],
+  "original_language": "ta",
+  "original_title": "மாஸ்டர்",
+  "overview": "An alcoholic professor is sent to a juvenile school, where he clashes with a gangster, who uses the children of the school for criminal activities.",
+  "popularity": 1.6954,
+  "poster_path": "/wjbOlovDadOdPKkSAMohLCjbIsc.jpg",
+  "production_companies": [
+    {
+      "id": 122084,
+      "logo_path": null,
+      "name": "XB Film Creators",
+      "origin_country": "IN"
+    },
+    {
+      "id": 106088,
+      "logo_path": "/f2fgAWy1lj4fXbxUAjVSmW9oLTV.png",
+      "name": "Seven Screen Studios",
+      "origin_country": "IN"
+    },
+    {
+      "id": 165652,
+      "logo_path": null,
+      "name": "B4U Motion Pictures",
+      "origin_country": "IN"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "IN",
+      "name": "India"
+    }
+  ],
+  "release_date": "2021-01-13",
+  "revenue": 0,
+  "runtime": 179,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Tamil",
+      "iso_639_1": "ta",
+      "name": "தமிழ்"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Master",
+  "video": false,
+  "vote_average": 6.6,
+  "vote_count": 148,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91547,
+        "known_for_department": "Acting",
+        "name": "Vijay",
+        "original_name": "விஜய்",
+        "popularity": 3.2271,
+        "profile_path": "/zbQ1sDRVRHkroWwvrnqYKMerl66.jpg",
+        "cast_id": 1,
+        "character": "John 'JD' Durairaj",
+        "credit_id": "5d64e59aad50f0044044b18d",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1123766,
+        "known_for_department": "Acting",
+        "name": "Vijay Sethupathi",
+        "original_name": "Vijay Sethupathi",
+        "popularity": 2.3328,
+        "profile_path": "/a3HWdfCAbplrvoMNEJCjnkbqqOo.jpg",
+        "cast_id": 10,
+        "character": "Bhavani / Young Bhavani (voice)",
+        "credit_id": "5df740df26dac1001253c768",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2483439,
+        "known_for_department": "Acting",
+        "name": "Arjun Das",
+        "original_name": "Arjun Das",
+        "popularity": 1.0749,
+        "profile_path": "/20RDzfTjpfRHxLYBfnIYXs7vcri.jpg",
+        "cast_id": 11,
+        "character": "Das",
+        "credit_id": "5df74182a6d9310017db62cf",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1289455,
+        "known_for_department": "Acting",
+        "name": "Malavika Mohanan",
+        "original_name": "മാളവിക മോഹനൻ",
+        "popularity": 1.6257,
+        "profile_path": "/ukA3kk56Eqhn8g42an73CgdpXC5.jpg",
+        "cast_id": 16,
+        "character": "Chaarulatha 'Chaaru' Prasad",
+        "credit_id": "5df741e7d1a89300127b3efc",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 580225,
+        "known_for_department": "Acting",
+        "name": "Andrea Jeremiah",
+        "original_name": "Andrea Jeremiah",
+        "popularity": 0.7255,
+        "profile_path": "/rYuhyicWBWguymMQ5B02IfENdvI.jpg",
+        "cast_id": 14,
+        "character": "Vanathi",
+        "credit_id": "5df741c8a6d9310017db65a6",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 130111,
+        "known_for_department": "Acting",
+        "name": "Nassar",
+        "original_name": "Nassar",
+        "popularity": 2.018,
+        "profile_path": "/p3I0tSQY3C5qZW3NzFfbpjKPNL6.jpg",
+        "cast_id": 22,
+        "character": "College Founder",
+        "credit_id": "5feb11daa14e10003b19a862",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1053909,
+        "known_for_department": "Acting",
+        "name": "Shanthanu Bhagyaraj",
+        "original_name": "Shanthanu Bhagyaraj",
+        "popularity": 1.0523,
+        "profile_path": "/sbNZuxJr7XCCXPxx9lcXMPKVvVF.jpg",
+        "cast_id": 21,
+        "character": "Bhargav",
+        "credit_id": "5feb11bdbf7744003d283aaf",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 585109,
+        "known_for_department": "Acting",
+        "name": "Mahendran",
+        "original_name": "Mahendran",
+        "popularity": 1.068,
+        "profile_path": "/eqv9gaikHJkzrTA78VdWxVcnbyo.jpg",
+        "cast_id": 31,
+        "character": "Young Bhavani",
+        "credit_id": "5feb18f4d7107e003e26278d",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 238028,
+        "known_for_department": "Acting",
+        "name": "N. Azhagamperumal",
+        "original_name": "N. Azhagamperumal",
+        "popularity": 0.5804,
+        "profile_path": "/4Zvtsaxz5ELZ30Zq1g1lBxUNtbt.jpg",
+        "cast_id": 12,
+        "character": "Ambana Samuel",
+        "credit_id": "5df741a3d1a89300127b3d9f",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1256328,
+        "known_for_department": "Acting",
+        "name": "Ciby Bhuvana Chandran",
+        "original_name": "Ciby Bhuvana Chandran",
+        "popularity": 0.3362,
+        "profile_path": "/cdlcVA4f6MxLKVWCy5ekhhmcJmJ.jpg",
+        "cast_id": 79,
+        "character": "Sri",
+        "credit_id": "61b25bfe76eecf00410c2a4b",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1439328,
+        "known_for_department": "Acting",
+        "name": "Kulappulli Leela",
+        "original_name": "Kulappulli Leela",
+        "popularity": 0.5279,
+        "profile_path": "/gLDNxSJVMZa8TuTqpE85SVYr8Zw.jpg",
+        "cast_id": 39,
+        "character": "Juvenile School Cook",
+        "credit_id": "5ffef53742d8a5003c3e46c3",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1435701,
+        "known_for_department": "Acting",
+        "name": "Ramya Subramanian",
+        "original_name": "Ramya Subramanian",
+        "popularity": 0.3796,
+        "profile_path": "/uJI9a92xsiiO4whIdT9oUnQioEX.jpg",
+        "cast_id": 13,
+        "character": "Ramya",
+        "credit_id": "5df741b8a6d9310017db652b",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2149797,
+        "known_for_department": "Acting",
+        "name": "Gouri G Kishan",
+        "original_name": "Gouri G Kishan",
+        "popularity": 0.7711,
+        "profile_path": "/mYfNk1j2yDFNcHCJ3WHHHz39QxI.jpg",
+        "cast_id": 17,
+        "character": "Savitha",
+        "credit_id": "5df741f965686e001886b5e8",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 584241,
+        "known_for_department": "Acting",
+        "name": "Rajesh",
+        "original_name": "ராஜேஷ்",
+        "popularity": 1.2564,
+        "profile_path": "/pojZM4IDKCLlUGeTJ5z7Ld9QSxG.jpg",
+        "cast_id": 70,
+        "character": "College Staff",
+        "credit_id": "60341052798c9400431fc78f",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 583956,
+        "known_for_department": "Acting",
+        "name": "Mahanadhi Shankar",
+        "original_name": "Mahanadhi Shankar",
+        "popularity": 0.552,
+        "profile_path": "/wt3qjVGqdIKhOch6rB0kjxRFjr0.jpg",
+        "cast_id": 38,
+        "character": "Thulukanam",
+        "credit_id": "5ffef52190cf51003c4d52e8",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2934043,
+        "known_for_department": "Acting",
+        "name": "Arun Alexander",
+        "original_name": "Arun Alexander",
+        "popularity": 0.3117,
+        "profile_path": "/kzHkYJCOnFFWF1uTms5IwZkclc9.jpg",
+        "cast_id": 36,
+        "character": "Essaki",
+        "credit_id": "5ffe388d223e20003eaecaa4",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2036689,
+        "known_for_department": "Acting",
+        "name": "Thangapandiyan",
+        "original_name": "Pandian",
+        "popularity": 0.3284,
+        "profile_path": "/5mns25s87Ld0rFxhgxyaJ6GitBr.jpg",
+        "cast_id": 80,
+        "character": "P. C. Arumugam",
+        "credit_id": "61b25c9fa2423200607028ef",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1489947,
+        "known_for_department": "Acting",
+        "name": "Boxer Dheena",
+        "original_name": "Boxer Dheena",
+        "popularity": 0.5757,
+        "profile_path": "/dlGNV1eKIwvUvlo8FUVkJ8kkQbz.jpg",
+        "cast_id": 33,
+        "character": "Warden",
+        "credit_id": "5feb19a307a808003d8fadff",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1187402,
+        "known_for_department": "Acting",
+        "name": "Ramesh Thilak",
+        "original_name": "Ramesh Thilak",
+        "popularity": 0.6372,
+        "profile_path": "/cZ5RxGzGA5swW0rZwPhPU0yVNTb.jpg",
+        "cast_id": 27,
+        "character": "Juvenile School Warden",
+        "credit_id": "5feb1674c04429003dd65014",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1321712,
+        "known_for_department": "Acting",
+        "name": "Chetan",
+        "original_name": "Chetan",
+        "popularity": 0.7337,
+        "profile_path": "/jE66LoKC6ctmSLitdtIQUOrpTkI.jpg",
+        "cast_id": 29,
+        "character": "Professor",
+        "credit_id": "5feb17098c22c0003f13498a",
+        "order": 19
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2304504,
+        "known_for_department": "Acting",
+        "name": "Mathew Varghese",
+        "original_name": "Mathew Varghese",
+        "popularity": 0.4925,
+        "profile_path": "/yfC4N6Hyj4bM6IVYeZvu4SftdwQ.jpg",
+        "cast_id": 81,
+        "character": "Mathew",
+        "credit_id": "61b25d17006eee001ef24c1b",
+        "order": 20
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3341969,
+        "known_for_department": "Acting",
+        "name": "Ajit Koshy",
+        "original_name": "Ajith Koshy",
+        "popularity": 0.4334,
+        "profile_path": "/qR765VN5mOHfosx23NBMTxWuw6h.jpg",
+        "cast_id": 82,
+        "character": "",
+        "credit_id": "61b25d62da9ef2001d371ecf",
+        "order": 21
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1472819,
+        "known_for_department": "Crew",
+        "name": "Stunt Silva",
+        "original_name": "Stunt Silva",
+        "popularity": 0.5376,
+        "profile_path": "/p6vwbFjAOIAfy6uYKsasZWTItDk.jpg",
+        "cast_id": 83,
+        "character": "",
+        "credit_id": "61b25d7f76eecf0066511e0e",
+        "order": 22
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3341970,
+        "known_for_department": "Acting",
+        "name": "Rahul Kannan",
+        "original_name": "Rahul Kannan",
+        "popularity": 0.031,
+        "profile_path": null,
+        "cast_id": 84,
+        "character": "Rahul",
+        "credit_id": "61b25db360c7510089f3a118",
+        "order": 23
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2261843,
+        "known_for_department": "Acting",
+        "name": "Sunil",
+        "original_name": "Sunil Reddy",
+        "popularity": 0.5529,
+        "profile_path": "/w92Vawfw4DcLYSLtUeFTm46KNIe.jpg",
+        "cast_id": 85,
+        "character": "Education Minister",
+        "credit_id": "61b25dcc904f6d0087df17f9",
+        "order": 24
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1399178,
+        "known_for_department": "Acting",
+        "name": "Kalyani Natarajan",
+        "original_name": "Kalyani Natarajan",
+        "popularity": 0.8276,
+        "profile_path": "/jZ8G3QbmUoBonqkpaEXdtt4vzZX.jpg",
+        "cast_id": 86,
+        "character": "Professor",
+        "credit_id": "61b25e19a242320089afef07",
+        "order": 25
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1997052,
+        "known_for_department": "Acting",
+        "name": "Soundarya Bala Nandakumar",
+        "original_name": "Soundarya Bala Nandakumar",
+        "popularity": 0.0874,
+        "profile_path": "/aVXeQ5biGOMwXA7hsxLILKp2qaO.jpg",
+        "cast_id": 87,
+        "character": "College Professor",
+        "credit_id": "61b25e3a60c7510089f3a1ca",
+        "order": 26
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1838718,
+        "known_for_department": "Acting",
+        "name": "Lintu Thomas",
+        "original_name": "Lintu Thomas",
+        "popularity": 0.3026,
+        "profile_path": null,
+        "cast_id": 30,
+        "character": "College Professor",
+        "credit_id": "5feb175f1511aa003ef519ef",
+        "order": 27
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2268260,
+        "known_for_department": "Acting",
+        "name": "KPY Dheena",
+        "original_name": "KPY Dheena",
+        "popularity": 0.4889,
+        "profile_path": "/55YSphc0sahuJ9xvdRtm91k4vF2.jpg",
+        "cast_id": 23,
+        "character": "Sheena",
+        "credit_id": "5feb12041511aa003df41b94",
+        "order": 28
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1353425,
+        "known_for_department": "Acting",
+        "name": "Lallu Prasath",
+        "original_name": "Lallu Prasath",
+        "popularity": 0.9923,
+        "profile_path": "/f6TVtddrbG1Qk1brFASrpPehpQh.jpg",
+        "cast_id": 88,
+        "character": "Prisoner",
+        "credit_id": "61b25e6da1a9ba0043c3ab2b",
+        "order": 29
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2915336,
+        "known_for_department": "Acting",
+        "name": "Udayaraj",
+        "original_name": "Udayaraj",
+        "popularity": 0.1512,
+        "profile_path": null,
+        "cast_id": 32,
+        "character": "Prisoner",
+        "credit_id": "5feb1963d7107e003f265f51",
+        "order": 30
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3327795,
+        "known_for_department": "Acting",
+        "name": "Poovaiyar",
+        "original_name": "Poovaiyar",
+        "popularity": 0.219,
+        "profile_path": null,
+        "cast_id": 89,
+        "character": "Undiyal",
+        "credit_id": "61b25f015800c400199b1bd2",
+        "order": 31
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 229982,
+        "known_for_department": "Acting",
+        "name": "Sriman",
+        "original_name": "சிறீமன்",
+        "popularity": 1.1267,
+        "profile_path": "/81liscP15XwpOUmcEid32dcBWyT.jpg",
+        "cast_id": 15,
+        "character": "JD's Friend",
+        "credit_id": "5df741d2d1a89300197b7ea5",
+        "order": 32
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1422294,
+        "known_for_department": "Acting",
+        "name": "Prem",
+        "original_name": "Prem",
+        "popularity": 0.4739,
+        "profile_path": "/41ZntbRg0ObcwLPVBxprp8Kz3Ot.jpg",
+        "cast_id": 28,
+        "character": "Prem",
+        "credit_id": "5feb168d07a808003e906854",
+        "order": 33
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 545015,
+        "known_for_department": "Acting",
+        "name": "Srinath",
+        "original_name": "Srinath",
+        "popularity": 0.5038,
+        "profile_path": "/mUYPZTvyy5Nyr8emznaa62Cv1w7.jpg",
+        "cast_id": 25,
+        "character": "JD's Friend",
+        "credit_id": "5feb15ccd7107e003f2659c2",
+        "order": 34
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2298670,
+        "known_for_department": "Acting",
+        "name": "Sanjeev",
+        "original_name": "Sanjeev",
+        "popularity": 0.3486,
+        "profile_path": "/mdzRmlaIghgiwzhjyAtuThi2UNy.jpg",
+        "cast_id": 24,
+        "character": "JD's Friend",
+        "credit_id": "5feb15878c22c0003f134767",
+        "order": 35
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 584850,
+        "known_for_department": "Acting",
+        "name": "Nagendra Prasad",
+        "original_name": "Nagendra Prasad",
+        "popularity": 0.3404,
+        "profile_path": "/eUXrNJ8Vmsy9LDnxAy76YA7RqG6.jpg",
+        "cast_id": 26,
+        "character": "JD's Friend",
+        "credit_id": "5feb162107a808003e9067df",
+        "order": 36
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3342654,
+        "known_for_department": "Acting",
+        "name": "Brigida Saga",
+        "original_name": "Brigida Saga",
+        "popularity": 0.431,
+        "profile_path": "/cxK7preZ5upoDL1aRB2TQ6OtJ4U.jpg",
+        "cast_id": 90,
+        "character": "",
+        "credit_id": "61b354a72d1e400097df3d5c",
+        "order": 37
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2553472,
+        "known_for_department": "Acting",
+        "name": "Anitha Sampath",
+        "original_name": "Anitha Sampath",
+        "popularity": 0.4605,
+        "profile_path": "/ppNu43xsiPMDAi0EEOPmd10LFrO.jpg",
+        "cast_id": 77,
+        "character": "News Reporter",
+        "credit_id": "6195e11141aac4008d968da8",
+        "order": 38
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1592411,
+        "known_for_department": "Directing",
+        "name": "Lokesh Kanagaraj",
+        "original_name": "லோகேஷ் கனகராஜ்",
+        "popularity": 1.3665,
+        "profile_path": "/yym15SAcSzIe6xzxOWCgDWiSaZN.jpg",
+        "cast_id": 34,
+        "character": "Prisoner",
+        "credit_id": "5feb19d6bf7744003f28c69a",
+        "order": 39
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1387313,
+        "known_for_department": "Writing",
+        "name": "Rathna Kumar",
+        "original_name": "Rathna Kumar",
+        "popularity": 0.3939,
+        "profile_path": "/rI9zRYRweUXvQZuf7k7PG4U0t9N.jpg",
+        "cast_id": 35,
+        "character": "Prisoner",
+        "credit_id": "5feb19e907a808003f9149d5",
+        "order": 40
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1778846,
+        "known_for_department": "Acting",
+        "name": "Raveena Ravi",
+        "original_name": "Raveena Ravi",
+        "popularity": 0.5665,
+        "profile_path": "/xFBHKFjcMp1ujk5UJeiuhf2vGwO.jpg",
+        "cast_id": 71,
+        "character": "Chaarulatha 'Chaaru' Prasad (voice)",
+        "credit_id": "605ee52fd2f5b5006a220747",
+        "order": 41
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2255410,
+        "known_for_department": "Acting",
+        "name": "Vetri",
+        "original_name": "Vetri",
+        "popularity": 0.3831,
+        "profile_path": "/26ToRyzqNd4lelkKLyGZcuSdrCC.jpg",
+        "cast_id": 91,
+        "character": "Lorry Sangam Worker",
+        "credit_id": "621f0e7c5c324700449305c4",
+        "order": 42
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4152439,
+        "known_for_department": "Acting",
+        "name": "Vishalini Daniel",
+        "original_name": "Vishalini Daniel",
+        "popularity": 0.3579,
+        "profile_path": "/uTtWzfmC3ABltVMSyKozAIA5exG.jpg",
+        "cast_id": 93,
+        "character": "",
+        "credit_id": "64a953e6b686b900edf8e49a",
+        "order": 43
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3696715,
+        "known_for_department": "Acting",
+        "name": "Brana",
+        "original_name": "Brana",
+        "popularity": 0.1975,
+        "profile_path": "/h7Vyy5jZkjKm6eXCrkQbgDwjlUf.jpg",
+        "cast_id": 94,
+        "character": "",
+        "credit_id": "64ec8c7f1feac10138dbd9f5",
+        "order": 44
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4827657,
+        "known_for_department": "Acting",
+        "name": "Sangeetha Venkatesh",
+        "original_name": "Sangeetha Venkatesh",
+        "popularity": 0.1364,
+        "profile_path": null,
+        "cast_id": 95,
+        "character": "Dentist Mathi",
+        "credit_id": "682841c08de1323ad8db1f39",
+        "order": 45
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1862822,
+        "known_for_department": "Acting",
+        "name": "N. P. K. S. Logu",
+        "original_name": "N. P. K. S. Logu",
+        "popularity": 0.2047,
+        "profile_path": "/xgFp1Jtg2G48RQPdsBWbnAt0B1Q.jpg",
+        "cast_id": 96,
+        "character": "",
+        "credit_id": "693e7c2f701ecb0058f786ed",
+        "order": 46
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5461214,
+        "known_for_department": "Acting",
+        "name": "Lk Akshay Kumar",
+        "original_name": "Lk akshay kumar",
+        "popularity": 0.1422,
+        "profile_path": "/eaAq3GRKFo99dkGnrRuIMSfSIzB.jpg",
+        "cast_id": 97,
+        "character": "Young Das",
+        "credit_id": "6978e777b3c82c111708976c",
+        "order": 47
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2864390,
+        "known_for_department": "Acting",
+        "name": "Bhavaz",
+        "original_name": "Bhavaas",
+        "popularity": 0.0235,
+        "profile_path": null,
+        "cast_id": 99,
+        "character": "Sabari",
+        "credit_id": "6ac5d25467bbdccba82f530a",
+        "order": 48
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1590579,
+        "known_for_department": "Costume & Make-Up",
+        "name": "V. Sai",
+        "original_name": "V. Sai",
+        "popularity": 0.2212,
+        "profile_path": null,
+        "credit_id": "605fa266d2f5b5003d82244d",
+        "department": "Costume & Make-Up",
+        "job": "Costume Design"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3050512,
+        "known_for_department": "Writing",
+        "name": "Vishnu Edavan",
+        "original_name": "Vishnu Edavan",
+        "popularity": 0.2322,
+        "profile_path": "/1sUlJGIyzFlV5bLEiwcyXtkMEMO.jpg",
+        "credit_id": "607592702a09bc006e4a251f",
+        "department": "Writing",
+        "job": "Lyricist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1671522,
+        "known_for_department": "Production",
+        "name": "Gopi Prasannaa",
+        "original_name": "Gopi Prasannaa",
+        "popularity": 0.318,
+        "profile_path": "/39FBMhYFkWCyz5akFJoOTWgDQi9.jpg",
+        "credit_id": "60d22591957e6d0073138703",
+        "department": "Production",
+        "job": "Publicist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3299517,
+        "known_for_department": "Production",
+        "name": "K. T. S. Swamynathan",
+        "original_name": "K. T. S. Swamynathan",
+        "popularity": 0.1014,
+        "profile_path": null,
+        "credit_id": "6186c57be93e95008e924c3b",
+        "department": "Production",
+        "job": "Production Manager"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4033164,
+        "known_for_department": "Directing",
+        "name": "Venki",
+        "original_name": "Venki",
+        "popularity": 0.0702,
+        "profile_path": null,
+        "credit_id": "644b540b336e01056b73374b",
+        "department": "Directing",
+        "job": "Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1592411,
+        "known_for_department": "Directing",
+        "name": "Lokesh Kanagaraj",
+        "original_name": "லோகேஷ் கனகராஜ்",
+        "popularity": 1.3665,
+        "profile_path": "/yym15SAcSzIe6xzxOWCgDWiSaZN.jpg",
+        "credit_id": "5d64e5abbcf8c90015769849",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1592411,
+        "known_for_department": "Directing",
+        "name": "Lokesh Kanagaraj",
+        "original_name": "லோகேஷ் கனகராஜ்",
+        "popularity": 1.3665,
+        "profile_path": "/yym15SAcSzIe6xzxOWCgDWiSaZN.jpg",
+        "credit_id": "5d64e5b2813cb60012f98d93",
+        "department": "Writing",
+        "job": "Story"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1592411,
+        "known_for_department": "Directing",
+        "name": "Lokesh Kanagaraj",
+        "original_name": "லோகேஷ் கனகராஜ்",
+        "popularity": 1.3665,
+        "profile_path": "/yym15SAcSzIe6xzxOWCgDWiSaZN.jpg",
+        "credit_id": "5d64e5b8ad50f06b03457247",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1592411,
+        "known_for_department": "Directing",
+        "name": "Lokesh Kanagaraj",
+        "original_name": "லோகேஷ் கனகராஜ்",
+        "popularity": 1.3665,
+        "profile_path": "/yym15SAcSzIe6xzxOWCgDWiSaZN.jpg",
+        "credit_id": "5d64e5c3ad50f06b08457ba2",
+        "department": "Writing",
+        "job": "Dialogue"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1081464,
+        "known_for_department": "Sound",
+        "name": "Anirudh Ravichander",
+        "original_name": "Anirudh Ravichander",
+        "popularity": 1.2073,
+        "profile_path": "/xKvlrZpRaXkm2K2ZiXpqgrEedUU.jpg",
+        "credit_id": "5d64e5d5bcf8c90015769881",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1511165,
+        "known_for_department": "Camera",
+        "name": "Sathyan Sooryan",
+        "original_name": "Sathyan Sooryan",
+        "popularity": 0.2522,
+        "profile_path": null,
+        "credit_id": "5d64e682bcf8c90015769921",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2420731,
+        "known_for_department": "Production",
+        "name": "Xavier Britto",
+        "original_name": "Xavier Britto",
+        "popularity": 0.0566,
+        "profile_path": null,
+        "credit_id": "5d8f94ab66a7c3002189527f",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1123764,
+        "known_for_department": "Sound",
+        "name": "Santhosh Narayanan",
+        "original_name": "Santhosh Narayanan",
+        "popularity": 0.4608,
+        "profile_path": "/z8A2tjQFOLjUg17uWroc2TcEviN.jpg",
+        "credit_id": "5f84072b2667780036c04f89",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1387313,
+        "known_for_department": "Writing",
+        "name": "Rathna Kumar",
+        "original_name": "Rathna Kumar",
+        "popularity": 0.3939,
+        "profile_path": "/rI9zRYRweUXvQZuf7k7PG4U0t9N.jpg",
+        "credit_id": "5fd736bfa3770a003ea45438",
+        "department": "Writing",
+        "job": "Dialogue"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1543207,
+        "known_for_department": "Writing",
+        "name": "Pon Parthiban",
+        "original_name": "Pon Parthiban",
+        "popularity": 0.2275,
+        "profile_path": null,
+        "credit_id": "5fd736d269d28000433c4d74",
+        "department": "Writing",
+        "job": "Dialogue"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1775456,
+        "known_for_department": "Editing",
+        "name": "Philomin Raj",
+        "original_name": "Philomin Raj",
+        "popularity": 0.1462,
+        "profile_path": "/yetxlpQycCkshBOoD2o98t7JBk8.jpg",
+        "credit_id": "5ffeab6a594c9400408f3ed4",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2801288,
+        "known_for_department": "Production",
+        "name": "Abhay S Dutta",
+        "original_name": "Abhay S Dutta",
+        "popularity": 0.0177,
+        "profile_path": null,
+        "credit_id": "600c184bc86b3a003fbe1320",
+        "department": "Production",
+        "job": "Line Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2801289,
+        "known_for_department": "Production",
+        "name": "Sumit S Rajput",
+        "original_name": "Sumit S Rajput",
+        "popularity": 0.0464,
+        "profile_path": null,
+        "credit_id": "600c1880813cb600407c42b0",
+        "department": "Production",
+        "job": "Line Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1668706,
+        "known_for_department": "Acting",
+        "name": "Arunraja Kamaraj",
+        "original_name": "Arunraja Kamaraj",
+        "popularity": 0.7619,
+        "profile_path": "/Ae39zpi7Y77K0EaLwxFWZrMB7Eo.jpg",
+        "credit_id": "600c1890afe224003f41e17d",
+        "department": "Writing",
+        "job": "Lyricist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1643577,
+        "known_for_department": "Sound",
+        "name": "Hari Haran",
+        "original_name": "Hari Haran",
+        "popularity": 0.233,
+        "profile_path": "/p8eA1lehNhAsXeYI9o35IOXY7B4.jpg",
+        "credit_id": "600c189dcb8028003eff5c86",
+        "department": "Sound",
+        "job": "Sound Designer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1643579,
+        "known_for_department": "Sound",
+        "name": "Balakesavan Shanmugam",
+        "original_name": "Balakesavan Shanmugam",
+        "popularity": 0.1556,
+        "profile_path": null,
+        "credit_id": "600c18a9cb80280041008663",
+        "department": "Sound",
+        "job": "Sound Effects Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2477888,
+        "known_for_department": "Sound",
+        "name": "Ramesh Vijayan",
+        "original_name": "Ramesh Vijayan",
+        "popularity": 0.0213,
+        "profile_path": null,
+        "credit_id": "600c18b33f8ede004164ce59",
+        "department": "Sound",
+        "job": "Sound Effects Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1666868,
+        "known_for_department": "Sound",
+        "name": "Kannan Ganpat",
+        "original_name": "Kannan Ganpat",
+        "popularity": 0.174,
+        "profile_path": null,
+        "credit_id": "600c18bd7776f000410dd0f8",
+        "department": "Sound",
+        "job": "Sound Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1380354,
+        "known_for_department": "Art",
+        "name": "Sathees Kumar",
+        "original_name": "Sathees Kumar",
+        "popularity": 0.207,
+        "profile_path": null,
+        "credit_id": "600c18d2d55c3d00406f991b",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1642548,
+        "known_for_department": "Crew",
+        "name": "Dinesh",
+        "original_name": "Dinesh",
+        "popularity": 0.2249,
+        "profile_path": "/be1qv2CaVlpZZ7e0osZ9Ye7mFU2.jpg",
+        "credit_id": "600c18dbd70594003c200937",
+        "department": "Crew",
+        "job": "Choreographer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1682889,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Pallavi Singh",
+        "original_name": "Pallavi Singh",
+        "popularity": 0.2227,
+        "profile_path": null,
+        "credit_id": "600c18e53f8ede003f659eb7",
+        "department": "Costume & Make-Up",
+        "job": "Costume Design"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2948522,
+        "known_for_department": "Costume & Make-Up",
+        "name": "P. Nagarajan",
+        "original_name": "P. Nagarajan",
+        "popularity": 0.0192,
+        "profile_path": null,
+        "credit_id": "600c18f7afe2240040419f98",
+        "department": "Costume & Make-Up",
+        "job": "Makeup Artist"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1640326,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Preetisheel Singh",
+        "original_name": "Preetisheel Singh",
+        "popularity": 0.1778,
+        "profile_path": null,
+        "credit_id": "600c1901d70594003e1f3dea",
+        "department": "Costume & Make-Up",
+        "job": "Makeup Artist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1472819,
+        "known_for_department": "Crew",
+        "name": "Stunt Silva",
+        "original_name": "Stunt Silva",
+        "popularity": 0.5376,
+        "profile_path": "/p6vwbFjAOIAfy6uYKsasZWTItDk.jpg",
+        "credit_id": "600c190a0cd4460040de6167",
+        "department": "Crew",
+        "job": "Stunt Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1932073,
+        "known_for_department": "Visual Effects",
+        "name": "Andrew Shibi",
+        "original_name": "Andrew Shibi",
+        "popularity": 0.0504,
+        "profile_path": null,
+        "credit_id": "600c1915813cb600427c0bd0",
+        "department": "Visual Effects",
+        "job": "Visual Effects Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2948524,
+        "known_for_department": "Writing",
+        "name": "Gana Balachandar",
+        "original_name": "Gana Balachandar",
+        "popularity": 0.0183,
+        "profile_path": null,
+        "credit_id": "600c1932afe224004041a031",
+        "department": "Writing",
+        "job": "Lyricist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1118774,
+        "known_for_department": "Directing",
+        "name": "Vignesh Shivan",
+        "original_name": "Vignesh Shivan",
+        "popularity": 0.6113,
+        "profile_path": "/axVrHgQD1089EyFvfdYP4VX1Tgi.jpg",
+        "credit_id": "600c193cc433ea003f41056b",
+        "department": "Writing",
+        "job": "Lyricist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2273453,
+        "known_for_department": "Writing",
+        "name": "Arivu",
+        "original_name": "Arivu",
+        "popularity": 0.343,
+        "profile_path": null,
+        "credit_id": "600c194ad55c3d003e704db4",
+        "department": "Writing",
+        "job": "Lyricist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 223157,
+        "known_for_department": "Sound",
+        "name": "Yuvan Shankar Raja",
+        "original_name": "Yuvan Shankar Raja",
+        "popularity": 0.7089,
+        "profile_path": "/c5yRT90L2PoREJ9aDTPvAu2uxBJ.jpg",
+        "credit_id": "600c1954d70594003e1f3e03",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1081464,
+        "known_for_department": "Sound",
+        "name": "Anirudh Ravichander",
+        "original_name": "Anirudh Ravichander",
+        "popularity": 1.2073,
+        "profile_path": "/xKvlrZpRaXkm2K2ZiXpqgrEedUU.jpg",
+        "credit_id": "600c195d2a210c00429d5590",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2948524,
+        "known_for_department": "Writing",
+        "name": "Gana Balachandar",
+        "original_name": "Gana Balachandar",
+        "popularity": 0.0183,
+        "profile_path": null,
+        "credit_id": "600c19672a210c00429d5595",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91547,
+        "known_for_department": "Acting",
+        "name": "Vijay",
+        "original_name": "விஜய்",
+        "popularity": 3.2271,
+        "profile_path": "/zbQ1sDRVRHkroWwvrnqYKMerl66.jpg",
+        "credit_id": "600c1972813cb600417c7bfc",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2273453,
+        "known_for_department": "Writing",
+        "name": "Arivu",
+        "original_name": "Arivu",
+        "popularity": 0.343,
+        "profile_path": null,
+        "credit_id": "600c198b22e480003e017bfd",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2948527,
+        "known_for_department": "Sound",
+        "name": "C. B. Vinith",
+        "original_name": "C. B. Vinith",
+        "popularity": 0.0132,
+        "profile_path": null,
+        "credit_id": "600c1996d70594003d20f808",
+        "department": "Sound",
+        "job": "Playback Singer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1143559,
+        "known_for_department": "Crew",
+        "name": "Sathish Krishnan",
+        "original_name": "Sathish Krishnan",
+        "popularity": 0.2885,
+        "profile_path": "/fQDdQsSsRQulpScIual3yIgRuz1.jpg",
+        "credit_id": "601a2542b97442003e25236f",
+        "department": "Crew",
+        "job": "Choreographer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1700746,
+        "known_for_department": "Production",
+        "name": "Lalit Kumar",
+        "original_name": "Lalit Kumar",
+        "popularity": 0.0762,
+        "profile_path": null,
+        "credit_id": "602647acbc2cb3003da819a9",
+        "department": "Production",
+        "job": "Co-Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2948521,
+        "known_for_department": "Production",
+        "name": "Jagadish Palanisamy",
+        "original_name": "Jagadish Palanisamy",
+        "popularity": 0.1471,
+        "profile_path": null,
+        "credit_id": "602648389979d2003de90690",
+        "department": "Production",
+        "job": "Co-Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4893629,
+        "known_for_department": "Editing",
+        "name": "Santhosh Kumar K",
+        "original_name": "Santhosh Kumar K",
+        "popularity": 0.0954,
+        "profile_path": null,
+        "credit_id": "6a97c84999e037d25056f60c",
+        "department": "Editing",
+        "job": "Assistant Editor"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt10579952",
+    "wikidata_id": "Q83490910",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "IN",
+        "title": "Vijay The Master",
+        "type": "Hindi dub title"
+      },
+      {
+        "iso_3166_1": "TH",
+        "title": "คุณครูวีรบุรุษ",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "RU",
+        "title": "Учитель",
+        "type": ""
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "An alcoholic professor is sent to a juvenile school, where he clashes with a gangster, who uses the children of the school for criminal activities.",
+          "runtime": 179,
+          "tagline": "",
+          "title": "Master"
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "homepage": "",
+          "overview": "Невероятно крутой, но страдающий алкоголизмом преподаватель из университета попадает в исправительную колонию для несовершеннолетних преступников, где ему придется побороться за умы и сердца с безжалостным преступником, который использует молодежь для прикрытия своих преступлений.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Мастер"
+        }
+      },
+      {
+        "iso_3166_1": "BR",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Um professor alcoólatra é encaminhado para uma escola juvenil, onde enfrenta um gangster, que usa as crianças da escola para atividades criminosas.",
+          "runtime": 179,
+          "tagline": "",
+          "title": "Master"
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "　　一个酗酒的教授被送到一所少年学校，在那里他与一个歹徒发生冲突，歹徒利用学校的孩子从事犯罪活动。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "麻辣教授"
+        }
+      },
+      {
+        "iso_3166_1": "CZ",
+        "iso_639_1": "cs",
+        "name": "čeština",
+        "english_name": "Czech",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Master"
+        }
+      },
+      {
+        "iso_3166_1": "IN",
+        "iso_639_1": "ta",
+        "name": "தமிழ்",
+        "english_name": "Tamil",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "HU",
+        "iso_639_1": "hu",
+        "name": "magyar",
+        "english_name": "Hungarian",
+        "data": {
+          "homepage": "",
+          "overview": "Az alkoholista professzort egy fiatalkorúak iskolájába küldik, ahol összecsap egy gengszterrel, aki az iskola gyermekeit bűncselekményekhez használja.",
+          "runtime": 179,
+          "tagline": "",
+          "title": "A Mester"
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "JD est un professeur faisant face à des problèmes de dépendance d’alcool. Il est obligé à quitter l'université pour aller enseigner dans un centre de détention juvénile pendant quelques mois. Alors que JD se la coule douce, il réalise que les jeunes de ce centre sont en fait exploités par Bhavani, un gangster cruel.",
+          "runtime": 178,
+          "tagline": "",
+          "title": "MASTER"
+        }
+      },
+      {
+        "iso_3166_1": "NO",
+        "iso_639_1": "no",
+        "name": "Norsk",
+        "english_name": "Norwegian",
+        "data": {
+          "homepage": "",
+          "overview": "En ung collegeprofessor er populær blant sine studenter, men motarbeides av resten av staben. Han sendes for å jobbe i et ungdomsfengsel hvor en farlig bakmann bruker guttene til sine kriminelle bedrifter. Det blir en hard kamp for å få eksponert hva som egentlig foregår.",
+          "runtime": 179,
+          "tagline": "",
+          "title": "Master"
+        }
+      },
+      {
+        "iso_3166_1": "TH",
+        "iso_639_1": "th",
+        "name": "ไทย",
+        "english_name": "Thai",
+        "data": {
+          "homepage": "",
+          "overview": "เจดีเป็นอาจารย์ด้านการพัฒนาบุคลิกภาพ เขาติดสุราเพราะมีภาวะซึมเศร้าจนกระทั่งต้องออกจากมหาวิทยาลัยและไปเป็นครูที่สถานกักกันเยาวชนเป็นเวลาสองสามเดือน ขณะอยู่ที่นั่นเขาเริ่มรู้ว่าเด็กในสถานกักกันถูกเอาเปรียบโดยภาวนีนักเลงสุดเหี้ยมด้วยการผลักดันให้เด็กๆ เหล่านี้ติดยาเสพย์ติด",
+          "runtime": 0,
+          "tagline": "",
+          "title": "คุณครูวีรบุรุษ"
+        }
+      },
+      {
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "本電影是關於人格發展教授JD。他因為抑鬱症而酗酒。因為一些事故逼使他要離開大學，去少年輔育院當教師三個月。當JD在那裡生活，他開始了解到有一名致命的幫派成員巴瓦尼在剝削輔育院的年輕人，逼使他們上癮。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "麻辣教授"
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "本電影是關於人格發展教授 JD。他因為抑鬱症而酗酒。因為一些事故逼使他要離開大學，去少年輔育院當教師三個月。當 JD 在那裏生活，他開始瞭解到有一名致命的幫派成員巴瓦尼在剝削輔育院的年輕人，逼使他們上癮。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "麻辣教授"
+        }
+      },
+      {
+        "iso_3166_1": "IN",
+        "iso_639_1": "hi",
+        "name": "हिंदी",
+        "english_name": "Hindi",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Vijay The मास्टर"
+        }
+      },
+      {
+        "iso_3166_1": "IN",
+        "iso_639_1": "te",
+        "name": "తెలుగు",
+        "english_name": "Telugu",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "మాస్టర్"
+        }
+      },
+      {
+        "iso_3166_1": "IN",
+        "iso_639_1": "kn",
+        "name": "ಕನ್ನಡ",
+        "english_name": "Kannada",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "ಮಾಸ್ಟರ್"
+        }
+      },
+      {
+        "iso_3166_1": "JP",
+        "iso_639_1": "ja",
+        "name": "日本語",
+        "english_name": "Japanese",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "マスター 先生が来る!"
+        }
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "IN",
+        "release_dates": [
+          {
+            "certification": "UA",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2021-01-13T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "UA",
+            "descriptors": [],
+            "iso_639_1": "hi",
+            "note": "",
+            "release_date": "2021-01-14T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Prime Video",
+            "release_date": "2021-01-29T00:00:00.000Z",
+            "type": 4
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "hi",
+            "note": "ZEE5",
+            "release_date": "2021-03-15T00:00:00.000Z",
+            "type": 4
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "kn",
+            "note": "Sun NXT / JioCinema",
+            "release_date": "2021-08-20T00:00:00.000Z",
+            "type": 4
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "MY",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2021-01-13T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "NO",
+        "release_dates": [
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Flere blodige og brutale volds- og drapsskildringer gjør at filmen får aldersgrense 15 år.",
+            "release_date": "2021-01-15T00:00:00.000Z",
+            "type": 2
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "SG",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2021-01-13T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Prime Video",
+            "release_date": "2021-01-29T00:00:00.000Z",
+            "type": 4
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "hi",
+            "note": "ZEE5",
+            "release_date": "2021-06-22T00:00:00.000Z",
+            "type": 4
+          }
+        ]
+      }
+    ]
+  }
+}
